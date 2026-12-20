@@ -230,3 +230,68 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
     }
   }
 }
+
+// A finished card slides to the side and fades; the next one comes in from the
+// other side. The leaving card is a copy (see card-transition.tsx) in a layer
+// of its own, which shows only the card and its imprint.
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateX(7%);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:is([data-color="typewriter"], [data-color="typewriter-dark"])
+    body:not(:has([data-home]))
+    section[data-entering]:has(> header):has([data-practice-passage]) {
+    > div:has([data-practice-passage]),
+    > header h1 {
+      animation: card-in 420ms ease-out both;
+    }
+  }
+
+  html:is([data-color="typewriter"], [data-color="typewriter-dark"])
+    body:not(:has([data-home]))
+    [data-ghost][data-leaving]
+    section:has(> header):has([data-practice-passage]) {
+    > div:has([data-practice-passage]),
+    > header h1 {
+      opacity: 0;
+      transform: translateX(-9%);
+    }
+  }
+}
+
+html:is([data-color="typewriter"], [data-color="typewriter-dark"])
+  body:not(:has([data-home]))
+  [data-ghost]
+  section:has(> header):has([data-practice-passage]) {
+  // Only the card and its imprint: the desk and the controls stay.
+  > header > div:not(:has(h1)),
+  > header div:has(h1) > :not(h1),
+  > :last-child:not(:has([data-practice-passage])) {
+    visibility: hidden;
+  }
+
+  > div:has([data-practice-passage]),
+  > header h1 {
+    transition:
+      transform 520ms ease-in,
+      opacity 520ms ease-in;
+    animation: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:is([data-color="typewriter"], [data-color="typewriter-dark"])
+    body:not(:has([data-home]))
+    [data-ghost][data-leaving]
+    section:has(> header):has([data-practice-passage]) {
+    > div:has([data-practice-passage]),
+    > header h1 {
+      opacity: 0;
+      transition: opacity 250ms ease-in;
+    }
+  }
+}

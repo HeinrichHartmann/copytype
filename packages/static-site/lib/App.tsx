@@ -24,6 +24,7 @@ import { createRoot } from "react-dom/client";
 import { HashRouter, Navigate, Route, Routes } from "react-router";
 import { AppShell, isNewProfile } from "./AppShell.tsx";
 import { type BuildInfo } from "./build-info.ts";
+import { CardTransition } from "./card-transition.tsx";
 import { Home } from "./Home.tsx";
 import { FirstVisitLanguage } from "./LanguageSwitch.tsx";
 import { LibraryBrowser } from "./LibraryBrowser.tsx";
@@ -87,6 +88,7 @@ export function App({
                   <SessionMatching>
                     <ThemeProvider>
                       <FirstVisitLanguage />
+                      <CardTransition />
                       <PageDataContext.Provider value={pageData}>
                         <PracticeHistory>
                           <PageRoutes

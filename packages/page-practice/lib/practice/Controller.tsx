@@ -115,6 +115,14 @@ function useLessonState(
         poemFinished =
           lesson instanceof BooksLesson &&
           lesson.currentPassage?.isLast === true;
+        // Fork: tells the host that a passage is done, while the finished
+        // text is still on screen (the static site plays a bell and slides
+        // the card away, see card-transition.tsx).
+        try {
+          document.dispatchEvent(new Event("copytype:passage-done"));
+        } catch {
+          // A decoration must never get in the way of typing.
+        }
         if (!poemFinished && readingParagraph == null) setKey(key + 1);
         lastLessonRef.current = makeLastLesson(result, textInput.steps);
         const sample = state.review(result);
