@@ -2,13 +2,13 @@ import { expect, step, test } from "../support.ts";
 
 test("pick a library text, type, go on", async ({ page }) => {
   await page.goto("/");
-  await page.getByRole("button", { name: "Skip guide" }).click();
-  await page.getByRole("link", { name: "Library" }).click();
-  await expect(page.getByRole("heading", { name: "Library" })).toBeVisible();
+  const library = page.getByRole("heading", { name: "Library", exact: true });
+  await library.evaluate((e) => e.scrollIntoView({ block: "start" }));
+  await expect(library).toBeVisible();
   await step(
     page,
     "library",
-    "The library: texts in collections, with covers.",
+    "The library below Home: texts in collections, with covers.",
   );
 
   await page.getByRole("button", { name: /The Dhammapada/ }).click();

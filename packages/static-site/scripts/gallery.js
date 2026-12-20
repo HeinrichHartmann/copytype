@@ -18,7 +18,12 @@ const out = join(root, "gallery", "out");
 export const galleryOutDir = out;
 
 /** Journeys in the order of the gallery; others follow alphabetically. */
-export const journeyOrder = ["paste-and-type", "library-text", "leader-menu"];
+export const journeyOrder = [
+  "home",
+  "paste-and-type",
+  "library-text",
+  "leader-menu",
+];
 
 const escape = (text) =>
   String(text).replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
