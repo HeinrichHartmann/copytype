@@ -1,0 +1,25 @@
+{
+  "journey": "library-text",
+  "steps": [
+    {
+      "file": "01-library.png",
+      "name": "library",
+      "caption": "The library: texts in collections, with covers."
+    },
+    {
+      "file": "02-picked.png",
+      "name": "picked",
+      "caption": "Picking the Dhammapada starts practice at its first verse."
+    },
+    {
+      "file": "03-typing.png",
+      "name": "typing",
+      "caption": "Typing the first verse; typed text is darker."
+    },
+    {
+      "file": "04-next-passage.png",
+      "name": "next-passage",
+      "caption": "Skipping ahead shows the second verse."
+    }
+  ]
+}

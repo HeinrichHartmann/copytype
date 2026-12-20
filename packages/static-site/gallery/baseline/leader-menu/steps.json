@@ -1,0 +1,25 @@
+{
+  "journey": "leader-menu",
+  "steps": [
+    {
+      "file": "01-practice.png",
+      "name": "practice",
+      "caption": "A library text before opening the menu."
+    },
+    {
+      "file": "02-root.png",
+      "name": "root",
+      "caption": "Ctrl+J opens the leader menu with its five groups."
+    },
+    {
+      "file": "03-random.png",
+      "name": "random",
+      "caption": "Pressing r lists the random commands."
+    },
+    {
+      "file": "04-random-verse.png",
+      "name": "random-verse",
+      "caption": "r v jumps to a random verse; the menu closes."
+    }
+  ]
+}

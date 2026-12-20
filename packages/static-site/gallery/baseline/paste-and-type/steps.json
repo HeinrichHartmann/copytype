@@ -1,0 +1,35 @@
+{
+  "journey": "paste-and-type",
+  "steps": [
+    {
+      "file": "01-first-visit.png",
+      "name": "first-visit",
+      "caption": "First visit: the guided lessons with the getting-started guide."
+    },
+    {
+      "file": "02-guided.png",
+      "name": "guided",
+      "caption": "The guide is dismissed; guided lessons are ready."
+    },
+    {
+      "file": "03-pasted.png",
+      "name": "pasted",
+      "caption": "A pasted text opens the scratch pad, one paragraph at a time."
+    },
+    {
+      "file": "04-typing.png",
+      "name": "typing",
+      "caption": "Two words typed correctly."
+    },
+    {
+      "file": "05-mistake.png",
+      "name": "mistake",
+      "caption": "A wrong key (x for b) is ignored: the caret stays and nothing is marked (a finding for the redesign)."
+    },
+    {
+      "file": "06-next-passage.png",
+      "name": "next-passage",
+      "caption": "The first passage is finished; the next one follows on its own."
+    }
+  ]
+}
