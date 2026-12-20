@@ -6,9 +6,8 @@
   padding: 0 0.5rem;
   border: 0;
   border-radius: 1.25rem;
-  color: var(--text-color);
+  color: var(--copytype-logo-color);
   background: none;
-  opacity: 0.85;
   font: inherit;
   font-weight: 600;
   letter-spacing: 0.02em;
@@ -19,4 +18,33 @@
 .logo[aria-expanded="true"] {
   background: color-mix(in srgb, var(--text-color) 8%, transparent);
   opacity: 1;
+}
+
+/* Antique inks: the monk in rubric red, the wordmark in sepia ink, gold only
+   as an accent (the hairline under the letterhead). See entry.less. */
+.markInk {
+  fill: var(--copytype-logo-mark);
+}
+
+.wordInk {
+  fill: var(--copytype-logo-word);
+}
+
+.letterhead {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  align-items: center;
+}
+
+.rule {
+  inline-size: 7rem;
+  block-size: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--copytype-logo-gold) 20%,
+    var(--copytype-logo-gold) 80%,
+    transparent
+  );
 }

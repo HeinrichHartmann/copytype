@@ -26,7 +26,14 @@ function Logo({
       fill="currentColor"
       aria-hidden="true"
     >
-      <path fillRule="evenodd" d={shape.d} />
+      {shape.word ? (
+        <>
+          <path className={styles.markInk} fillRule="evenodd" d={shape.mark} />
+          <path className={styles.wordInk} fillRule="evenodd" d={shape.word} />
+        </>
+      ) : (
+        <path className={styles.markInk} fillRule="evenodd" d={shape.d} />
+      )}
     </svg>
   );
 }
@@ -39,7 +46,12 @@ export function MonkMark({ size = 24 }: { readonly size?: number }) {
 /** The monk above the wordmark: the head of the letter on Home. */
 export function Letterhead({ width = 240 }: { readonly width?: number }) {
   const [, , w, h] = stacked.viewBox.split(" ").map(Number);
-  return <Logo shape={stacked} height={Math.round((width * h) / w)} />;
+  return (
+    <span className={styles.letterhead}>
+      <Logo shape={stacked} height={Math.round((width * h) / w)} />
+      <span className={styles.rule} />
+    </span>
+  );
 }
 
 /**
