@@ -183,6 +183,41 @@ npm run check-runtime-negative -w @keybr/static-site
 - `check-runtime-negative` serves `*.data` as `binary/octet-stream`, the S3
   default, and passes only if the check fails with a content type problem.
 
+## Journeys, gallery and e2e tests
+
+Playwright (Chromium) drives the built site through short user journeys, one
+spec per journey in `e2e/journeys/`. Each step takes a named screenshot with a
+caption, so the gallery shows how the app looks along the way.
+
+```shell
+npm run build-static -w @keybr/static-site   # once, and after code changes
+npm run gallery                              # journeys + gallery/out/index.html
+npm run e2e -w @keybr/static-site            # same journeys as tests
+```
+
+`gallery` builds the site first if `build/` is missing (`--build` forces it),
+and `npm run e2e` also writes the gallery. Open
+`packages/static-site/gallery/out/index.html`. `gallery/out/` is git-ignored;
+`gallery/baseline/` holds the screenshots of the app before the redesign.
+Install the browser once with `npx playwright install chromium`.
+
+Determinism (`e2e/support.ts`), so screenshots repeat run to run: a fresh
+browser context with empty storage, fixed viewport (1280x800, scale 1), fixed
+locale, time zone and colour scheme, `Date` fixed with `page.clock`, a seeded
+`Math.random` (it picks the "random" verse), animations, transitions and caret
+blink off, `document.fonts.ready` and network idle before each shot. Not
+covered: speeds (wpm) computed from real keystroke timing; the "Last lesson"
+line is masked. Differences of 1 to 2 levels in a colour channel in the help
+button have been seen between runs.
+
+To add a journey, copy a spec in `e2e/journeys/`, import `test`, `expect`,
+`step` (and `pasteText`) from `../support.ts`, and call
+`step(page, "name", "caption")` after each state worth seeing. Prefer roles and
+text over CSS classes. Add the journey name to `journeyOrder` in
+`scripts/gallery.js` to place it in the index. The tests are served by
+`e2e/serve.js` (the static server of `check-runtime`, `*.data` as
+`application/octet-stream`); `.github/workflows/e2e.yml` runs them in CI.
+
 ## Deployment
 
 Copy the contents of `build/` to the static web space. The language model

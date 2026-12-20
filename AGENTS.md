@@ -62,6 +62,12 @@ guessing the imports.
 To run compile/test for one package (with its dependency graph) instead of the whole repo, use
 lage's scoping, e.g. `npx lage test --scope @keybr/lesson`.
 
+### Seeing UI changes
+
+After UI changes run `npm run gallery` and look at the screenshots in
+`packages/static-site/gallery/out/` (open `index.html`). Compare with
+`gallery/baseline/`. See `packages/static-site/README.md`.
+
 ## Architecture
 
 ### Workspace layout
