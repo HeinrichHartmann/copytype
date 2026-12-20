@@ -47,7 +47,7 @@ upstream files.
 - `packages/static-site/lib/Home.tsx`, `Home.module.less`, `MonkLogo.tsx`,
   `MonkLogo.module.less`, `logo.generated.ts`, `scripts/build-logo.js`,
   `assets/logo/` and `assets/favicon.svg`: the logo (traced from
-  `assets/logo/source.png` with `solid.py` and `trace_solid.py`, solid shapes; `build-logo.js` turns the SVGs
+  the transparent PNGs of issue #23, `assets/logo/*.png`, with `trace_alpha.py`; `build-logo.js` turns the SVGs
   into path data drawn inline in the ink of the design: the stacked logo is
   the letterhead on Home's paper, the horizontal one the small logo top
   left, the bold mark the favicon). Home's greeting ends in a short finish on
