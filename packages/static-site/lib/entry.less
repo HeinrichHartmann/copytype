@@ -97,7 +97,7 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
 
     // The imprint: the monk and the title of the text, printed side by side at
     // the foot of the card, on the left edge of the text.
-    --card-pad: clamp(2rem, 6vi, 5rem);
+    --card-pad: clamp(1.5rem, 3.5vi, 3rem);
     --card-text-inset: 2.2rem;
     --monk-size: 3.6rem;
     --monk-height: calc(var(--monk-size) * 237 / 325);
@@ -196,7 +196,7 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
       aspect-ratio: 3 / 2;
       margin-inline: auto;
       margin-block: 2rem 0;
-      padding: clamp(2rem, 6vi, 5rem);
+      padding: clamp(2rem, 6vi, 5rem) var(--card-pad);
       background: var(--primary) var(--background-image, none) repeat 0 0 /
         32rem auto;
       box-shadow:
