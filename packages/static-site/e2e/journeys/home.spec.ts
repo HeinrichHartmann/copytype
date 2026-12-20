@@ -1,4 +1,4 @@
-import { expect, step, test } from "../support.ts";
+import { dismissGuide, expect, step, test } from "../support.ts";
 
 test("the home page", async ({ page }) => {
   await page.goto("/");
@@ -36,10 +36,10 @@ test("the home page", async ({ page }) => {
   await step(
     page,
     "random-starter",
-    "A random Dhammapada verse (seeded) opens; the getting-started guide pops up again (app bug: unwanted here).",
+    "A random Dhammapada verse (seeded) opens on the library screen, where the getting-started guide still greets first-time users.",
   );
 
-  await page.getByRole("button", { name: "Skip guide" }).click();
+  await dismissGuide(page);
   await page.keyboard.type("Be not ");
   await step(page, "typing-verse", "Typing the first words of that verse.");
 });

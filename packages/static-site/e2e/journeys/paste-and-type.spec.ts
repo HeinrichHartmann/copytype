@@ -1,4 +1,4 @@
-import { expect, pasteText, step, test } from "../support.ts";
+import { dismissGuide, expect, pasteText, step, test } from "../support.ts";
 
 const text =
   "The quick brown fox jumps over the lazy dog.\n\nSecond passage here.";
@@ -18,16 +18,12 @@ test("paste a text and type it", async ({ page }) => {
   await step(
     page,
     "pasted",
-    "A pasted text is saved to My texts and opens at its own address; the getting-started guide pops up (app bug: unwanted here).",
+    "A pasted text is saved to My texts and opens at its own address; no guide gets in the way.",
   );
 
-  await page.getByRole("button", { name: "Skip guide" }).click();
+  await dismissGuide(page);
   await expect(page.getByText("Passage 1/2")).toBeVisible();
-  await step(
-    page,
-    "guide-skipped",
-    "The guide is dismissed; the caret waits at the first letter.",
-  );
+  await step(page, "ready", "The caret waits at the first letter.");
 
   await page.keyboard.type("The quick ");
   await step(page, "typing", "Two words typed correctly.");
@@ -65,5 +61,18 @@ test("paste a text and type it", async ({ page }) => {
     page,
     "pasted-again",
     "The same text pasted again: Suggestions still list it once (dedupe by content).",
+  );
+
+  await pasteText(
+    page,
+    "The Road Not Taken\n\nTwo roads diverged in a yellow wood,\nAnd sorry I could not travel both",
+  );
+  await expect(page).toHaveURL(/#\/custom\//);
+  await expect(page.getByText("The Road Not Taken")).toBeVisible();
+  await page.keyboard.type("Two roads ");
+  await step(
+    page,
+    "title-line",
+    "A short first line becomes the title in the header; typing starts at the poem itself.",
   );
 });
