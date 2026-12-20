@@ -1,4 +1,4 @@
-import { type Locator } from "@playwright/test";
+import { type Locator, type Page } from "@playwright/test";
 import { returningTest as test } from "../returning.ts";
 import { dismissGuide, expect, step } from "../support.ts";
 
@@ -9,6 +9,13 @@ test("a returning visitor in dark mode", async ({ page }) => {
     page,
     "home",
     "Home for someone who has practiced before: saved settings, results, texts and a bookmark; System theme, dark.",
+  );
+
+  await hoverHome(page);
+  await step(
+    page,
+    "home-hovered",
+    "Home with the mouse over the page: no toolbar and no title row may appear.",
   );
 
   await page
@@ -51,21 +58,29 @@ async function unseen(locator: Locator): Promise<boolean> {
   );
 }
 
-// Product rules for Home. The metrics panel still shows on Home, so that rule
-// is marked `test.fail`: the gallery still renders, and the run turns red as
-// soon as the app is fixed, as a reminder to remove the marker. The toolbar
-// and the title row are in the DOM but not seen (hidden until hover), which
-// the rules accept.
+/** Moves the mouse over the top area, then the centre of the page. */
+async function hoverHome(page: Page): Promise<void> {
+  await page.mouse.move(640, 60);
+  await page.mouse.move(640, 300, { steps: 5 });
+  await page.mouse.move(640, 420, { steps: 5 });
+  await page.waitForTimeout(400);
+}
+
+// Product rules for Home, checked with the mouse over the page (not even on
+// hover may the practice chrome show). A rule that the current app breaks is
+// marked `test.fail` with a note: the gallery still renders, and the run turns
+// red as soon as the app is fixed, as a reminder to remove the marker.
 
 test.describe("Home rules", () => {
   test.beforeEach(async ({ page }) => {
     await page.goto("/");
     await expect(page.getByText("Copytype", { exact: true })).toBeVisible();
     await page.waitForLoadState("networkidle");
+    await hoverHome(page);
   });
 
   test("shows no metrics or indicators", async ({ page }) => {
-    test.fail(true, "Home shows the live metrics and keys indicators (known)");
+    test.fail(true, "Home shows the live metrics and keys indicators");
     for (const word of ["Speed", "Accuracy", "Score", "All keys"]) {
       expect(await unseen(page.getByText(word, { exact: false })), word).toBe(
         true,
@@ -73,11 +88,26 @@ test.describe("Home rules", () => {
     }
   });
 
-  test("shows no practice toolbar without hover", async ({ page }) => {
+  test("shows no practice toolbar, even on hover", async ({ page }) => {
+    test.fail(true, "Hovering Home reveals the practice toolbar");
     expect(await unseen(page.getByRole("toolbar"))).toBe(true);
+    // Ideally it is not rendered at all.
+    await expect.soft(page.getByRole("toolbar")).toHaveCount(0);
   });
 
-  test("shows no title row", async ({ page }) => {
+  test("shows no title row, even on hover", async ({ page }) => {
+    test.fail(
+      true,
+      "Hovering Home reveals the '/ Chapter 1 / 1 - Paragraph 1 / 1' row",
+    );
     expect(await unseen(page.getByText("/ Chapter"))).toBe(true);
+    await expect.soft(page.getByText("/ Chapter")).toHaveCount(0);
+  });
+
+  test("shows no on-screen keyboard", async ({ page }) => {
+    test.fail(true, "Home shows the on-screen keyboard");
+    expect(await unseen(page.getByText("Backspace", { exact: true }))).toBe(
+      true,
+    );
   });
 });

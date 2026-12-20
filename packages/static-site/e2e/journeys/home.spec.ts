@@ -23,6 +23,24 @@ test("the home page", async ({ page }) => {
     "Typing the first words of the greeting.",
   );
 
+  await page.keyboard.type(
+    "type. Get started by pasting a text or selecting one from the library.",
+  );
+  await page.waitForTimeout(800);
+  await step(
+    page,
+    "greeting-done",
+    "The whole greeting is typed: what Home shows next (today an empty statistics screen).",
+  );
+
+  await page.mouse.wheel(0, 700);
+  await page.waitForTimeout(400);
+  await step(
+    page,
+    "after-greeting-scrolled",
+    "Scrolled down after finishing the greeting.",
+  );
+
   await page
     .getByRole("heading", { name: "Favorites" })
     .evaluate((e) => e.scrollIntoView({ block: "start" }));
