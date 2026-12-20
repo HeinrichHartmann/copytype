@@ -46,12 +46,12 @@ title. Both show the current passage and preset theme. Moving to another
 passage updates the address without adding a Back-button step. Custom theme settings
 stay on your device. You can also append a fragment to the site's address:
 
-| Destination | Fragment |
-| --- | --- |
-| German lessons | `#/de` |
+| Destination                                        | Fragment                                                         |
+| -------------------------------------------------- | ---------------------------------------------------------------- |
+| German lessons                                     | `#/de`                                                           |
 | O du fröhliche, second stanza, Modern Classic Dark | `#/de?book=de-song-o-du-froehliche&verse=2&theme=modern-classic` |
-| Psalm 23 in German | `#/de?book=de-psalms&chapter=psalm-23` |
-| Shakespeare's Sonnet 18 | `#/en?book=en-shakespeare-sonnet-18` |
+| Psalm 23 in German                                 | `#/de?book=de-psalms&chapter=psalm-23`                           |
+| Shakespeare's Sonnet 18                            | `#/en?book=en-shakespeare-sonnet-18`                             |
 
 `chapter` is the catalog chapter ID. `verse` is the printed verse number,
 or the one-based stanza or paragraph within that chapter. Omit either to

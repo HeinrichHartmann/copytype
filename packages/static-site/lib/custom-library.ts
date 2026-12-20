@@ -108,6 +108,25 @@ export function autoTitle(source: string, maxLength = 40): string {
 }
 
 /**
+ * Splits a leading title off a pasted text: a first paragraph that is one
+ * short line without a sentence end, followed by more text (a poem's title).
+ * The title then names the text and is not typed as its own passage.
+ */
+export function splitPastedTitle(source: string): {
+  readonly title: string | null;
+  readonly body: string;
+} {
+  const match = /^\s*([^\n]+?)[ \t]*\r?\n[ \t]*\r?\n(?=[\s\S]*\S)/.exec(source);
+  if (match != null) {
+    const line = match[1].replace(/^\s{0,3}#{1,6}\s+/, "").trim();
+    if (line.length <= 60 && !/[.!?,;:]["'”’»)]*$/.test(line)) {
+      return { title: line, body: source.slice(match[0].length) };
+    }
+  }
+  return { title: null, body: source };
+}
+
+/**
  * Keeps a pasted text in My texts (the Custom shelf). The same content pasted
  * again does not add a copy: the existing text moves to the front instead.
  */
@@ -115,7 +134,8 @@ export async function savePasted(
   source: string,
   now = Date.now(),
 ): Promise<{ readonly text: CustomText; readonly added: boolean }> {
-  const key = contentKey(source);
+  const { title, body } = splitPastedTitle(source);
+  const key = contentKey(body);
   const existing = (await listTexts()).find(
     (text) => text.origin == null && contentKey(text.source) === key,
   );
@@ -125,7 +145,7 @@ export async function savePasted(
     return { text, added: false };
   }
   const text = await addText(
-    { title: autoTitle(source), source, origin: null },
+    { title: title ?? autoTitle(body), source: body, origin: null },
     now,
   );
   return { text, added: true };

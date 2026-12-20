@@ -22,7 +22,7 @@ import {
 } from "react";
 import { createRoot } from "react-dom/client";
 import { HashRouter, Navigate, Route, Routes } from "react-router";
-import { AppShell } from "./AppShell.tsx";
+import { AppShell, isNewProfile } from "./AppShell.tsx";
 import { type BuildInfo } from "./build-info.ts";
 import { Home } from "./Home.tsx";
 import { FirstVisitLanguage } from "./LanguageSwitch.tsx";
@@ -57,6 +57,8 @@ export function App({
   readonly initial?: () => string;
 }) {
   const [locale, setLocale] = useState(initial);
+  // Before the first-visit language setup stores any settings.
+  const [newProfile] = useState(isNewProfile);
   const pageData = useMemo(() => createPageData(locale), [locale]);
   // Loaders below the intl loader keep their data when only the UI locale
   // changes, so this object is created once.
@@ -91,6 +93,7 @@ export function App({
                             pages={pages}
                             buildInfo={buildInfo}
                             stablePageData={stablePageData}
+                            newProfile={newProfile}
                           />
                         </PracticeHistory>
                       </PageDataContext.Provider>
@@ -118,10 +121,12 @@ function PageRoutes({
   pages,
   buildInfo,
   stablePageData,
+  newProfile,
 }: {
   readonly pages: PageComponents;
   readonly buildInfo?: BuildInfo;
   readonly stablePageData: PageData;
+  readonly newProfile: boolean;
 }) {
   const route = (page: PageInfo, content: ReactNode) => (
     <>
@@ -138,7 +143,7 @@ function PageRoutes({
     );
   return (
     <HashRouter>
-      <AppShell buildInfo={buildInfo}>
+      <AppShell buildInfo={buildInfo} newProfile={newProfile}>
         <PasteAnywhere />
         <Routes>
           {["share", ...setupIds].map((slug) => (

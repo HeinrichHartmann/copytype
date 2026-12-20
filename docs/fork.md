@@ -44,24 +44,30 @@ upstream files.
   overridden settings are never persisted. The former Custom Text page and
   its rail entry are gone; its "Past texts"
   (`static-site.customText.history`) move to the Custom shelf once.
-- `packages/static-site/lib/Home.tsx`, `Home.module.less`, `MonkLogo.tsx`
-  and `MonkLogo.module.less`: Home at `#/` (wireframes 1 and 2). The first
-  screen types a greeting from `strings.ts` (`greeting`) through
-  `TextPractice`, with the trainer's title row, toolbar and status faded
-  until hover; below the fold come Favorites (empty hint for now),
+- `packages/static-site/lib/Home.tsx`, `Home.module.less`, `MonkLogo.tsx`,
+  `MonkLogo.module.less` and `assets/favicon.svg`: Home at `#/` (wireframes 1
+  and 2). The first screen types a greeting from `strings.ts` (`greeting`)
+  through `TextPractice`, with the trainer's title row, toolbar and status
+  faded until hover; below the fold come Favorites (empty hint for now),
   Suggestions (recent pastes, the book to continue, random starters drawn
   from Dhammapada, Psalms and Goethe if the typing language has them) and the
-  embedded `LibraryBrowser`. On Home the rail is hidden and the monk logo
-  (placeholder SVG) top left opens it as a panel; `ProfileMenu` takes an
-  `always` prop so the avatar shows there even with one profile; the
-  getting-started guide does not open on Home. The former default practice
-  page moved to `#/practice` (`practicePath` in `PracticeContent.tsx`).
-  Pasting now saves the text to the Custom shelf right away
-  (`savePasted` in `custom-library.ts`: automatic title from the first line
-  via `autoTitle`, dedupe by content via `contentKey`; a repeat paste moves
-  the text to the front and restarts it) and opens `#/custom/<id>`; texts
-  without letters or digits, or a failing IndexedDB, still go to the
-  scratch pad.
+  embedded `LibraryBrowser`. The monk logo (a hooded monk at a typewriter,
+  one color) heads the rail on every screen and goes Home; on Home there is
+  no rail and the logo, fixed top left, opens it as a floating panel. The
+  same mark is the SVG favicon (`html-plugin.js` emits `favicon.svg` when
+  given `faviconSvg`). `ProfileMenu` takes an `always` prop so the avatar
+  shows on Home even with one profile. The getting-started guide does not
+  open on Home, the scratch pad or own texts. A new profile (no theme cookie
+  and no settings when the app starts) gets the Typewriter design once,
+  without the Google font prompt (`select(..., { askFont: false })` in
+  `AppearanceWorkspace.tsx`). The former default practice page moved to
+  `#/practice` (`practicePath` in `PracticeContent.tsx`). Pasting saves the
+  text to the Custom shelf right away (`savePasted` in `custom-library.ts`):
+  a short first line without a sentence end becomes the title and is not
+  typed (`splitPastedTitle`), otherwise `autoTitle` takes the first words;
+  the same content is never stored twice (`contentKey`). Every paste opens
+  `#/custom/<id>` from its first passage, forgetting earlier progress; texts
+  without letters or digits, or a failing IndexedDB, go to the scratch pad.
 - `packages/static-site/lib/profiles.ts`, `profile-boot.ts`,
   `ProfilesPage.tsx` and `ProfilesPage.module.less` (with tests): local
   profiles, so several people can share one browser without an account

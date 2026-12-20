@@ -39,7 +39,11 @@ import {
 type Controls = {
   workspace: Workspace;
   palette: CustomTheme | null;
-  select: (id: string, base?: Settings) => void;
+  select: (
+    id: string,
+    base?: Settings,
+    options?: { readonly askFont?: boolean },
+  ) => void;
   customize: () => void;
   editPalette: (value: CustomTheme) => void;
 };
@@ -149,7 +153,11 @@ export function AppearanceWorkspace({ children }: { children: ReactNode }) {
       },
     });
   }
-  function select(id: string, base = settings) {
+  function select(
+    id: string,
+    base = settings,
+    { askFont = true }: { readonly askFont?: boolean } = {},
+  ) {
     if (id === "custom" && !workspace.draft) {
       capture(settings, remote, true);
       return;
@@ -168,7 +176,10 @@ export function AppearanceWorkspace({ children }: { children: ReactNode }) {
         : null,
     );
     setAskFont(
-      typewriter && !fonts.consent && !workspace.useLocalTypewriterFont,
+      askFont &&
+        typewriter &&
+        !fonts.consent &&
+        !workspace.useLocalTypewriterFont,
     );
     switchColor(custom ? draft!.base : id);
     updateSettings(next);

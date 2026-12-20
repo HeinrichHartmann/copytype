@@ -17,8 +17,8 @@ const escapeHtml = (value) =>
     .replaceAll('"', "&quot;");
 
 export class StaticHtmlPlugin {
-  constructor({ entry, faviconIco, title = "Typing practice" }) {
-    this.options = { entry, faviconIco, title };
+  constructor({ entry, faviconIco, faviconSvg, title = "Typing practice" }) {
+    this.options = { entry, faviconIco, faviconSvg, title };
   }
 
   apply(compiler) {
@@ -35,6 +35,13 @@ export class StaticHtmlPlugin {
             "favicon.ico",
             new RawSource(readFileSync(this.options.faviconIco)),
           );
+          if (this.options.faviconSvg) {
+            compilation.fileDependencies.add(this.options.faviconSvg);
+            compilation.emitAsset(
+              "favicon.svg",
+              new RawSource(readFileSync(this.options.faviconSvg)),
+            );
+          }
           compilation.emitAsset(
             "index.html",
             new RawSource(renderHtml(compilation, this.options)),
@@ -45,7 +52,7 @@ export class StaticHtmlPlugin {
   }
 }
 
-function renderHtml(compilation, { entry, title }) {
+function renderHtml(compilation, { entry, title, faviconSvg }) {
   const files = compilation.entrypoints
     .get(entry)
     .getFiles()
@@ -71,6 +78,9 @@ function renderHtml(compilation, { entry, title }) {
     '<meta name="robots" content="noindex">',
     `<title>${escapeHtml(title)}</title>`,
     '<link rel="icon" href="favicon.ico" sizes="any">',
+    ...(faviconSvg
+      ? ['<link rel="icon" type="image/svg+xml" href="favicon.svg">']
+      : []),
     `<link rel="icon" type="image/png" sizes="16x16" href="${favicon("16x16")}">`,
     `<link rel="icon" type="image/png" sizes="32x32" href="${favicon("32x32")}">`,
     `<link rel="icon" type="image/png" sizes="96x96" href="${favicon("96x96")}">`,

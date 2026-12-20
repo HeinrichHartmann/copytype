@@ -1,3 +1,4 @@
+import { Cookie } from "@fastr/headers";
 import {
   CommandLine,
   LeaderMenu,
@@ -43,6 +44,7 @@ import { MonkLogo } from "./MonkLogo.tsx";
 import { NavMenu } from "./NavMenu.tsx";
 import { ProfileCommands } from "./ProfileCommands.tsx";
 import { ProfileMenu } from "./ProfileMenu.tsx";
+import { activeProfileId, themeCookieKey } from "./profiles.ts";
 
 const AppearancePage = lazy(() => import("./AppearancePage.tsx"));
 const handsFreeProp = booleanProp("prefs.practice.handsFree", true);
@@ -100,6 +102,36 @@ function ThemeCommands() {
   return null;
 }
 
+/** The design of the product for a new person (see the product brief). */
+export const defaultDesign = "typewriter";
+
+/**
+ * Whether this profile has never been used: no theme cookie and no settings.
+ * Read before anything else stores either.
+ */
+export function isNewProfile(): boolean {
+  try {
+    const cookie = Cookie.parse(document.cookie).get(
+      themeCookieKey(activeProfileId()),
+    );
+    return cookie == null && localStorage.getItem("settings") == null;
+  } catch {
+    return false;
+  }
+}
+
+/** Gives a new profile the default design once; a chosen one stays. */
+function DefaultDesign({ apply }: { readonly apply: boolean }) {
+  const { select } = useAppearance();
+  const done = useRef(false);
+  useEffect(() => {
+    if (!apply || done.current) return;
+    done.current = true;
+    select(defaultDesign, undefined, { askFont: false });
+  });
+  return null;
+}
+
 /**
  * Mounted once around the routes: the persistent navigation, the main
  * landmark that holds the active screen, and the shared overlay hosts.
@@ -107,9 +139,12 @@ function ThemeCommands() {
 export function AppShell({
   children,
   buildInfo,
+  newProfile = false,
 }: {
   readonly children: ReactNode;
   readonly buildInfo?: BuildInfo;
+  /** Give the profile the default design (see isNewProfile). */
+  readonly newProfile?: boolean;
 }) {
   const { pathname, search, hash, state } = useLocation();
   const navigate = useNavigate();
@@ -124,6 +159,9 @@ export function AppShell({
   );
   const wasOpen = useRef(false);
   const home = pathname === "/";
+  // The old guide stays out of Home and the paste flow (scratch pad, own texts).
+  const ownText =
+    home || pathname === "/scratch" || pathname.startsWith("/custom/");
   const [menuOpen, setMenuOpen] = useState(false);
   useEffect(() => setMenuOpen(false), [pathname]);
   const de = useIntl().locale.startsWith("de");
@@ -213,17 +251,27 @@ export function AppShell({
       }}
     >
       {home && (
-        <MonkLogo open={menuOpen} toggle={() => setMenuOpen(!menuOpen)} />
+        <MonkLogo
+          floating={true}
+          open={menuOpen}
+          onClick={() => setMenuOpen(!menuOpen)}
+        />
       )}
       <nav className={styles.nav} aria-label={section ? label : undefined}>
         {section ? (
           <AppearanceNav section={section} show={show} />
         ) : (
-          <NavMenu buildInfo={buildInfo} />
+          <>
+            {!home && (
+              <MonkLogo floating={false} onClick={() => void navigate("/")} />
+            )}
+            <NavMenu buildInfo={buildInfo} />
+          </>
         )}
       </nav>
       <main className={styles.main}>
         <AppearanceWorkspace>
+          <DefaultDesign apply={newProfile} />
           <ThemeCommands />
           <ProfileCommands />
           <LanguageCommands />
@@ -285,7 +333,7 @@ export function AppShell({
         <PortalContainer />
         <Toaster />
       </div>
-      {guide != null && !section && !home && (
+      {guide != null && !section && !ownText && (
         <GettingStarted
           step={guide}
           move={setGuide}

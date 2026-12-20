@@ -71,7 +71,9 @@ export function profileAvatar(profile: Profile | undefined): string {
 export function isPersonalized(registry: Registry): boolean {
   return (
     registry.profiles.length > 1 ||
-    registry.profiles.some(({ name, avatar }) => Boolean(name) || Boolean(avatar))
+    registry.profiles.some(
+      ({ name, avatar }) => Boolean(name) || Boolean(avatar),
+    )
   );
 }
 

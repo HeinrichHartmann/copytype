@@ -52,6 +52,13 @@ export default {
     new StaticHtmlPlugin({
       entry: "static",
       faviconIco: join(root, "root", "public", "favicon.ico"),
+      faviconSvg: join(
+        root,
+        "packages",
+        "static-site",
+        "assets",
+        "favicon.svg",
+      ),
     }),
   ],
 };

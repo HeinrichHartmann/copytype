@@ -234,7 +234,7 @@ test("the scratch pad jumps to the first passage of each chapter", async () => {
   await r.findByText("practice-page");
   document.body.focus();
   await userEvent.paste(
-    "First\n\nsecond paragraph\n\n\nNext chapter\n\nlast paragraph",
+    "A title\n\nFirst\n\nsecond paragraph\n\n\nNext chapter\n\nlast paragraph",
   );
   const jump = () => r.getByRole("combobox", { name: "Jump to chapter…" });
   await waitFor(() => jump());
@@ -574,4 +574,25 @@ test("the shell stays mounted across routes and each screen has one title", asyn
     equal(r.getByRole("link", { name: "Help" }), sidebarLink);
   }
   r.unmount();
+});
+
+test("a new profile gets the Typewriter design; a chosen one stays", async () => {
+  const clear = () => {
+    for (const name of document.cookie.split(";").map((c) => c.split("=")[0]))
+      document.cookie = `${name.trim()}=; max-age=0`;
+  };
+  clear();
+  window.location.hash = "#/";
+  let r = render(<App pages={pages} initial={() => "en"} />);
+  await waitFor(() => equal(document.cookie.includes("typewriter"), true));
+  r.unmount();
+
+  clear();
+  localStorage.setItem("settings", '{"marker":1}');
+  r = render(<App pages={pages} initial={() => "en"} />);
+  await r.findByText("Favorites");
+  await new Promise((resolve) => setTimeout(resolve, 100));
+  equal(document.cookie.includes("typewriter"), false);
+  r.unmount();
+  clear();
 });

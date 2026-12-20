@@ -10,6 +10,7 @@ import {
   positionKey,
   readFrontMatter,
   savePasted,
+  splitPastedTitle,
   updateText,
 } from "./custom-library.ts";
 import { historyKey } from "./custom-text-history.ts";
@@ -100,4 +101,24 @@ test("pasted texts are saved once per content", async () => {
     (await listTexts()).map(({ title }) => title),
     ["Hello world", "Other"],
   );
+});
+
+test("a short first line of a paste becomes its title, not a passage", async () => {
+  deepEqual(splitPastedTitle("The Road Not Taken\n\nTwo roads diverged."), {
+    title: "The Road Not Taken",
+    body: "Two roads diverged.",
+  });
+  deepEqual(splitPastedTitle("Hello there.\n\nMore."), {
+    title: null,
+    body: "Hello there.\n\nMore.",
+  });
+  deepEqual(splitPastedTitle("Only a line"), {
+    title: null,
+    body: "Only a line",
+  });
+  const { text } = await savePasted("# Erlkönig\n\nWer reitet so spät", 1);
+  equal(text.title, "Erlkönig");
+  equal(text.source, "Wer reitet so spät");
+  const again = await savePasted("Erlkönig\r\n\r\nWer reitet so spät\n", 2);
+  equal(again.added, false);
 });
