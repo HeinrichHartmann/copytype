@@ -22,6 +22,7 @@ import {
   useState,
 } from "react";
 import {
+  TypewriterFontBar,
   TypewriterFontDialog,
   TypingFontContext,
   useTypingFont,
@@ -42,7 +43,7 @@ type Controls = {
   select: (
     id: string,
     base?: Settings,
-    options?: { readonly askFont?: boolean },
+    options?: { readonly askFont?: boolean | "bar" },
   ) => void;
   customize: () => void;
   editPalette: (value: CustomTheme) => void;
@@ -68,7 +69,7 @@ function currentPalette(base: string) {
 }
 export function AppearanceWorkspace({ children }: { children: ReactNode }) {
   const fonts = useTypingFont();
-  const [askFont, setAskFont] = useState(false);
+  const [askFont, setAskFont] = useState<boolean | "bar">(false);
   const { settings, updateSettings } = useSettings();
   const { color, switchColor, refresh } = useTheme();
   const remote = fonts.selectedId.startsWith("remote:")
@@ -156,7 +157,7 @@ export function AppearanceWorkspace({ children }: { children: ReactNode }) {
   function select(
     id: string,
     base = settings,
-    { askFont = true }: { readonly askFont?: boolean } = {},
+    { askFont = true }: { readonly askFont?: boolean | "bar" } = {},
   ) {
     if (id === "custom" && !workspace.draft) {
       capture(settings, remote, true);
@@ -176,10 +177,9 @@ export function AppearanceWorkspace({ children }: { children: ReactNode }) {
         : null,
     );
     setAskFont(
-      askFont &&
-        typewriter &&
-        !fonts.consent &&
-        !workspace.useLocalTypewriterFont,
+      typewriter && !fonts.consent && !workspace.useLocalTypewriterFont
+        ? askFont
+        : false,
     );
     switchColor(custom ? draft!.base : id);
     updateSettings(next);
@@ -229,7 +229,20 @@ export function AppearanceWorkspace({ children }: { children: ReactNode }) {
           }}
         >
           {children}
-          {askFont && (
+          {askFont === "bar" && (
+            <TypewriterFontBar
+              onAllow={() => {
+                fonts.allow();
+                fonts.selectRemote("Special Elite");
+                setAskFont(false);
+              }}
+              onLocal={() => {
+                save({ ...workspace, useLocalTypewriterFont: true });
+                setAskFont(false);
+              }}
+            />
+          )}
+          {askFont === true && (
             <TypewriterFontDialog
               onAllow={() => {
                 fonts.allow();

@@ -126,6 +126,39 @@ export function TypewriterFontDialog({
 }
 
 /**
+ * The calm first-visit offer of the Typewriter design's real face: a slim
+ * bar at the bottom, not a dialog over the greeting. Either answer is kept.
+ */
+export function TypewriterFontBar({
+  onAllow,
+  onLocal,
+}: {
+  readonly onAllow: () => void;
+  readonly onLocal: () => void;
+}) {
+  const de = useIntl().locale.startsWith("de");
+  return (
+    <aside
+      className={styles.fontBar}
+      aria-label={de ? "Schrift laden" : "Load font"}
+      data-font-consent=""
+    >
+      <span>
+        {de
+          ? "Die Schreibmaschinenschrift Special Elite kommt von Google Fonts; dabei wird deine IP-Adresse an Google übertragen."
+          : "The typewriter face Special Elite comes from Google Fonts; loading it sends your IP address to Google."}
+      </span>
+      <button type="button" onClick={onAllow}>
+        {de ? "Schrift laden" : "Load font"}
+      </button>
+      <button type="button" onClick={onLocal}>
+        {de ? "Nein, danke" : "No thanks"}
+      </button>
+    </aside>
+  );
+}
+
+/**
  * The state of the typing text font: built-in fonts from the settings,
  * remote fonts from browser storage. Applies the selected remote font to the
  * typing text.

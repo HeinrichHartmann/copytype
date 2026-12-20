@@ -609,6 +609,17 @@ test("a new profile gets the Typewriter design; a chosen one stays", async () =>
   window.location.hash = "#/";
   let r = render(<App pages={pages} initial={() => "en"} />);
   await waitFor(() => equal(document.cookie.includes("typewriter"), true));
+  // The real typewriter face is offered once, in a slim bar, not a dialog.
+  const bar = await r.findByRole("complementary", { name: "Load font" });
+  await userEvent.click(within(bar).getByRole("button", { name: "Load font" }));
+  isNull(r.queryByRole("complementary", { name: "Load font" }));
+  equal(localStorage.getItem("static-site.remoteFonts.consent"), "yes");
+  equal(
+    JSON.parse(
+      localStorage.getItem("static-site.remoteFonts.selection") ?? "{}",
+    ).family,
+    "Special Elite",
+  );
   r.unmount();
 
   clear();
@@ -617,6 +628,7 @@ test("a new profile gets the Typewriter design; a chosen one stays", async () =>
   await r.findByText("Favorites");
   await new Promise((resolve) => setTimeout(resolve, 100));
   equal(document.cookie.includes("typewriter"), false);
+  isNull(r.queryByRole("complementary", { name: "Load font" }));
   r.unmount();
   clear();
 });
