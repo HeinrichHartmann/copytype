@@ -37,7 +37,6 @@ import {
 import { AppearanceWorkspace, useAppearance } from "./AppearanceWorkspace.tsx";
 import * as styles from "./AppShell.module.less";
 import { type BuildInfo } from "./build-info.ts";
-import { GettingStarted } from "./GettingStarted.tsx";
 import { KeyboardHelp } from "./KeyboardHelp.tsx";
 import { LanguageCommands } from "./LanguageSwitch.tsx";
 import { MonkLogo } from "./MonkLogo.tsx";
@@ -48,7 +47,6 @@ import { activeProfileId, themeCookieKey } from "./profiles.ts";
 
 const AppearancePage = lazy(() => import("./AppearancePage.tsx"));
 const handsFreeProp = booleanProp("prefs.practice.handsFree", true);
-const seenGuide = booleanProp("static-site.guide.seen", false);
 
 function ThemePicker() {
   const { color } = useTheme();
@@ -57,7 +55,6 @@ function ThemePicker() {
   return (
     <select
       className={styles.themePicker}
-      data-guide-target="theme"
       aria-label={de ? "Design" : "Theme"}
       title={de ? "Ein Farbdesign auswählen." : "Choose a color theme."}
       value={workspace.custom ? "custom" : color}
@@ -154,14 +151,8 @@ export function AppShell({
     Preferences.get(handsFreeProp),
   );
   const [faded, setFaded] = useState(false);
-  const [guide, setGuide] = useState<number | null>(() =>
-    Preferences.get(seenGuide) ? null : 0,
-  );
   const wasOpen = useRef(false);
   const home = pathname === "/";
-  // The old guide stays out of Home and the paste flow (scratch pad, own texts).
-  const ownText =
-    home || pathname === "/scratch" || pathname.startsWith("/custom/");
   const [menuOpen, setMenuOpen] = useState(false);
   useEffect(() => setMenuOpen(false), [pathname]);
   const de = useIntl().locale.startsWith("de");
@@ -250,23 +241,16 @@ export function AppShell({
           setFaded(false);
       }}
     >
-      {home && (
-        <MonkLogo
-          floating={true}
-          open={menuOpen}
-          onClick={() => setMenuOpen(!menuOpen)}
-        />
-      )}
+      <MonkLogo
+        home={home}
+        open={menuOpen}
+        onClick={() => (home ? setMenuOpen(!menuOpen) : void navigate("/"))}
+      />
       <nav className={styles.nav} aria-label={section ? label : undefined}>
         {section ? (
           <AppearanceNav section={section} show={show} />
         ) : (
-          <>
-            {!home && (
-              <MonkLogo floating={false} onClick={() => void navigate("/")} />
-            )}
-            <NavMenu buildInfo={buildInfo} />
-          </>
+          <NavMenu buildInfo={buildInfo} />
         )}
       </nav>
       <main className={styles.main}>
@@ -333,16 +317,6 @@ export function AppShell({
         <PortalContainer />
         <Toaster />
       </div>
-      {guide != null && !section && !ownText && (
-        <GettingStarted
-          step={guide}
-          move={setGuide}
-          close={() => {
-            Preferences.set(seenGuide, true);
-            setGuide(null);
-          }}
-        />
-      )}
       <CommandLine
         placeholder={de ? "Befehl eingeben" : "Type a command"}
         noMatch={de ? "Kein passender Befehl" : "No such command"}
@@ -350,7 +324,7 @@ export function AppShell({
       />
       <ProfileMenu always={home} />
       <LeaderMenu locale={de ? "de" : "en"} />
-      <KeyboardHelp onGuide={() => setGuide(0)} />
+      <KeyboardHelp />
     </div>
   );
 }

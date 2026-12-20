@@ -65,8 +65,9 @@ export function buildPassages(
   for (const text of splitChapters(source)) {
     const start = passages.length;
     for (const paragraph of text.split(/\n{2,}/)) {
+      const lines = paragraph.split("\n");
       const cleaned = filterText(
-        joinParagraph(paragraph.split("\n")),
+        joinParagraph(lines, isVerse(lines)),
         options.codePoints,
       );
       for (const text of splitLongParagraph(cleaned)) {
@@ -76,6 +77,22 @@ export function buildPassages(
     if (passages.length > start) chapter++;
   }
   return passages;
+}
+
+/** Lines of verse are at most this long; wrapped prose runs longer. */
+export const maxVerseLine = 60;
+
+/**
+ * Whether a paragraph is verse (a poem's stanza, a song's verse) whose line
+ * breaks are part of the text, like library texts with `lineBreaks:
+ * "preserve"`: more than one line, and almost all lines short. Prose wrapped
+ * at a fixed width keeps flowing.
+ */
+export function isVerse(lines: readonly string[]): boolean {
+  const filled = lines.map((line) => line.trim()).filter(Boolean);
+  if (filled.length < 2) return false;
+  const short = filled.filter((line) => line.length <= maxVerseLine).length;
+  return short >= Math.ceil(filled.length * 0.8);
 }
 
 /** About ten lines of 80 characters, the box of the library lint. */

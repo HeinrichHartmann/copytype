@@ -125,7 +125,6 @@ function RailLink({
         )
       }
       to={to}
-      data-guide-target={to === "/books/pick" ? "text" : undefined}
       state={to === "/preferences" ? { from: pathname } : undefined}
       title={title}
     >
@@ -168,7 +167,7 @@ function LanguageSelector() {
   }
   const label = getShellStrings(locale).language;
   return (
-    <label className={extra.language} data-guide-target="language">
+    <label className={extra.language}>
       <span>{label}</span>
       <select
         className={extra.select}

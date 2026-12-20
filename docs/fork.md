@@ -52,12 +52,23 @@ upstream files.
   Suggestions (recent pastes, the book to continue, random starters drawn
   from Dhammapada, Psalms and Goethe if the typing language has them) and the
   embedded `LibraryBrowser`. The monk logo (a hooded monk at a typewriter,
-  one color) heads the rail on every screen and goes Home; on Home there is
-  no rail and the logo, fixed top left, opens it as a floating panel. The
+  one color) goes Home; on Home it opens the hidden rail. The
   same mark is the SVG favicon (`html-plugin.js` emits `favicon.svg` when
   given `faviconSvg`). `ProfileMenu` takes an `always` prop so the avatar
-  shows on Home even with one profile. The getting-started guide does not
-  open on Home, the scratch pad or own texts. A new profile (no theme cookie
+  shows on Home even with one profile. The keybr-style getting-started tour
+  was removed (with its `data-guide-target` marks, also the one in
+  `page-practice/lib/practice/Controls.tsx`). Home shows only the greeting:
+  its frame header, toolbar and status are hidden, and it forces the bare
+  practice view through the fork-owned `view` field of `PracticeFrame`
+  (`page-practice/lib/practice/frame.ts`), which `Presenter.tsx` reads via
+  `contextType` without changing the saved `prefs.practice.view`;
+  `page-practice/lib/index.ts` exports `View` for that. The logo is fixed
+  top left on every screen and never fades; the rail keeps its column on
+  Home (hidden until the logo opens it), so the paper sits at the same place
+  everywhere, and the area below the fold continues the paper. Pasted and
+  custom texts keep the line breaks of verse-like paragraphs (`isVerse` in
+  `custom-text.ts`: two or more lines, 80% of them at most 60 characters),
+  like library texts with `lineBreaks: "preserve"`. A new profile (no theme cookie
   and no settings when the app starts) gets the Typewriter design once,
   without the Google font prompt (`select(..., { askFont: false })` in
   `AppearanceWorkspace.tsx`). The former default practice page moved to

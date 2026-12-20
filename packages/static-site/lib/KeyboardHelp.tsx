@@ -3,7 +3,7 @@ import { useRef } from "react";
 import { useIntl } from "react-intl";
 import * as styles from "./AppShell.module.less";
 
-export function KeyboardHelp({ onGuide }: { onGuide: () => void }) {
+export function KeyboardHelp() {
   const de = useIntl().locale.startsWith("de");
   const label = de ? "Tastenkürzel" : "Keyboard shortcuts";
   const dialog = useRef<HTMLDialogElement>(null);
@@ -109,15 +109,6 @@ export function KeyboardHelp({ onGuide }: { onGuide: () => void }) {
             </div>
           ))}
         </dl>
-        <button
-          type="button"
-          onClick={() => {
-            dialog.current?.close();
-            onGuide();
-          }}
-        >
-          {de ? "Einführung öffnen" : "Open quick guide"}
-        </button>
         <button type="button" onClick={() => dialog.current?.close()}>
           {de ? "Schließen" : "Close"}
         </button>

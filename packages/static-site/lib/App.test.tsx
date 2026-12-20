@@ -441,17 +441,9 @@ test("a shared passage overrides the browser language and old bookmark without l
     equal(saved["lesson.books.paragraphIndex"], 1);
     equal(saved["keyboard.language"], "de");
   });
-  const guide = within(
-    await r.findByRole("complementary", { name: "Kurze Einführung" }),
-  );
-  await userEvent.click(guide.getByRole("button", { name: "Weiter" }));
-  await guide.findByRole("heading", { name: "Lesestoff finden" });
-  await userEvent.click(guide.getByRole("button", { name: "Überspringen" }));
-  equal(window.location.hash, "#/books");
   r.unmount();
   const again = render(<App pages={pages} initial={() => "de"} />);
   await again.findByRole("heading", { name: book.title });
-  isNull(again.queryByRole("complementary", { name: "Kurze Einführung" }));
 });
 
 test("the address follows the live passage without restarting practice or adding history", async () => {

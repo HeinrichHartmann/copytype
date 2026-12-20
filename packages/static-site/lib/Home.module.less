@@ -13,7 +13,8 @@
 }
 
 /* The trainer frame wants the whole window; Home keeps it to the first
-   screen and hides its chrome until the pointer comes near. */
+   screen and shows only the text: no title row, toolbar or status, whatever
+   view the person saved (the view itself is forced to bare). */
 .greeting {
   flex: 1;
   min-block-size: 0;
@@ -23,15 +24,10 @@
     block-size: 100%;
     min-block-size: 0 !important;
   }
-  h1,
+  header,
   [role="toolbar"],
   [role="status"] {
-    opacity: 0;
-    transition: opacity 180ms ease-out;
-  }
-  &:hover h1,
-  &:hover [role="toolbar"] {
-    opacity: 1;
+    display: none;
   }
 }
 
@@ -50,10 +46,28 @@
   opacity: 0.8;
 }
 
+/* Below the fold continues the sheet of the design: the same width and
+   surface as the typing paper (plain page color in designs without paper). */
 .below {
   display: grid;
   gap: 2.5rem;
+  box-sizing: border-box;
+  inline-size: calc(100% - clamp(0.75rem, 3%, 3rem));
+  /* The width of the practice frame (ScreenFrame: frame + half a column). */
+  max-inline-size: calc(70rem + 0.5 * (70rem - 2 * clamp(1rem, 4vi, 4rem)));
+  margin-inline: auto;
+  margin-block-end: 2rem;
   padding-block: 3rem;
+  background: var(--primary) var(--background-image, none) repeat 0 0 / 32rem
+    auto;
+  box-shadow:
+    0 0 0 1px var(--paper-edge, transparent),
+    0 0 1.5rem var(--paper-shadow, transparent);
+}
+
+:global(html:is([data-color="typewriter"], [data-color="typewriter-dark"]))
+  .below {
+  --paper-shadow: #0003;
 }
 
 .section {
@@ -72,29 +86,51 @@
   opacity: 0.65;
 }
 
+/* A quiet list of rows, like the library's text list. */
 .suggestions {
   display: grid;
-  gap: 0.5rem;
   list-style: none;
   margin: 0;
   padding: 0;
+  border-block-start: var(--separator-border);
 
-  a,
-  button {
-    padding: 0;
-    border: 0;
-    color: inherit;
-    background: none;
-    font: inherit;
-    text-align: start;
-    text-decoration: underline;
-    cursor: pointer;
-    text-decoration-color: color-mix(in srgb, currentcolor 35%, transparent);
-    text-underline-offset: 0.2em;
+  li {
+    border-block-end: var(--separator-border);
+  }
+}
+
+.suggestion {
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  box-sizing: border-box;
+  inline-size: 100%;
+  padding: 0.8rem 0.6rem;
+  border: 0;
+  color: inherit;
+  background: none;
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+
+  strong {
+    flex: 1;
+    font-weight: 600;
   }
 
   small {
     opacity: 0.6;
+  }
+
+  &::after {
+    content: "→";
+    opacity: 0.35;
+  }
+
+  &:hover,
+  &:focus-visible {
+    background: color-mix(in srgb, var(--text-color) 6%, transparent);
   }
 }
 

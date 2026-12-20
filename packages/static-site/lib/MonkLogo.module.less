@@ -1,9 +1,13 @@
+/* Fixed in the very top left corner, mirroring the avatar; never fades. */
 .logo {
   display: flex;
+  position: fixed;
+  inset-inline-start: 0.9rem;
+  inset-block-start: 0.6rem;
+  z-index: 20;
   gap: 0.5rem;
   align-items: center;
   block-size: 2.5rem;
-  margin-block-end: 0.75rem;
   padding: 0 0.6rem 0 0.3rem;
   border: 0;
   border-radius: 1.25rem;
@@ -14,16 +18,6 @@
   font-weight: 600;
   letter-spacing: 0.02em;
   cursor: pointer;
-}
-
-/* On Home: fixed in the very top left corner, mirroring the avatar. */
-.floating {
-  composes: logo;
-  position: fixed;
-  inset-inline-start: 0.9rem;
-  inset-block-start: 0.6rem;
-  z-index: 20;
-  margin: 0;
 }
 
 .logo:hover,

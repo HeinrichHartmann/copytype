@@ -372,7 +372,7 @@ export function Controls({
         />
       </div>
       {frame.toolbar}
-      <div className={styles.group} data-guide-target="modes">
+      <div className={styles.group}>
         <IconButton
           title={
             de

@@ -5,6 +5,7 @@ import {
   cleanText,
   type CleanupOptions,
   cleanWords,
+  isVerse,
   splitChapters,
   splitLongParagraph,
   titleOf,
@@ -62,12 +63,34 @@ test("empty chapters are dropped, passages stay in order within chapters", () =>
   );
 });
 
-test("pasting preserves paragraphs and only marked line breaks", () => {
-  const draft = cleanText("first\r\nline  \r\nsecond\r\n\r\nlast", options);
+test("prose keeps only marked line breaks", () => {
+  const long = "word ".repeat(14).trim();
+  const draft = cleanText(
+    `${long}\r\n${long}  \r\n${long}\r\n\r\nlast`,
+    options,
+  );
   deepEqual(buildPassages(draft, options), [
-    { chapter: 0, text: "first line\nsecond" },
+    { chapter: 0, text: `${long} ${long}\n${long}` },
     { chapter: 0, text: "last" },
   ]);
+});
+
+test("verse keeps its line breaks", () => {
+  deepEqual(
+    buildPassages(
+      "Two roads diverged in a yellow wood,\nAnd sorry I could not travel both\n\nOne line only",
+      options,
+    ),
+    [
+      {
+        chapter: 0,
+        text: "Two roads diverged in a yellow wood,\nAnd sorry I could not travel both",
+      },
+      { chapter: 0, text: "One line only" },
+    ],
+  );
+  equal(isVerse(["a", ""]), false);
+  equal(isVerse(["short line", "x".repeat(70), "x".repeat(70)]), false);
 });
 
 test("nothing typeable", () => {

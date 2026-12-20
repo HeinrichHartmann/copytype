@@ -1,6 +1,7 @@
 import { type Book } from "@keybr/content";
 import { KeyboardOptions } from "@keybr/keyboard";
 import { lessonProps } from "@keybr/lesson";
+import { View } from "@keybr/page-practice";
 import { useSettings } from "@keybr/settings";
 import { type ComponentType, useEffect, useState } from "react";
 import { useIntl } from "react-intl";
@@ -69,6 +70,7 @@ export function Home({
             title=""
             context={null}
             practice={practice}
+            view={View.Bare}
           />
         </div>
         <a
@@ -149,24 +151,34 @@ function Suggestions({ strings }: { readonly strings: ShellStrings }) {
       <ul className={styles.suggestions}>
         {recent.map((text) => (
           <li key={text.id}>
-            <Link to={`/custom/${text.id}`}>{text.title}</Link>{" "}
-            <small>
-              ({strings.pasted} {date(text.addedAt)})
-            </small>
+            <Link className={styles.suggestion} to={`/custom/${text.id}`}>
+              <strong>{text.title}</strong>
+              <small>
+                {strings.pasted} {date(text.addedAt)}
+              </small>
+            </Link>
           </li>
         ))}
         {resume && (
           <li>
-            <button type="button" onClick={() => open(resume)}>
-              {resume.title}
-            </button>{" "}
-            <small>· {strings.continueReading}</small>
+            <button
+              type="button"
+              className={styles.suggestion}
+              onClick={() => open(resume)}
+            >
+              <strong>{resume.title}</strong>
+              <small>{strings.continueReading}</small>
+            </button>
           </li>
         )}
         {available.map((starter) => (
           <li key={starter.label}>
-            <button type="button" onClick={() => void draw(starter)}>
-              {strings[starter.label]}
+            <button
+              type="button"
+              className={styles.suggestion}
+              onClick={() => void draw(starter)}
+            >
+              <strong>{strings[starter.label]}</strong>
             </button>
           </li>
         ))}

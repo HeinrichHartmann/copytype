@@ -109,11 +109,3 @@ export async function pasteText(page: Page, text: string): Promise<void> {
     (document.activeElement ?? document.body).dispatchEvent(event);
   }, text);
 }
-
-/** Dismisses the getting-started guide if it is showing; never waits for it. */
-export async function dismissGuide(page: Page): Promise<void> {
-  const skip = page.getByRole("button", { name: "Skip guide" });
-  if (await skip.isVisible()) {
-    await skip.click();
-  }
-}

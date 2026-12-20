@@ -2,6 +2,7 @@ import { focusTyping, useCommands } from "@keybr/commands";
 import { KeyboardProvider, useKeyboard } from "@keybr/keyboard";
 import { lessonProps, LessonType } from "@keybr/lesson";
 import { LessonReview } from "@keybr/lesson-ui";
+import { type View } from "@keybr/page-practice";
 import { ScreenFrame } from "@keybr/pages-shared";
 import { SettingsContext, useSettings } from "@keybr/settings";
 import {
@@ -36,6 +37,8 @@ export type TextPracticeProps = {
   readonly notice?: string | null;
   /** Where to remember the position; none for the scratch pad. */
   readonly positionKey?: string;
+  /** Shows this practice view instead of the saved one (Home's greeting). */
+  readonly view?: View;
 };
 
 /**
@@ -59,6 +62,7 @@ function Content({
   doneActions,
   notice = null,
   positionKey,
+  view,
 }: TextPracticeProps) {
   const strings = getShellStrings(useIntl().locale);
   const navigate = useNavigate();
@@ -255,6 +259,7 @@ function Content({
                 passages.length) - chapters[passage.chapter].paragraphIndex,
           }}
           onPracticed={onPracticed}
+          view={view}
           previousPassage={index > 0 ? () => setIndex(index - 1) : null}
           title={title}
           context={context}

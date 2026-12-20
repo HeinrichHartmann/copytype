@@ -1,4 +1,4 @@
-import { dismissGuide, expect, pasteText, step, test } from "../support.ts";
+import { expect, pasteText, step, test } from "../support.ts";
 
 const text =
   "The quick brown fox jumps over the lazy dog.\n\nSecond passage here.";
@@ -21,7 +21,6 @@ test("paste a text and type it", async ({ page }) => {
     "A pasted text is saved to My texts and opens at its own address; no guide gets in the way.",
   );
 
-  await dismissGuide(page);
   await expect(page.getByText("Passage 1/2")).toBeVisible();
   await step(page, "ready", "The caret waits at the first letter.");
 

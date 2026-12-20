@@ -26,15 +26,15 @@ export function MonkMark({ size = 24 }: { readonly size?: number }) {
 }
 
 /**
- * The Copytype logo, top left on every screen. On Home it floats in the
- * corner and opens the navigation; elsewhere it heads the rail and goes Home.
+ * The Copytype logo, fixed top left on every screen, also while typing. On
+ * Home, which hides the rail, it opens the navigation; elsewhere it goes Home.
  */
 export function MonkLogo({
-  floating,
+  home,
   open = false,
   onClick,
 }: {
-  readonly floating: boolean;
+  readonly home: boolean;
   readonly open?: boolean;
   readonly onClick: () => void;
 }) {
@@ -42,11 +42,11 @@ export function MonkLogo({
   return (
     <button
       type="button"
-      className={floating ? styles.floating : styles.logo}
+      className={styles.logo}
       data-monk-logo=""
-      title={floating ? strings.menu : strings.home}
-      aria-label={floating ? `${strings.home} · ${strings.menu}` : strings.home}
-      aria-expanded={floating ? open : undefined}
+      title={home ? strings.menu : strings.home}
+      aria-label={home ? `${strings.home} · ${strings.menu}` : strings.home}
+      aria-expanded={home ? open : undefined}
       onClick={onClick}
     >
       <MonkMark />

@@ -57,7 +57,7 @@ stay on your device. You can also append a fragment to the site's address:
 or the one-based stanza or paragraph within that chapter. Omit either to
 start at the first chapter or its first passage. Opening a passage link
 starts there even if the recipient previously bookmarked a different verse.
-The first-visit guide leaves the selected passage in place; reopen it from `?`.
+
 
 The Library (German: Bibliothek) is the sidebar entry for texts, organized in
 collections. `docs/fork.md` tracks the fork's implementation.

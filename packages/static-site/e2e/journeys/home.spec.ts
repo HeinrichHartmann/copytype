@@ -1,4 +1,4 @@
-import { dismissGuide, expect, step, test } from "../support.ts";
+import { expect, step, test } from "../support.ts";
 
 test("the home page", async ({ page }) => {
   await page.goto("/");
@@ -39,7 +39,6 @@ test("the home page", async ({ page }) => {
     "A random Dhammapada verse (seeded) opens on the library screen, where the getting-started guide still greets first-time users.",
   );
 
-  await dismissGuide(page);
   await page.keyboard.type("Be not ");
   await step(page, "typing-verse", "Typing the first words of that verse.");
 });

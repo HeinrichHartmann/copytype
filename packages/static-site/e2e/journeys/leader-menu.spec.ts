@@ -1,9 +1,8 @@
-import { dismissGuide, expect, step, test } from "../support.ts";
+import { expect, step, test } from "../support.ts";
 
 test("the leader menu", async ({ page }) => {
   await page.goto("/#/books?book=en-dhammapada&lang=en");
   await expect(page.getByText("Chapter 1 / 26 - Verse 1 / 423")).toBeVisible();
-  await dismissGuide(page);
   await step(page, "practice", "A library text before opening the menu.");
 
   await page.keyboard.press("Control+j");

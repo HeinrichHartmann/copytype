@@ -26,7 +26,7 @@ import {
 import { FormattedMessage, useIntl } from "react-intl";
 import { Controls } from "./Controls.tsx";
 import { FocusBand } from "./FocusBand.tsx";
-import { PracticeFrameContext } from "./frame.ts";
+import { type PracticeFrame, PracticeFrameContext } from "./frame.ts";
 import { Indicators } from "./Indicators.tsx";
 import * as visibilityStyles from "./keyboard-visibility.module.less";
 import {
@@ -68,6 +68,9 @@ type State = {
 };
 
 export class Presenter extends PureComponent<Props, State> {
+  // Fork: a host can force a view (Home's greeting), see frame.ts.
+  static override contextType = PracticeFrameContext;
+  declare context: PracticeFrame;
   readonly focusRef = createRef<Focusable>();
 
   override state: State = {
@@ -91,7 +94,7 @@ export class Presenter extends PureComponent<Props, State> {
       handleChangeView,
       handleHideKeyboard,
     } = this;
-    const view = focusBand ? View.Bare : this.state.view;
+    const view = focusBand ? View.Bare : (this.context.view ?? this.state.view);
     const finished =
       this.state.finished?.lesson === state.lesson ? this.state.finished : null;
     const passage = finished

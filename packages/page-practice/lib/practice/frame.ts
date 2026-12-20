@@ -1,6 +1,7 @@
 // Fork addition (not in upstream), see docs/fork.md.
 import { type ReadingPosition } from "@keybr/lesson";
 import { createContext, type ReactNode } from "react";
+import { type View } from "./keyboard-visibility.tsx";
 
 /**
  * Screen frame regions supplied by the host of the practice page. The title
@@ -24,6 +25,8 @@ export type PracticeFrame = {
   /** Jump to the first passage of a one-based chapter. */
   readonly jumpToChapter?: (chapter: number) => void;
   readonly status?: ReactNode;
+  /** Shows this view instead of the saved one, without changing the setting. */
+  readonly view?: View;
 };
 
 export const PracticeFrameContext = createContext<PracticeFrame>({});
