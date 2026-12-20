@@ -227,13 +227,13 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
   }
 }
 
-// A finished card slides to the side and fades; the next one comes in from the
-// other side. The leaving card is a copy (see card-transition.tsx) in a layer
-// of its own, which shows only the card and its imprint.
+// A finished card slides out of the screen to the left, while the next one
+// slides in from the right, like a conveyor; no fading. The leaving card is a
+// copy (see card-transition.tsx) in a layer of its own, which shows only the
+// card and its imprint.
 @keyframes card-in {
   from {
-    opacity: 0;
-    transform: translateX(6%);
+    transform: translateX(110vi);
   }
 }
 
@@ -243,8 +243,13 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
     section[data-entering]:has(> header):has([data-practice-passage]) {
     > div:has([data-practice-passage]),
     > header h1 {
-      animation: card-in 800ms ease-out 150ms both;
+      animation: card-in 750ms cubic-bezier(0.55, 0, 0.25, 1) both;
     }
+  }
+
+  html:is([data-color="typewriter"], [data-color="typewriter-dark"])
+    body:has(section[data-entering]) {
+    overflow-inline: hidden;
   }
 
   html:is([data-color="typewriter"], [data-color="typewriter-dark"])
@@ -253,8 +258,7 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
     section:has(> header):has([data-practice-passage]) {
     > div:has([data-practice-passage]),
     > header h1 {
-      opacity: 0;
-      transform: translateX(-10%);
+      transform: translateX(-110vi);
     }
   }
 }
@@ -272,22 +276,8 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
 
   > div:has([data-practice-passage]),
   > header h1 {
-    transition:
-      transform 1000ms ease-in-out,
-      opacity 900ms ease-in-out;
+    visibility: visible;
+    transition: transform 750ms cubic-bezier(0.55, 0, 0.25, 1);
     animation: none;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html:is([data-color="typewriter"], [data-color="typewriter-dark"])
-    body:not(:has([data-home]))
-    [data-ghost][data-leaving]
-    section:has(> header):has([data-practice-passage]) {
-    > div:has([data-practice-passage]),
-    > header h1 {
-      opacity: 0;
-      transition: opacity 600ms ease-in-out;
-    }
   }
 }

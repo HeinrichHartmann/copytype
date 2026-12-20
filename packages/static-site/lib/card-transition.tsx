@@ -34,6 +34,8 @@ export function CardTransition() {
         "section:has(> header):has([data-practice-passage])",
       );
       if (section == null) return;
+      // With reduced motion the card just changes.
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       const { left, top, width, height } = section.getBoundingClientRect();
       const ghost = document.createElement("div");
       ghost.dataset.ghost = "";
@@ -43,13 +45,19 @@ export function CardTransition() {
         position: "fixed",
         zIndex: "5",
         pointerEvents: "none",
+        inset: "0",
+        overflow: "hidden",
+      });
+      const copy = section.cloneNode(true) as HTMLElement;
+      // The copy stays where the section is; the card leaves the screen.
+      Object.assign(copy.style, {
+        position: "absolute",
         left: `${left}px`,
         top: `${top}px`,
         width: `${width}px`,
         height: `${height}px`,
-        overflow: "hidden",
+        minBlockSize: "0",
       });
-      const copy = section.cloneNode(true) as HTMLElement;
       copy.querySelectorAll("textarea").forEach((e) => e.remove());
       ghost.append(copy);
       section.setAttribute("data-entering", "");
@@ -58,7 +66,7 @@ export function CardTransition() {
       requestAnimationFrame(() => {
         requestAnimationFrame(() => ghost.setAttribute("data-leaving", ""));
       });
-      setTimeout(() => ghost.remove(), 1100);
+      setTimeout(() => ghost.remove(), 900);
     };
     document.addEventListener("copytype:passage-done", done);
     return () => document.removeEventListener("copytype:passage-done", done);
