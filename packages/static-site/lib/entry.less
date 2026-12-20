@@ -227,13 +227,14 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
   }
 }
 
-// A finished card slides out of the screen to the left, while the next one
-// slides in from the right, like a conveyor; no fading. The leaving card is a
-// copy (see card-transition.tsx) in a layer of its own, which shows only the
-// card and its imprint.
+// A finished card leaves upwards, out of the screen, while the next one rises
+// in from below; no fading. The leaving card is a copy (see
+// card-transition.tsx) in a layer of its own, which shows only the card and
+// its imprint. The leaving card speeds up as it goes, the new one slows down
+// as it arrives.
 @keyframes card-in {
   from {
-    transform: translateX(110vi);
+    transform: translateY(var(--enter, 100vb));
   }
 }
 
@@ -243,13 +244,14 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
     section[data-entering]:has(> header):has([data-practice-passage]) {
     > div:has([data-practice-passage]),
     > header h1 {
-      animation: card-in 750ms cubic-bezier(0.55, 0, 0.25, 1) both;
+      will-change: transform;
+      animation: card-in 600ms cubic-bezier(0.16, 0.84, 0.3, 1) both;
     }
   }
 
   html:is([data-color="typewriter"], [data-color="typewriter-dark"])
     body:has(section[data-entering]) {
-    overflow-inline: hidden;
+    overflow: hidden;
   }
 
   html:is([data-color="typewriter"], [data-color="typewriter-dark"])
@@ -258,7 +260,7 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
     section:has(> header):has([data-practice-passage]) {
     > div:has([data-practice-passage]),
     > header h1 {
-      transform: translateX(-110vi);
+      transform: translateY(var(--exit, -100vb));
     }
   }
 }
@@ -277,7 +279,8 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
   > div:has([data-practice-passage]),
   > header h1 {
     visibility: visible;
-    transition: transform 750ms cubic-bezier(0.55, 0, 0.25, 1);
+    will-change: transform;
+    transition: transform 550ms cubic-bezier(0.5, 0, 0.9, 0.6);
     animation: none;
   }
 }
