@@ -23,7 +23,8 @@ upstream files.
 - `packages/static-site/e2e/`, `playwright.config.ts`, `scripts/gallery.js`,
   `gallery/baseline/` and `.github/workflows/e2e.yml`: Playwright journeys
   against the built site, a screenshot gallery (`npm run gallery`) and a CI
-  workflow. `scripts/static-server.js` gained an optional `port`. See the
+  workflow; `pages.yml` also publishes the gallery at `/gallery/`.
+  `scripts/static-server.js` gained an optional `port`. See the
   package README.
 - `packages/static-site/lib/TextPractice.tsx`, `ScratchPage.tsx`,
   `CustomShelf.tsx`, `custom-library.ts`, `text-import.ts`, `custom-text.ts`,

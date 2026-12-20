@@ -36,6 +36,28 @@ jobs:
           STATIC_SITE_REPOSITORY_URL: ${{ github.server_url }}/${{ github.repository }}
       - name: Check static references
         run: npm run check-static -w @keybr/static-site
+      # The journey gallery is served at /gallery/ next to the app. A broken
+      # gallery must not block the app: the journeys run with
+      # continue-on-error and a note replaces the gallery if they fail.
+      - name: Install Playwright Chromium
+        id: browser
+        continue-on-error: true
+        run: npx playwright install --with-deps chromium
+        working-directory: packages/static-site
+      - name: Run journeys
+        id: journeys
+        if: steps.browser.outcome == 'success'
+        continue-on-error: true
+        run: npm run e2e -w @keybr/static-site
+        env:
+          CI: "true"
+      - name: Add gallery to the site
+        if: always()
+        continue-on-error: true
+        run: >-
+          node packages/static-site/scripts/gallery.js
+          --publish packages/static-site/build
+          ${{ steps.journeys.outcome != 'success' && '--failed' || '' }}
       - uses: actions/upload-pages-artifact@v5
         with:
           path: packages/static-site/build

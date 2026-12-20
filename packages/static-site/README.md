@@ -216,7 +216,10 @@ To add a journey, copy a spec in `e2e/journeys/`, import `test`, `expect`,
 text over CSS classes. Add the journey name to `journeyOrder` in
 `scripts/gallery.js` to place it in the index. The tests are served by
 `e2e/serve.js` (the static server of `check-runtime`, `*.data` as
-`application/octet-stream`); `.github/workflows/e2e.yml` runs them in CI.
+`application/octet-stream`); `.github/workflows/e2e.yml` runs them in CI. The Pages workflow also runs
+them and publishes the gallery and the baseline at `/gallery/` and
+`/gallery/baseline/` (`node scripts/gallery.js --publish build`); if the
+journeys fail, the site is still published, with a note in the gallery.
 
 ## Deployment
 
