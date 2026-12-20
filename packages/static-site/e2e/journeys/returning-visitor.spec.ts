@@ -4,7 +4,7 @@ import { expect, step } from "../support.ts";
 
 test("a returning visitor in dark mode", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByText("Copytype", { exact: true })).toBeVisible();
+  await expect(page.getByRole("button", { name: /^Copytype/ })).toBeVisible();
   await step(
     page,
     "home",
@@ -72,7 +72,7 @@ async function hoverHome(page: Page): Promise<void> {
 test.describe("Home rules", () => {
   test.beforeEach(async ({ page }) => {
     await page.goto("/");
-    await expect(page.getByText("Copytype", { exact: true })).toBeVisible();
+    await expect(page.getByRole("button", { name: /^Copytype/ })).toBeVisible();
     await page.waitForLoadState("networkidle");
     await hoverHome(page);
   });

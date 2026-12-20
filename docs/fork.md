@@ -45,7 +45,18 @@ upstream files.
   its rail entry are gone; its "Past texts"
   (`static-site.customText.history`) move to the Custom shelf once.
 - `packages/static-site/lib/Home.tsx`, `Home.module.less`, `MonkLogo.tsx`,
-  `MonkLogo.module.less` and `assets/favicon.svg`: Home at `#/` (wireframes 1
+  `MonkLogo.module.less`, `logo.generated.ts`, `scripts/build-logo.js`,
+  `assets/logo/` and `assets/favicon.svg`: the logo (traced from
+  `assets/logo/source.png` with `trace.py`; `build-logo.js` turns the SVGs
+  into path data drawn inline in the ink of the design: the stacked logo is
+  the letterhead on Home's paper, the horizontal one the small logo top
+  left, the bold mark the favicon). Home's greeting ends in a short finish on
+  the same paper ("Well done.", time, words per minute, accuracy, computed
+  from the `Result` that `LessonCompletedContext` hands to `onPracticed`),
+  with a link that scrolls to the library, instead of the statistics; a cue
+  at the bottom of the paper does the same before. Courier Prime, the font
+  of the Typewriter design, is bundled by upstream (`@fontsource`), so it
+  needs no consent; only Special Elite and the other Google fonts do. Home at `#/` (wireframes 1
   and 2). The first screen types a greeting from `strings.ts` (`greeting`)
   through `TextPractice`, with the trainer's title row, toolbar and status
   faded until hover; below the fold come Favorites (empty hint for now),

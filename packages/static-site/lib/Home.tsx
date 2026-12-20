@@ -12,7 +12,11 @@ import { type CustomText, listTexts } from "./custom-library.ts";
 import * as styles from "./Home.module.less";
 import { selectBook, selectedBook } from "./library.ts";
 import { LibraryBrowser } from "./LibraryBrowser.tsx";
-import { type CustomPracticeProps } from "./pages/custom-text.tsx";
+import { Letterhead } from "./MonkLogo.tsx";
+import {
+  type CustomPracticeProps,
+  type PracticeResult,
+} from "./pages/custom-text.tsx";
 import { passageCount, randomIn, shortText } from "./random-passage.ts";
 import { getShellStrings, type ShellStrings } from "./strings.ts";
 import { TextPractice } from "./TextPractice.tsx";
@@ -60,33 +64,31 @@ export function Home({
   readonly practice: ComponentType<CustomPracticeProps>;
 }) {
   const strings = getShellStrings(useIntl().locale);
+  const [round, setRound] = useState(0);
   return (
     <div className={styles.home} data-home="">
       <section className={styles.first}>
+        <div className={styles.letterhead} aria-hidden="true">
+          <Letterhead width={240} />
+        </div>
         <div className={styles.greeting}>
           <TextPractice
-            key={strings.greeting}
+            key={`${strings.greeting}:${round}`}
             source={strings.greeting}
             title=""
             context={null}
             practice={practice}
             view={View.Bare}
+            finish={(result) => (
+              <Finish
+                strings={strings}
+                result={result}
+                again={() => setRound(round + 1)}
+              />
+            )}
           />
         </div>
-        <a
-          className={styles.more}
-          href="#below"
-          title={strings.moreBelow}
-          aria-label={strings.moreBelow}
-          onClick={(event) => {
-            event.preventDefault();
-            document
-              .getElementById("home-below")
-              ?.scrollIntoView({ behavior: "smooth" });
-          }}
-        >
-          ⌄
-        </a>
+        <ScrollCue className={styles.cue} label={strings.scrollCue} />
       </section>
       <div id="home-below" className={styles.below}>
         <section className={styles.section} aria-labelledby="home-favorites">
@@ -98,6 +100,94 @@ export function Home({
           <LibraryBrowser />
         </section>
       </div>
+    </div>
+  );
+}
+
+function scrollBelow() {
+  document.getElementById("home-below")?.scrollIntoView({ behavior: "smooth" });
+}
+
+/** A link to the part below the fold: a click or Enter scrolls there. */
+function ScrollCue({
+  className,
+  label,
+  autoFocus = false,
+}: {
+  readonly className: string;
+  readonly label: string;
+  readonly autoFocus?: boolean;
+}) {
+  return (
+    <a
+      className={className}
+      href="#home-below"
+      autoFocus={autoFocus}
+      onClick={(event) => {
+        event.preventDefault();
+        scrollBelow();
+      }}
+    >
+      {label} <span aria-hidden="true">↓</span>
+    </a>
+  );
+}
+
+/** Words (five characters) per minute. */
+export function wordsPerMinute({ time, length }: PracticeResult): number {
+  return time > 0 ? Math.round(length / 5 / (time / 60000)) : 0;
+}
+
+export function accuracyPercent({ length, errors }: PracticeResult): number {
+  return length > 0
+    ? Math.max(0, Math.round((1 - errors / length) * 100))
+    : 100;
+}
+
+/** Replaces the statistics after the greeting: a few numbers and the way on. */
+export function Finish({
+  strings,
+  result,
+  again,
+}: {
+  readonly strings: ShellStrings;
+  readonly result: PracticeResult | null;
+  readonly again: () => void;
+}) {
+  return (
+    <div className={styles.finish}>
+      <p className={styles.wellDone}>{strings.wellDone}</p>
+      {result != null && (
+        <dl className={styles.numbers}>
+          <div>
+            <dt>{strings.time}</dt>
+            <dd>
+              {strings.seconds.replace(
+                "{n}",
+                String(Math.round(result.time / 1000)),
+              )}
+            </dd>
+          </div>
+          <div>
+            <dt>{strings.speed}</dt>
+            <dd>
+              {strings.wpm.replace("{n}", String(wordsPerMinute(result)))}
+            </dd>
+          </div>
+          <div>
+            <dt>{strings.accuracy}</dt>
+            <dd>{accuracyPercent(result)} %</dd>
+          </div>
+        </dl>
+      )}
+      <ScrollCue
+        className={styles.onward}
+        label={strings.scrollToLibrary}
+        autoFocus={true}
+      />
+      <button type="button" className={styles.again} onClick={again}>
+        {strings.typeAgain}
+      </button>
     </div>
   );
 }

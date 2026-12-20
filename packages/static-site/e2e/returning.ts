@@ -74,7 +74,7 @@ async function build(browser: Browser, baseURL: string): Promise<StorageState> {
   const page = await context.newPage();
   await makeDeterministic(page);
   await page.goto("/");
-  await page.getByText("Copytype", { exact: true }).waitFor();
+  await page.getByRole("button", { name: /^Copytype/ }).waitFor();
   await page.evaluate(() => {
     localStorage.setItem("prefs.practice.view", JSON.stringify("normal"));
     localStorage.setItem("static-site.guide.seen", JSON.stringify(true));

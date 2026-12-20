@@ -5,7 +5,7 @@ const text =
 
 test("paste a text and type it", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByText("Copytype", { exact: true })).toBeVisible();
+  await expect(page.getByRole("button", { name: /^Copytype/ })).toBeVisible();
   await step(
     page,
     "first-visit",

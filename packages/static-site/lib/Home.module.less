@@ -5,6 +5,7 @@
 /* The first screen: only the greeting to type, and a hint that there is more. */
 .first {
   display: flex;
+  position: relative;
   flex-direction: column;
   justify-content: center;
   box-sizing: border-box;
@@ -31,19 +32,105 @@
   }
 }
 
-.more {
-  align-self: center;
-  padding: 0.25rem 1rem;
+/* The head of the letter: the monk and the name, set on the paper. */
+.letterhead {
+  display: flex;
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: 4.5rem;
+  z-index: 1;
+  flex-direction: column;
+  gap: 0.4rem;
+  align-items: center;
+  color: var(--textinput--hit__color, var(--text-color));
+  opacity: 0.8;
+  font-family: "Courier Prime", monospace;
+  font-size: 1.5rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+.cue,
+.onward {
   color: inherit;
-  opacity: 0.4;
-  font-size: 1.6rem;
-  line-height: 1;
+  opacity: 0.6;
+  font-family: "Courier Prime", monospace;
   text-decoration: none;
 }
 
-.more:hover,
-.more:focus-visible {
-  opacity: 0.8;
+.onward {
+  opacity: 0.85;
+  font-size: 1.2rem;
+}
+
+.cue {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 2.5rem;
+  z-index: 1;
+  inline-size: max-content;
+  margin-inline: auto;
+}
+
+.cue:hover,
+.cue:focus-visible,
+.onward:hover,
+.onward:focus-visible {
+  opacity: 1;
+}
+
+/* The end screen is a plain frame: give it the width of the practice frame. */
+.greeting section:has(.finish) {
+  max-inline-size: calc(70rem + 0.5 * (70rem - 2 * clamp(1rem, 4vi, 4rem)));
+}
+
+.first:has(.finish) .cue {
+  display: none;
+}
+
+.finish {
+  display: grid;
+  gap: 1.5rem;
+  justify-items: center;
+  padding-block: 18rem 4rem;
+  font-family: "Courier Prime", monospace;
+  text-align: center;
+}
+
+.wellDone {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 3rem;
+  justify-content: center;
+  margin: 0;
+
+  dt {
+    opacity: 0.6;
+    font-size: 0.85em;
+  }
+
+  dd {
+    margin: 0;
+    font-size: 1.2em;
+  }
+}
+
+.again {
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: none;
+  opacity: 0.55;
+  font: inherit;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  cursor: pointer;
 }
 
 /* Below the fold continues the sheet of the design: the same width and

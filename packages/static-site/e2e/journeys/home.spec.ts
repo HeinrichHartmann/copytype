@@ -2,7 +2,7 @@ import { expect, step, test } from "../support.ts";
 
 test("the home page", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByText("Copytype", { exact: true })).toBeVisible();
+  await expect(page.getByRole("button", { name: /^Copytype/ })).toBeVisible();
   await page.emulateMedia({ colorScheme: "dark" });
   await step(
     page,
@@ -78,7 +78,7 @@ const greeting =
 test.describe("Home rules (fresh profile)", () => {
   test("types the greeting in Courier Prime", async ({ page }) => {
     await page.goto("/");
-    await expect(page.getByText("Copytype", { exact: true })).toBeVisible();
+    await expect(page.getByRole("button", { name: /^Copytype/ })).toBeVisible();
     const family = await page
       .getByText("Welcome", { exact: false })
       .first()
@@ -106,7 +106,9 @@ test.describe("Home rules (fresh profile)", () => {
   test.describe("after the greeting", () => {
     test.beforeEach(async ({ page }) => {
       await page.goto("/");
-      await expect(page.getByText("Copytype", { exact: true })).toBeVisible();
+      await expect(
+        page.getByRole("button", { name: /^Copytype/ }),
+      ).toBeVisible();
       await page.evaluate(() => document.fonts.ready);
       await page.waitForLoadState("networkidle");
       await page.keyboard.type(greeting);
@@ -116,14 +118,14 @@ test.describe("Home rules (fresh profile)", () => {
     });
 
     test("shows no empty statistics screen", async ({ page }) => {
-      test.fail(true, "Finishing shows an empty statistics screen");
       await expect(page.getByText("Practice again")).toHaveCount(0);
       await expect(page.getByText("View progress")).toHaveCount(0);
     });
 
     test("shows a scroll-down cue", async ({ page }) => {
-      test.fail(true, "There is no visible scroll-down cue yet");
-      await expect(page.getByText(/scroll down/i)).toBeVisible();
+      await expect(
+        page.getByText(/scroll down/i).filter({ visible: true }),
+      ).toBeVisible();
     });
   });
 });

@@ -82,7 +82,6 @@ export type ShellStrings = {
   readonly greeting: string;
   readonly home: string;
   readonly menu: string;
-  readonly moreBelow: string;
   readonly favorites: string;
   readonly favoritesHint: string;
   readonly suggestions: string;
@@ -92,6 +91,17 @@ export type ShellStrings = {
   readonly randomDhammapada: string;
   readonly randomPsalm: string;
   readonly randomGoethe: string;
+  readonly wellDone: string;
+  readonly time: string;
+  readonly speed: string;
+  readonly accuracy: string;
+  /** `{n}` is replaced by the number. */
+  readonly wpm: string;
+  /** `{n}` is replaced by the number. */
+  readonly seconds: string;
+  readonly scrollToLibrary: string;
+  readonly scrollCue: string;
+  readonly typeAgain: string;
 };
 
 const en: ShellStrings = {
@@ -176,7 +186,6 @@ const en: ShellStrings = {
     "Welcome to Copytype. Get started by pasting a text or selecting one from the library.",
   home: "Copytype",
   menu: "Menu",
-  moreBelow: "More below",
   favorites: "Favorites",
   favoritesHint: "Star a text, a folder or a random source to keep it here.",
   suggestions: "Suggestions",
@@ -185,6 +194,15 @@ const en: ShellStrings = {
   randomDhammapada: "A random verse of the Dhammapada",
   randomPsalm: "A random Psalm",
   randomGoethe: "A random poem by Goethe",
+  wellDone: "Well done.",
+  time: "Time",
+  speed: "Speed",
+  accuracy: "Accuracy",
+  wpm: "{n} words per minute",
+  seconds: "{n} seconds",
+  scrollToLibrary: "Scroll down for the library",
+  scrollCue: "Scroll down for texts to type",
+  typeAgain: "Type it again",
 };
 
 const de: ShellStrings = {
@@ -270,7 +288,6 @@ const de: ShellStrings = {
     "Willkommen bei Copytype. Füge einen Text ein oder wähle einen aus der Bibliothek, um anzufangen.",
   home: "Copytype",
   menu: "Menü",
-  moreBelow: "Weiter unten",
   favorites: "Favoriten",
   favoritesHint:
     "Markiere einen Text, einen Ordner oder eine Zufallsquelle mit einem Stern, um sie hier zu behalten.",
@@ -280,6 +297,15 @@ const de: ShellStrings = {
   randomDhammapada: "Ein zufälliger Vers aus dem Dhammapada",
   randomPsalm: "Ein zufälliger Psalm",
   randomGoethe: "Ein zufälliges Gedicht von Goethe",
+  wellDone: "Gut gemacht.",
+  time: "Zeit",
+  speed: "Tempo",
+  accuracy: "Genauigkeit",
+  wpm: "{n} Wörter pro Minute",
+  seconds: "{n} Sekunden",
+  scrollToLibrary: "Weiter unten geht es zur Bibliothek",
+  scrollCue: "Weiter unten findest du Texte zum Abtippen",
+  typeAgain: "Noch einmal tippen",
 };
 
 const table: Readonly<Record<LocaleId, ShellStrings>> = { en, de };

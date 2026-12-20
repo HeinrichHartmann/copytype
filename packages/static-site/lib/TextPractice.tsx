@@ -18,7 +18,10 @@ import { useIntl } from "react-intl";
 import { useNavigate } from "react-router";
 import { ChapterJump } from "./ChapterJump.tsx";
 import { buildPassages, titleOf } from "./custom-text.ts";
-import { type CustomPracticeProps } from "./pages/custom-text.tsx";
+import {
+  type CustomPracticeProps,
+  type PracticeResult,
+} from "./pages/custom-text.tsx";
 import { randomInText } from "./random-passage.ts";
 import { getShellStrings } from "./strings.ts";
 import * as styles from "./TextPractice.module.less";
@@ -39,6 +42,11 @@ export type TextPracticeProps = {
   readonly positionKey?: string;
   /** Shows this practice view instead of the saved one (Home's greeting). */
   readonly view?: View;
+  /**
+   * Replaces the end screen (the statistics) once the whole text is typed;
+   * gets the numbers of the last passage, or null if it was skipped.
+   */
+  readonly finish?: (result: PracticeResult | null) => ReactNode;
 };
 
 /**
@@ -63,6 +71,7 @@ function Content({
   notice = null,
   positionKey,
   view,
+  finish,
 }: TextPracticeProps) {
   const strings = getShellStrings(useIntl().locale);
   const navigate = useNavigate();
@@ -115,7 +124,9 @@ function Content({
       ),
     [passages],
   );
-  const onPracticed = useCallback(() => {
+  const [last, setLast] = useState<PracticeResult | null>(null);
+  const onPracticed = useCallback((result?: PracticeResult) => {
+    setLast(result ?? null);
     setIndex((index) => index + 1);
   }, []);
 
@@ -198,6 +209,14 @@ function Content({
         bottomBar={status}
       >
         <p role="alert">{strings.nothingTypeable}</p>
+      </ScreenFrame>
+    );
+  }
+  if ((passage == null || index >= passages.length) && finish != null) {
+    // On the same paper as the text (see the writing themes).
+    return (
+      <ScreenFrame title={title} context={context}>
+        <div data-practice-passage="">{finish(last)}</div>
       </ScreenFrame>
     );
   }
