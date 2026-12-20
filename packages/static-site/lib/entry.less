@@ -72,3 +72,161 @@ html[data-color="light"] {
   --copytype-logo-gold: light-dark(#a8843b, #c9a45a);
   --copytype-logo-color: var(--copytype-logo-word);
 }
+
+// The typing view of the typewriter designs: a card on a desk, like the Home
+// greeting. The title and toolbar stay on the desk; the text sits on a
+// postcard-sized sheet with the monk as a small signature in its corner.
+html:is([data-color="typewriter"], [data-color="typewriter-dark"])
+  body:not(:has([data-home])) {
+  &:has(section > header):has([data-practice-passage]) {
+    background-color: var(--paper-surround);
+    background-image: none;
+  }
+
+  section:has(> header):has([data-practice-passage]) {
+    --card-width: 84rem;
+
+    // The regions are placed on a grid so that the title can share the cell
+    // of the card: breadcrumb and toolbar on the desk, the title imprinted at
+    // the head of the card, the status bar below.
+    --card-inline-size: min(
+      var(--card-width),
+      100%,
+      calc((100dvb - 18rem) * 1.5)
+    );
+
+    // The imprint: the monk and the title of the text, printed side by side at
+    // the foot of the card, on the left edge of the text.
+    --card-pad: clamp(2rem, 6vi, 5rem);
+    --card-text-inset: 2.2rem;
+    --monk-size: 3.6rem;
+    --monk-height: calc(var(--monk-size) * 237 / 325);
+    --foot: 3rem;
+
+    display: grid;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr);
+
+    inline-size: 100%;
+    max-inline-size: calc(var(--card-width) + 2 * var(--frame-gutter));
+    background: none;
+    box-shadow: none;
+
+    > header,
+    > header div:has(h1) {
+      display: contents;
+    }
+
+    > *,
+    > header > *,
+    > header div:has(h1) > * {
+      grid-column: 1;
+    }
+
+    // The breadcrumb, the title actions and the toolbar sit on the desk.
+    > header div:has(h1) > :not(h1),
+    > header > div:not(:has(h1)) {
+      inline-size: min(var(--card-width), 100%);
+      margin-inline: auto;
+    }
+
+    > header div:has(h1) > :not(h1) {
+      grid-row: 1;
+    }
+
+    > header > div:not(:has(h1)) {
+      grid-row: 2;
+    }
+
+    > header h1 {
+      position: relative;
+      z-index: 1;
+      grid-row: 3;
+      grid-column: 1;
+      align-self: start;
+      justify-self: center;
+      box-sizing: border-box;
+      inline-size: var(--card-inline-size);
+      // The foot line of the card (its height follows the 3:2 shape): a box
+      // exactly as high as the monk, on the same line, with the text centered
+      // in it, so that the two share one center line.
+      block-size: var(--monk-height);
+      margin-block-start: calc(
+        2rem + var(--card-inline-size) / 1.5 - var(--foot) - var(--monk-height)
+      );
+      padding: 0 var(--card-pad) 0
+        calc(
+          var(--card-pad) + var(--card-text-inset) + var(--monk-size) + 1.4rem
+        );
+      overflow: hidden;
+      opacity: 0.8;
+      // A quiet printed imprint, set apart from the typewriter text.
+      font-family:
+        "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua",
+        Georgia, serif;
+      font-size: 1.4rem;
+      font-weight: 500;
+      line-height: var(--monk-height);
+      letter-spacing: 0.06em;
+      text-align: start;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      pointer-events: none;
+      font-variant-caps: all-small-caps;
+
+      > span {
+        margin-inline-start: 0.5em;
+        opacity: 0.8;
+        font-weight: 400;
+      }
+    }
+
+    > :last-child:not(:has([data-practice-passage])) {
+      grid-row: 4;
+    }
+
+    > div:has([data-practice-passage]) {
+      position: relative;
+      flex: 0 0 auto;
+      grid-row: 3;
+      grid-column: 1;
+      align-self: start;
+      box-sizing: border-box;
+      inline-size: var(--card-inline-size);
+      aspect-ratio: 3 / 2;
+      margin-inline: auto;
+      margin-block: 2rem 0;
+      padding: clamp(2rem, 6vi, 5rem);
+      background: var(--primary) var(--background-image, none) repeat 0 0 /
+        32rem auto;
+      box-shadow:
+        0 0 0 1px var(--paper-edge, #0002),
+        0 0.25rem 1.5rem #0003;
+
+      // The verse fit caps prose at a small size; on the card it is set a bit
+      // larger and wraps to the card.
+      [style*="min-block-size"] {
+        inline-size: 100% !important;
+        font-size: clamp(2rem, 1.9vi, 2.4rem) !important;
+
+        * {
+          text-wrap: balance;
+        }
+      }
+
+      // The monk as a signature, in the bottom right corner.
+      &::after {
+        content: "";
+        position: absolute;
+        inset-inline-start: calc(var(--card-pad) + var(--card-text-inset));
+        inset-block-end: var(--foot);
+        inline-size: var(--monk-size);
+        aspect-ratio: 325 / 237;
+        background: var(--copytype-logo-mark);
+        opacity: 0.55;
+        pointer-events: none;
+        mask: url("../assets/logo/mark.svg") center / contain no-repeat;
+      }
+    }
+  }
+}
