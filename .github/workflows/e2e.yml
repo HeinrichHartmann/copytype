@@ -2,11 +2,11 @@ name: E2E journeys
 
 # Fork-only workflow (not in upstream). Builds the static site, runs the
 # Playwright journeys against it and uploads the screenshot gallery.
+# Manual only: the journeys are slow and run when reviewing a release
+# (`gh workflow run e2e.yml`), not on every push.
 
 on:
-  push:
-    branches: [main]
-  pull_request:
+  workflow_dispatch:
 
 jobs:
   e2e:

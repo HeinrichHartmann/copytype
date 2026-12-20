@@ -39,8 +39,10 @@ jobs:
       # The journey gallery is served at /gallery/ next to the app. A broken
       # gallery must not block the app: the journeys run with
       # continue-on-error and a note replaces the gallery if they fail.
+      # Only on a manual run (release review): `gh workflow run pages.yml`.
       - name: Install Playwright Chromium
         id: browser
+        if: github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: npx playwright install --with-deps chromium
         working-directory: packages/static-site
@@ -52,7 +54,7 @@ jobs:
         env:
           CI: "true"
       - name: Add gallery to the site
-        if: always()
+        if: always() && github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: >-
           node packages/static-site/scripts/gallery.js

@@ -62,11 +62,14 @@ guessing the imports.
 To run compile/test for one package (with its dependency graph) instead of the whole repo, use
 lage's scoping, e.g. `npx lage test --scope @keybr/lesson`.
 
-### Seeing UI changes
+### Seeing UI changes and tests
 
-After UI changes run `npm run gallery` and look at the screenshots in
-`packages/static-site/gallery/out/` (open `index.html`). Compare with
-`gallery/baseline/`. See `packages/static-site/README.md`.
+During feature work run only the most relevant tests (the unit test files and,
+if needed, the one Playwright journey for the change). Never run the full
+suite or all journeys while developing; they are slow. To check visuals, take
+screenshots of the affected screens and look at them. The full journey gallery
+(`npm run gallery`, `gh workflow run pages.yml`) is for release reviews. See
+`packages/static-site/README.md`.
 
 ## Architecture
 
