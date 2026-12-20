@@ -203,6 +203,13 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
         0 0 0 1px var(--paper-edge, #0002),
         0 0.25rem 1.5rem #0003;
 
+      // The verse fit caps prose at a small size; on the card it is set a bit
+      // larger and wraps to the card.
+      [style*="min-block-size"] {
+        inline-size: 100% !important;
+        font-size: clamp(2rem, 1.9vi, 2.4rem) !important;
+      }
+
       // The monk as a signature, in the bottom right corner.
       &::after {
         content: "";
@@ -281,33 +288,6 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
     > header h1 {
       opacity: 0;
       transition: opacity 600ms ease-in-out;
-    }
-  }
-}
-
-// The text is a block of one default width, centered on the card, so that it
-// does not jump from verse to verse. The verse fit sizes the block to its
-// longest line and offsets it by itself: all of that is replaced by a fixed
-// measure whose left edge is also the left edge of the imprint at the foot.
-// The text size is set here as well.
-html:is([data-color="typewriter"], [data-color="typewriter-dark"])
-  body:not(:has([data-home]))
-  section:has(> header):has([data-practice-passage])
-  > div:has([data-practice-passage]) {
-  div:has(> [style*="min-block-size"]),
-  div:has(> div > [style*="min-block-size"]) {
-    inset-inline-start: 0 !important;
-    inline-size: 100%;
-  }
-
-  [style*="min-block-size"] {
-    inline-size: calc(100% - 2 * var(--card-text-inset)) !important;
-    margin-inline: auto !important;
-    padding-inline: 0 !important;
-    font-size: clamp(2rem, 1.9vi, 2.4rem) !important;
-
-    > * {
-      margin-inline: 0 !important;
     }
   }
 }
