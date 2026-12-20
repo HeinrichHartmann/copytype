@@ -44,12 +44,14 @@ export function contentTypeOf(path, { mapData = false } = {}) {
  * @param {string} options.dir Directory to serve.
  * @param {string} [options.basePath] URL path prefix, ends with a slash.
  * @param {boolean} [options.mapData] Serve `*.data` as application/octet-stream.
+ * @param {number} [options.port] Port to listen on, 0 picks a free one.
  * @returns {Promise<{port: number, close: () => Promise<void>}>}
  */
 export async function startServer({
   dir,
   basePath = "/a/b/typing/",
   mapData = false,
+  port = 0,
 }) {
   const server = createServer((req, res) => {
     handle(req, res).catch((err) => {
@@ -92,7 +94,7 @@ export async function startServer({
 
   await new Promise((resolve, reject) => {
     server.once("error", reject);
-    server.listen(0, "127.0.0.1", resolve);
+    server.listen(port, "127.0.0.1", resolve);
   });
 
   return {

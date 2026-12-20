@@ -21,6 +21,7 @@
     "clean": "lage clean --no-cache",
     "compile": "lage compile --no-cache",
     "test": "lage test --no-cache",
+    "gallery": "npm run gallery -w @keybr/static-site",
     "lint": "eslint '{**/*,*}.{js,ts,tsx}'",
     "lint-fix": "eslint '{**/*,*}.{js,ts,tsx}' --fix",
     "stylelint": "stylelint '{**/*,*}.{less,css}'",
