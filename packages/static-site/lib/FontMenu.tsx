@@ -16,6 +16,7 @@ import {
   useState,
 } from "react";
 import { useIntl } from "react-intl";
+import specialEliteSample from "../assets/special-elite-sample.png";
 import * as styles from "./FontMenu.module.less";
 import {
   activeRemoteFont,
@@ -89,8 +90,15 @@ export function TypewriterFontDialog({
   const de = useIntl().locale.startsWith("de");
   useEffect(() => {
     const element = dialog.current!;
-    element.showModal();
-    return () => element.close();
+    // Older browsers and jsdom have no modal dialogs.
+    if (typeof element.showModal === "function") element.showModal();
+    else element.setAttribute("open", "");
+    // Enter loads the font.
+    element.querySelector<HTMLElement>("[data-primary]")?.focus();
+    return () => {
+      if (typeof element.close === "function") element.close();
+      else element.removeAttribute("open");
+    };
   }, []);
   return (
     <dialog
@@ -104,57 +112,36 @@ export function TypewriterFontDialog({
       }}
     >
       <h2 id="typewriter-font-title">
-        {de
-          ? "Special Elite von Google Fonts laden?"
-          : "Load Special Elite from Google Fonts?"}
+        {de ? "Schreibmaschinenschrift laden?" : "Load the typewriter font?"}
       </h2>
+      <figure className={styles.fontSample}>
+        <img
+          src={specialEliteSample}
+          alt={de ? "Beispiel in Special Elite" : "Sample in Special Elite"}
+          width={420}
+          height={60}
+        />
+        <figcaption>Special Elite</figcaption>
+      </figure>
       <p>
         {de
-          ? "Special Elite imitiert den Abdruck eines alten Farbbands. Beim Laden wird deine IP-Adresse an Google übertragen. Mit Courier Prime bleibt die Schrift lokal."
-          : "Special Elite has the uneven ink of a vintage typewriter ribbon. Loading it shares your IP address with Google. Use Courier Prime to keep the font local."}
+          ? "Die Schrift kommt von Google Fonts; dabei wird deine IP-Adresse an Google übertragen."
+          : "It comes from Google Fonts, which sends your IP address to Google."}
       </p>
       <div>
         <button type="button" onClick={onLocal}>
-          {de ? "Courier Prime behalten" : "Keep Courier Prime"}
+          {de ? "Eingebaute Schrift verwenden" : "Use the built-in font"}
         </button>
-        <button type="button" onClick={onAllow}>
-          {de ? "Google Fonts erlauben" : "Allow Google Fonts"}
+        <button
+          type="button"
+          className={styles.primary}
+          data-primary=""
+          onClick={onAllow}
+        >
+          {de ? "Schrift laden" : "Load font"}
         </button>
       </div>
     </dialog>
-  );
-}
-
-/**
- * The calm first-visit offer of the Typewriter design's real face: a slim
- * bar at the bottom, not a dialog over the greeting. Either answer is kept.
- */
-export function TypewriterFontBar({
-  onAllow,
-  onLocal,
-}: {
-  readonly onAllow: () => void;
-  readonly onLocal: () => void;
-}) {
-  const de = useIntl().locale.startsWith("de");
-  return (
-    <aside
-      className={styles.fontBar}
-      aria-label={de ? "Schrift laden" : "Load font"}
-      data-font-consent=""
-    >
-      <span>
-        {de
-          ? "Die Schreibmaschinenschrift Special Elite kommt von Google Fonts; dabei wird deine IP-Adresse an Google übertragen."
-          : "The typewriter face Special Elite comes from Google Fonts; loading it sends your IP address to Google."}
-      </span>
-      <button type="button" onClick={onAllow}>
-        {de ? "Schrift laden" : "Load font"}
-      </button>
-      <button type="button" onClick={onLocal}>
-        {de ? "Nein, danke" : "No thanks"}
-      </button>
-    </aside>
   );
 }
 

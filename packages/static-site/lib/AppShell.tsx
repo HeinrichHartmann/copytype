@@ -124,7 +124,7 @@ function DefaultDesign({ apply }: { readonly apply: boolean }) {
   useEffect(() => {
     if (!apply || done.current) return;
     done.current = true;
-    select(defaultDesign, undefined, { askFont: "bar" });
+    select(defaultDesign, undefined, { askFont: false });
   });
   return null;
 }

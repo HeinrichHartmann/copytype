@@ -117,35 +117,28 @@
   gap: 0.75rem;
 }
 
-.fontBar {
-  display: flex;
-  position: fixed;
-  inset-inline: 0;
-  inset-block-end: 0.75rem;
-  z-index: 15;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-  align-items: center;
-  justify-content: center;
-  box-sizing: border-box;
-  inline-size: max-content;
-  max-inline-size: calc(100vi - 2rem);
-  margin-inline: auto;
-  padding: 0.5rem 1rem;
+.fontSample {
+  margin: 1rem 0 0;
+  padding: 0.75rem;
   border: var(--separator-border);
-  border-radius: 999px;
-  color: var(--text-color);
-  background: var(--background-color);
-  box-shadow: 0 0.2rem 0.8rem rgb(0 0 0 / 15%);
-  font-size: 0.85rem;
+  border-radius: 0.4rem;
+  background: #fcfcfa;
+  text-align: center;
 
-  button {
-    padding: 0.2rem 0.7rem;
-    border: var(--separator-border);
-    border-radius: 999px;
-    color: inherit;
-    background: none;
-    font: inherit;
-    cursor: pointer;
+  img {
+    max-inline-size: 100%;
+    block-size: auto;
   }
+
+  figcaption {
+    color: #555;
+    font-size: 0.8rem;
+  }
+}
+
+.fontDialog .primary {
+  border-color: var(--accent, var(--secondary));
+  color: var(--background-color);
+  background: var(--accent, var(--secondary));
+  font-weight: 600;
 }

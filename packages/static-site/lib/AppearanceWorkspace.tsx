@@ -22,7 +22,6 @@ import {
   useState,
 } from "react";
 import {
-  TypewriterFontBar,
   TypewriterFontDialog,
   TypingFontContext,
   useTypingFont,
@@ -43,7 +42,7 @@ type Controls = {
   select: (
     id: string,
     base?: Settings,
-    options?: { readonly askFont?: boolean | "bar" },
+    options?: { readonly askFont?: boolean },
   ) => void;
   customize: () => void;
   editPalette: (value: CustomTheme) => void;
@@ -69,7 +68,7 @@ function currentPalette(base: string) {
 }
 export function AppearanceWorkspace({ children }: { children: ReactNode }) {
   const fonts = useTypingFont();
-  const [askFont, setAskFont] = useState<boolean | "bar">(false);
+  const [askFont, setAskFont] = useState(false);
   const { settings, updateSettings } = useSettings();
   const { color, switchColor, refresh } = useTheme();
   const remote = fonts.selectedId.startsWith("remote:")
@@ -90,6 +89,24 @@ export function AppearanceWorkspace({ children }: { children: ReactNode }) {
       ? currentPalette(color)
       : null,
   );
+  // The real typewriter face is offered on every load until answered: while
+  // the Typewriter design shows its default font and no decision is stored.
+  const offered = useRef(false);
+  const offerFont =
+    isTypewriter(color) &&
+    !workspace.custom &&
+    fonts.remoteAvailable &&
+    !fonts.consent &&
+    remote == null &&
+    !workspace.useLocalTypewriterFont &&
+    settings.get(textDisplayProps.font).id ===
+      preset(color).get(textDisplayProps.font).id;
+  useEffect(() => {
+    if (offerFont && !offered.current) {
+      offered.current = true;
+      setAskFont(true);
+    }
+  }, [offerFont]);
   const write = useRef(Promise.resolve());
   useEffect(() => {
     if (!workspace.custom) {
@@ -157,7 +174,7 @@ export function AppearanceWorkspace({ children }: { children: ReactNode }) {
   function select(
     id: string,
     base = settings,
-    { askFont = true }: { readonly askFont?: boolean | "bar" } = {},
+    { askFont = true }: { readonly askFont?: boolean } = {},
   ) {
     if (id === "custom" && !workspace.draft) {
       capture(settings, remote, true);
@@ -176,11 +193,14 @@ export function AppearanceWorkspace({ children }: { children: ReactNode }) {
         ? { family, baseFontId: next.get(textDisplayProps.font).id }
         : null,
     );
-    setAskFont(
-      typewriter && !fonts.consent && !workspace.useLocalTypewriterFont
-        ? askFont
-        : false,
-    );
+    // Never closes an offer that is open (see offerFont below).
+    if (
+      askFont &&
+      typewriter &&
+      !fonts.consent &&
+      !workspace.useLocalTypewriterFont
+    )
+      setAskFont(true);
     switchColor(custom ? draft!.base : id);
     updateSettings(next);
     save({ ...workspace, custom, draft });
@@ -229,20 +249,7 @@ export function AppearanceWorkspace({ children }: { children: ReactNode }) {
           }}
         >
           {children}
-          {askFont === "bar" && (
-            <TypewriterFontBar
-              onAllow={() => {
-                fonts.allow();
-                fonts.selectRemote("Special Elite");
-                setAskFont(false);
-              }}
-              onLocal={() => {
-                save({ ...workspace, useLocalTypewriterFont: true });
-                setAskFont(false);
-              }}
-            />
-          )}
-          {askFont === true && (
+          {askFont && (
             <TypewriterFontDialog
               onAllow={() => {
                 fonts.allow();
