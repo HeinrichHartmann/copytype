@@ -233,7 +233,7 @@ function Content({
               : next,
           );
           if (next.get(lessonProps.type) !== LessonType.CUSTOM) {
-            navigate("/");
+            navigate("/practice");
           }
         },
       }}

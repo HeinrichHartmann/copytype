@@ -24,6 +24,7 @@ import { createRoot } from "react-dom/client";
 import { HashRouter, Navigate, Route, Routes } from "react-router";
 import { AppShell } from "./AppShell.tsx";
 import { type BuildInfo } from "./build-info.ts";
+import { Home } from "./Home.tsx";
 import { FirstVisitLanguage } from "./LanguageSwitch.tsx";
 import { LibraryBrowser } from "./LibraryBrowser.tsx";
 import {
@@ -35,7 +36,7 @@ import {
 } from "./locale.ts";
 import { LocaleControlContext } from "./LocaleContext.tsx";
 import { lazyPages, type PageComponents } from "./pages/index.ts";
-import { PracticeContent } from "./PracticeContent.tsx";
+import { PracticeContent, practicePath } from "./PracticeContent.tsx";
 import { ProfileList } from "./ProfilesPage.tsx";
 import { CustomTextRoute, PasteAnywhere, ScratchPage } from "./ScratchPage.tsx";
 import { SessionMatching } from "./SessionMatching.tsx";
@@ -155,7 +156,17 @@ function PageRoutes({
             path="/profiles"
             element={<Navigate to={Pages.profile.path} replace={true} />}
           />
-          <Route index={true} path={Pages.practice.path} element={practice()} />
+          <Route
+            index={true}
+            element={route(
+              {
+                ...Pages.practice,
+                title: { id: "t_Home", defaultMessage: "Copytype" },
+              },
+              <Home practice={pages.customPractice} />,
+            )}
+          />
+          <Route path={practicePath} element={practice()} />
           <Route path="/guided" element={practice(LessonType.GUIDED)} />
           <Route path="/words" element={practice(LessonType.WORDLIST)} />
           <Route
@@ -219,10 +230,7 @@ function PageRoutes({
             path={Pages.layouts.path}
             element={route(Pages.layouts, <pages.layouts />)}
           />
-          <Route
-            path="*"
-            element={<Navigate to={Pages.practice.path} replace={true} />}
-          />
+          <Route path="*" element={<Navigate to="/" replace={true} />} />
         </Routes>
       </AppShell>
     </HashRouter>

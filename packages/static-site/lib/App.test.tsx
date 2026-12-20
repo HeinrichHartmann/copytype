@@ -77,13 +77,14 @@ test.afterEach(() => {
   window.location.hash = "";
 });
 
-test("excluded fragments show the practice page", async () => {
+test("excluded fragments show Home", async () => {
   for (const hash of ["#/account", "#/multiplayer", "#/nonsense"]) {
     window.location.hash = hash;
     const r = render(
       <App pages={pages} buildInfo={buildInfo} initial={() => "en"} />,
     );
-    await waitFor(() => isNotNull(r.queryByText("practice-page")));
+    await waitFor(() => equal(window.location.hash, "#/"));
+    isNotNull(await r.findByText("Favorites"));
     r.unmount();
   }
 });
@@ -154,7 +155,26 @@ test("corner help keeps question marks typable and restores focus on Escape", as
   await waitFor(() => equal(document.activeElement === help, true));
 });
 
-test("pasting anywhere opens the scratch pad, which saves to the library", async () => {
+test("Home greets with a typeable text, favorites, suggestions and the library", async () => {
+  window.location.hash = "#/";
+  const r = render(
+    <App pages={pages} buildInfo={buildInfo} initial={() => "en"} />,
+  );
+  await r.findByText("custom-practice-page");
+  isNotNull(r.getByRole("button", { name: "Copytype · Menu" }));
+  isNotNull(r.getByRole("heading", { name: "Favorites" }));
+  isNotNull(
+    r.getByText("Star a text, a folder or a random source to keep it here."),
+  );
+  isNotNull(r.getByRole("heading", { name: "Suggestions" }));
+  isNotNull(r.getByRole("button", { name: "A random Psalm" }));
+  isNotNull(await r.findByRole("heading", { name: "Library", level: 1 }));
+  // The avatar shows on Home even with a single profile.
+  isNotNull(r.container.ownerDocument.querySelector("[data-profile-menu]"));
+});
+
+test("pasting anywhere saves the text to My texts and types it", async () => {
+  window.location.hash = "#/practice";
   const r = render(
     <App pages={pages} buildInfo={buildInfo} initial={() => "en"} />,
   );
@@ -165,10 +185,28 @@ test("pasting anywhere opens the scratch pad, which saves to the library", async
   isNotNull(await r.findByText(/Nothing to type/));
 
   await userEvent.paste("\u201cHello\u201d \u{1F33B} world");
+  await waitFor(() =>
+    equal(window.location.hash.startsWith("#/custom/"), true),
+  );
   await waitFor(() => isNotNull(r.queryByText("custom-practice-page")));
   isNotNull(r.queryByRole("heading", { name: "“Hello” 🌻 world" }));
   isNull(r.queryByRole("combobox", { name: "Jump to chapter…" }));
+  equal((await listTexts()).length, 1);
+  const first = window.location.hash;
 
+  // The same text again does not add a copy.
+  document.body.focus();
+  await userEvent.paste("\u201cHello\u201d \u{1F33B} world\n");
+  await new Promise((resolve) => setTimeout(resolve, 50));
+  equal(window.location.hash, first);
+  equal((await listTexts()).length, 1);
+
+  // The scratch pad (no storage, or nothing typeable) can still save.
+  sessionStorage.setItem("static-site.scratch", "Other text");
+  window.location.hash = "#/scratch";
+  await waitFor(() =>
+    isNotNull(r.queryByRole("button", { name: "Save to library" })),
+  );
   await userEvent.click(r.getByRole("button", { name: "Save to library" }));
   const name = r.getByRole("textbox", { name: "Name of the text" });
   await userEvent.clear(name);
@@ -176,7 +214,7 @@ test("pasting anywhere opens the scratch pad, which saves to the library", async
   await userEvent.click(r.getByRole("button", { name: "Save" }));
   isNotNull(await r.findByText("Saved to the Custom shelf of the library."));
   const saved = await listTexts();
-  equal(saved.length, 1);
+  equal(saved.length, 2);
   equal(saved[0].title, "Greeting");
 
   // A paste into a text field stays in the field.
@@ -191,6 +229,7 @@ test("pasting anywhere opens the scratch pad, which saves to the library", async
 });
 
 test("the scratch pad jumps to the first passage of each chapter", async () => {
+  window.location.hash = "#/practice";
   const r = render(<App pages={pages} initial={() => "en"} />);
   await r.findByText("practice-page");
   document.body.focus();
@@ -219,6 +258,7 @@ test("past texts of the former Custom Text page move to the Custom shelf", async
 });
 
 test("sidebar modes, book selection and language-specific resume", async () => {
+  window.location.hash = "#/practice";
   function Trainer() {
     const { settings } = useSettings();
     return <output>{settings.get(lessonProps.type).id}</output>;
@@ -357,7 +397,7 @@ test("switching the language changes shell texts and applies the setup", async (
     equal(settings["keyboard.layout"], "de-de");
   });
   equal(document.documentElement.getAttribute("lang"), "de");
-  isNotNull(r.queryByText("practice-page"));
+  isNotNull(r.queryByText("Favoriten"));
 
   r.unmount();
 });

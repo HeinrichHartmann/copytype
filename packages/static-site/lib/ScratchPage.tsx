@@ -13,6 +13,7 @@ import {
   type CustomText,
   getText,
   positionKey,
+  savePasted,
 } from "./custom-library.ts";
 import { titleOf } from "./custom-text.ts";
 import { type CustomPracticeProps } from "./pages/custom-text.tsx";
@@ -75,7 +76,9 @@ export function PasteAnywhere() {
       event.preventDefault();
       event.stopPropagation();
       writeScratch(text);
-      navigate("/scratch", { state: { pasted: Date.now() } });
+      void openPasted(text).then((path) =>
+        navigate(path, { state: { pasted: Date.now() } }),
+      );
     };
     document.addEventListener("paste", onPaste, true);
     return () => {
@@ -83,6 +86,26 @@ export function PasteAnywhere() {
     };
   }, [navigate]);
   return null;
+}
+
+/**
+ * Saves a pasted text to My texts (deduplicated by content) and returns where
+ * to type it, from its start. Texts without a letter or digit, or a browser
+ * without IndexedDB, fall back to the scratch pad.
+ */
+export async function openPasted(text: string): Promise<string> {
+  if (!/[\p{L}\p{N}]/u.test(text)) return "/scratch";
+  try {
+    const { text: saved } = await savePasted(text);
+    try {
+      localStorage.removeItem(positionKey(saved.id));
+    } catch {
+      // Storage can be disabled.
+    }
+    return `/custom/${saved.id}`;
+  } catch {
+    return "/scratch";
+  }
 }
 
 /** Types the last pasted text, one paragraph at a time; can save it. */
@@ -185,6 +208,7 @@ export function CustomTextRoute({
 }) {
   const strings = getShellStrings(useIntl().locale);
   const navigate = useNavigate();
+  const location = useLocation();
   const { id = "" } = useParams();
   const [text, setText] = useState<CustomText | null | undefined>(undefined);
   useEffect(() => {
@@ -201,7 +225,8 @@ export function CustomTextRoute({
   if (text == null) return <Navigate to="/books/pick" replace={true} />;
   return (
     <TextPractice
-      key={text.id}
+      // A new paste of the same text starts it again.
+      key={`${text.id}:${location.state?.pasted ?? ""}`}
       source={text.source}
       title={text.title}
       context={<Link to="/books/pick">{strings.customShelf}</Link>}

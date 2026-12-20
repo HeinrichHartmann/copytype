@@ -72,8 +72,8 @@ to the second row. The front door is the text, not the drill.
 
 ### Story 1: Paste a text and type it (the front door)
 
-*Me, having just found a great text that I want to take in, or learn by
-heart, by retyping it.*
+_Me, having just found a great text that I want to take in, or learn by
+heart, by retyping it._
 
 1. I open Copytype and paste the text, anywhere on the page.
 2. I am immediately in the typing surface with that text, in the default
@@ -87,7 +87,7 @@ so plainly; nothing to confirm or name before typing.
 
 ### Story 2: My morning practice (the ritual)
 
-*Me, a competent adult typist, wanting a mindful start to the day.*
+_Me, a competent adult typist, wanting a mindful start to the day._
 
 1. In the morning I open the app from an icon on my desktop or dock. It
    starts like an app, not like a browser tab.
@@ -112,8 +112,8 @@ summary; nothing about speed is shown while I type.
 
 ### Story 3: A poem for my mother (sharing)
 
-*Me, sharing; my mother or a friend, receiving. The receiver is not a
-typist and has never seen the app.*
+_Me, sharing; my mother or a friend, receiving. The receiver is not a
+typist and has never seen the app._
 
 1. I find or paste a poem, for example Goethe's "Wandrers Nachtlied" or
    Schiller, and pick a design that suits it.
@@ -128,7 +128,7 @@ texts.
 
 ### Story 4: Christmas songs for my kids (family)
 
-*My children, beginning typists, who know and love the songs.*
+_My children, beginning typists, who know and love the songs._
 
 Children are a user group for the whole product, not a separate mode. If
 Copytype is a calm, simple typing experience, it works for them as it is.
@@ -155,15 +155,15 @@ verse typed also feeds the per-key statistics.
 
 ## 3. Core concepts
 
-| Concept | Meaning |
-| --- | --- |
-| **Text** | A work in the library or one of your own: a book, a collection of verses, a poem, a song. Has a language, author and source. |
-| **Passage** | The unit you type at once: a verse, a stanza, a paragraph. Texts are split into passages. |
-| **Source** | Where today's passages come from: one text ("the Dhammapada"), a collection ("Psalms", "Christmas songs"), or "my uploads". Random or sequential. |
-| **Session** | A finite set of passages typed in one sitting (for example 3 verses, or 1 whole poem). Begins with a greeting, ends with a summary. |
-| **Design** | A coherent atmosphere: font, colors, paper, caret, ink impression and sound theme. Chosen per profile; a shared link can carry one. |
-| **Profile** | A person on this device: name, avatar, design, favorites, statistics. |
-| **Practice / Training** | The two modes. Practice: sessions of texts. Training: keybr's adaptive drills. |
+| Concept                 | Meaning                                                                                                                                           |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Text**                | A work in the library or one of your own: a book, a collection of verses, a poem, a song. Has a language, author and source.                      |
+| **Passage**             | The unit you type at once: a verse, a stanza, a paragraph. Texts are split into passages.                                                         |
+| **Source**              | Where today's passages come from: one text ("the Dhammapada"), a collection ("Psalms", "Christmas songs"), or "my uploads". Random or sequential. |
+| **Session**             | A finite set of passages typed in one sitting (for example 3 verses, or 1 whole poem). Begins with a greeting, ends with a summary.               |
+| **Design**              | A coherent atmosphere: font, colors, paper, caret, ink impression and sound theme. Chosen per profile; a shared link can carry one.               |
+| **Profile**             | A person on this device: name, avatar, design, favorites, statistics.                                                                             |
+| **Practice / Training** | The two modes. Practice: sessions of texts. Training: keybr's adaptive drills.                                                                    |
 
 The central new concept is the **session**. Today the app has lessons
 (word-count chunks) and passages, but nothing with a beginning and an end.
@@ -222,7 +222,7 @@ Earlier candidates, for the record:
 - **Verse a Day** or **Daily Verse**: says the habit; too narrow for novels
   and songs.
 - **Stillschrift** / **Quiet Keys** / **Slow Type**: calm, but generic.
-- **Lectio**: from *lectio divina*, slow meditative reading; short,
+- **Lectio**: from _lectio divina_, slow meditative reading; short,
   distinctive, religiously tinted.
 
 Branding work also covers the app icon, the installable web app name, the
@@ -232,29 +232,29 @@ landing copy (README and Help), and the first-visit experience.
 
 What exists today (December 2026) against the target.
 
-| Area | Target | Today | Gap |
-| --- | --- | --- | --- |
-| Library | Scripture, wisdom, poetry, songs, fiction | 73 texts: 4 Gospels and Psalms (en, de), Dhammapada and other wisdom, 25 poems (Goethe...), 6 Christmas songs, classics and fiction; translations linked by `work` | Small: Schiller is missing; curation by mood or theme (no "wisdom" home row yet) |
-| Own texts | Paste is the front door, always saved | Scratch pad on paste (kept only when saved), Custom shelf, `.md`/`.txt` and link import, IndexedDB per profile | Partial: save every paste automatically |
-| Favorites and suggestions | One click from home into typing | None | **Missing** |
-| Random passage | One action | `random-*` commands, `Ctrl+J r v` | Exists, but only as a command; to be offered as favorites and suggestions |
-| **Library as folders** | Folder tree, one view at every depth | Library root with highlights and collections | Partial: needs the simpler folder view |
-| Position in the text | "Luke › 4 › 16–18" while typing | Chapter jump in the title area | Partial |
-| Passage splitting | Verse, stanza, paragraph | Verses, stanzas, paragraphs within a 10×80 box | Done |
-| **Session** | Finite set with start and end | Lessons by word count (5–50); passages follow one after another without an end | **Missing**: session length, progress indicator, end |
-| **Session summary** | Calm closing screen | Per-lesson results and the profile statistics page; daily goal alerts | **Missing** as a closing moment; statistics exist and can be reused |
-| **Home / greeting** | Begin today's practice | App opens on the practice page in the last state | **Missing** |
-| Designs | Few, polished, with sound | 8 designs with light/dark pairs (Typewriter, Modern Classic, Gothic, Handwriting, Music, Code, Terminal, Light), each with font, paper, impression and sound | Mostly done; review which ones belong in the product |
-| Sound | Clicky on headphones | Default, mechanical, typewriter and music sound themes | Done |
-| Calm typing | No stats while typing | Indicators bar shows speed and accuracy in the normal view; event alerts | Partial: a practice mode should hide them |
-| **Installable app** | Desktop icon, opens like an app | No web app manifest or service worker | **Missing**: manifest, icons, offline cache |
-| Profiles | Per person, own design and favorites | Local profiles with avatars, separate storage and theme | Partial: favorites per profile missing |
-| Kids | Same product, simple enough for children | Songs and the Music design exist | Covered by the stories above; check each screen with a child |
-| **Sharing** | The URL is the share link, for any text and design | Shareable passage URLs for library texts | Partial: own texts are not in the URL (they live only in IndexedDB), the design is not in the URL |
-| Trainer | Kept, secondary | Guided, words, typing test and layouts are first-class in navigation | Needs regrouping under Training |
-| Commands | Keyboard-first | Ctrl+P command line, Ctrl+J leader menu | Done |
-| Name and branding | Own name, icon, copy | Repository renamed to `copytype`, README rewritten (2026-12-20); app titles still say keybr | Partial: in-app name, icon, Help |
-| Testing | Journeys verified visually | Unit tests and jsdom; no browser journeys | Missing: gallery of journeys (planned separately) |
+| Area                      | Target                                             | Today                                                                                                                                                              | Gap                                                                                               |
+| ------------------------- | -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| Library                   | Scripture, wisdom, poetry, songs, fiction          | 73 texts: 4 Gospels and Psalms (en, de), Dhammapada and other wisdom, 25 poems (Goethe...), 6 Christmas songs, classics and fiction; translations linked by `work` | Small: Schiller is missing; curation by mood or theme (no "wisdom" home row yet)                  |
+| Own texts                 | Paste is the front door, always saved              | Every paste is saved to My texts (Custom shelf) with an automatic title, deduplicated by content; `.md`/`.txt` and link import, IndexedDB per profile              | Done                                                                                              |
+| Favorites and suggestions | One click from home into typing                    | Home shows Suggestions (recent pastes, book to continue, random starters) and an empty Favorites section                                                           | Partial: starring and favorites missing                                                           |
+| Random passage            | One action                                         | `random-*` commands, `Ctrl+J r v`                                                                                                                                  | Exists, but only as a command; to be offered as favorites and suggestions                         |
+| **Library as folders**    | Folder tree, one view at every depth               | Library root with highlights and collections                                                                                                                       | Partial: needs the simpler folder view                                                            |
+| Position in the text      | "Luke › 4 › 16–18" while typing                    | Chapter jump in the title area                                                                                                                                     | Partial                                                                                           |
+| Passage splitting         | Verse, stanza, paragraph                           | Verses, stanzas, paragraphs within a 10×80 box                                                                                                                     | Done                                                                                              |
+| **Session**               | Finite set with start and end                      | Lessons by word count (5–50); passages follow one after another without an end                                                                                     | **Missing**: session length, progress indicator, end                                              |
+| **Session summary**       | Calm closing screen                                | Per-lesson results and the profile statistics page; daily goal alerts                                                                                              | **Missing** as a closing moment; statistics exist and can be reused                               |
+| **Home / greeting**       | Begin today's practice                             | `#/` is Home: a typeable greeting, monk logo, avatar, Favorites, Suggestions, Library below the fold; the old practice page is `#/practice`                        | Done (placeholder logo)                                                                           |
+| Designs                   | Few, polished, with sound                          | 8 designs with light/dark pairs (Typewriter, Modern Classic, Gothic, Handwriting, Music, Code, Terminal, Light), each with font, paper, impression and sound       | Mostly done; review which ones belong in the product                                              |
+| Sound                     | Clicky on headphones                               | Default, mechanical, typewriter and music sound themes                                                                                                             | Done                                                                                              |
+| Calm typing               | No stats while typing                              | Indicators bar shows speed and accuracy in the normal view; event alerts                                                                                           | Partial: a practice mode should hide them                                                         |
+| **Installable app**       | Desktop icon, opens like an app                    | No web app manifest or service worker                                                                                                                              | **Missing**: manifest, icons, offline cache                                                       |
+| Profiles                  | Per person, own design and favorites               | Local profiles with avatars, separate storage and theme                                                                                                            | Partial: favorites per profile missing                                                            |
+| Kids                      | Same product, simple enough for children           | Songs and the Music design exist                                                                                                                                   | Covered by the stories above; check each screen with a child                                      |
+| **Sharing**               | The URL is the share link, for any text and design | Shareable passage URLs for library texts                                                                                                                           | Partial: own texts are not in the URL (they live only in IndexedDB), the design is not in the URL |
+| Trainer                   | Kept, secondary                                    | Guided, words, typing test and layouts are first-class in navigation                                                                                               | Needs regrouping under Training                                                                   |
+| Commands                  | Keyboard-first                                     | Ctrl+P command line, Ctrl+J leader menu                                                                                                                            | Done                                                                                              |
+| Name and branding         | Own name, icon, copy                               | Repository renamed to `copytype`, README rewritten (2026-12-20); app titles still say keybr                                                                        | Partial: in-app name, icon, Help                                                                  |
+| Testing                   | Journeys verified visually                         | Unit tests and jsdom; no browser journeys                                                                                                                          | Missing: gallery of journeys (planned separately)                                                 |
 
 ### Summary
 

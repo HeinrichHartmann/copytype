@@ -38,6 +38,24 @@ upstream files.
   overridden settings are never persisted. The former Custom Text page and
   its rail entry are gone; its "Past texts"
   (`static-site.customText.history`) move to the Custom shelf once.
+- `packages/static-site/lib/Home.tsx`, `Home.module.less`, `MonkLogo.tsx`
+  and `MonkLogo.module.less`: Home at `#/` (wireframes 1 and 2). The first
+  screen types a greeting from `strings.ts` (`greeting`) through
+  `TextPractice`, with the trainer's title row, toolbar and status faded
+  until hover; below the fold come Favorites (empty hint for now),
+  Suggestions (recent pastes, the book to continue, random starters drawn
+  from Dhammapada, Psalms and Goethe if the typing language has them) and the
+  embedded `LibraryBrowser`. On Home the rail is hidden and the monk logo
+  (placeholder SVG) top left opens it as a panel; `ProfileMenu` takes an
+  `always` prop so the avatar shows there even with one profile; the
+  getting-started guide does not open on Home. The former default practice
+  page moved to `#/practice` (`practicePath` in `PracticeContent.tsx`).
+  Pasting now saves the text to the Custom shelf right away
+  (`savePasted` in `custom-library.ts`: automatic title from the first line
+  via `autoTitle`, dedupe by content via `contentKey`; a repeat paste moves
+  the text to the front and restarts it) and opens `#/custom/<id>`; texts
+  without letters or digits, or a failing IndexedDB, still go to the
+  scratch pad.
 - `packages/static-site/lib/profiles.ts`, `profile-boot.ts`,
   `ProfilesPage.tsx` and `ProfilesPage.module.less` (with tests): local
   profiles, so several people can share one browser without an account
@@ -74,7 +92,7 @@ upstream files.
   `remoteFonts` in `fonts.ts` (the family name must exist on Google Fonts).
 - `library/`: the text library at the repository root (see `library/README.md`
   for the list of texts). `library/sources/` (git-ignored, filled by `make
-  fetch`, pinned by `library/sources.lock`) holds the original downloads;
+fetch`, pinned by `library/sources.lock`) holds the original downloads;
   `library/scripts/` the converters that produce the texts; the `Makefile`
   has `fetch`, `texts`, `check` and `readme` targets.
 - Translations: texts with the same `work` front matter value (for example
@@ -111,7 +129,7 @@ upstream files.
   argument). Ctrl+J opens the leader menu (`LeaderMenu.tsx`): letters walk a
   tree (`r v` random passage, `s h w` hard mode retry word); a centered menu
   shows the next layer after a short pause. Modes are offered as `set-<mode>
-  <value>`; the toggle and cycle commands are hidden and only serve the
+<value>`; the toggle and cycle commands are hidden and only serve the
   toolbar buttons. The `?` cheat sheet is generated from the key bindings.
   `packages/static-site/lib/random-passage.ts` (random passage, chapter or
   text) backs the `random-*` commands.

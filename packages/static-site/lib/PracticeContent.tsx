@@ -29,6 +29,9 @@ import { randomPassage, type RandomScope } from "./random-passage.ts";
 import { BookSession } from "./SharedPractice.tsx";
 import { getShellStrings } from "./strings.ts";
 
+/** The free practice page; Home took over `#/`. */
+export const practicePath = "/practice";
+
 export function PracticeContent({
   mode,
   practice: Practice,
@@ -146,7 +149,8 @@ export function PracticeContent({
               ? selectBook(next, nextBook)
               : next,
           );
-          if (mode && next.get(lessonProps.type) !== mode) navigate("/");
+          if (mode && next.get(lessonProps.type) !== mode)
+            navigate(practicePath);
         },
       }}
     >

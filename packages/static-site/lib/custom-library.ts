@@ -73,6 +73,64 @@ export async function addText(
   return entry;
 }
 
+/** The content of a text for comparing pastes: line endings and outer space ignored. */
+export function contentKey(source: string): string {
+  return source
+    .replace(/\r\n?/g, "\n")
+    .split("\n")
+    .map((line) => line.trimEnd())
+    .join("\n")
+    .trim();
+}
+
+/**
+ * An automatic title for a pasted text: its first line (or Markdown
+ * heading), cut after a few words when it is long.
+ */
+export function autoTitle(source: string, maxLength = 40): string {
+  for (const line of source.split(/\r\n?|\n|\u2028|\u2029/)) {
+    const title = line
+      .replace(/^\s{0,3}#{1,6}\s+/, "")
+      .trim()
+      .replace(/\s+/g, " ");
+    if (title === "") continue;
+    if (title.length <= maxLength) return title;
+    const words = title.split(" ");
+    let short = "";
+    for (const word of words) {
+      const next = short ? `${short} ${word}` : word;
+      if (next.length > maxLength) break;
+      short = next;
+    }
+    return `${(short || title.slice(0, maxLength)).replace(/[\s,;:.!?-]+$/, "")}…`;
+  }
+  return "Untitled";
+}
+
+/**
+ * Keeps a pasted text in My texts (the Custom shelf). The same content pasted
+ * again does not add a copy: the existing text moves to the front instead.
+ */
+export async function savePasted(
+  source: string,
+  now = Date.now(),
+): Promise<{ readonly text: CustomText; readonly added: boolean }> {
+  const key = contentKey(source);
+  const existing = (await listTexts()).find(
+    (text) => text.origin == null && contentKey(text.source) === key,
+  );
+  if (existing != null) {
+    const text = { ...existing, addedAt: now };
+    await updateText(text);
+    return { text, added: false };
+  }
+  const text = await addText(
+    { title: autoTitle(source), source, origin: null },
+    now,
+  );
+  return { text, added: true };
+}
+
 export async function updateText(text: CustomText): Promise<void> {
   await run("readwrite", (store) => store.put(text));
 }

@@ -2,12 +2,14 @@ import { test } from "node:test";
 import { deepEqual, equal, isNull } from "rich-assert";
 import {
   addText,
+  autoTitle,
   deleteText,
   getText,
   listTexts,
   migrateHistory,
   positionKey,
   readFrontMatter,
+  savePasted,
   updateText,
 } from "./custom-library.ts";
 import { historyKey } from "./custom-text-history.ts";
@@ -72,4 +74,30 @@ test("front matter sets the title and is not part of the text", () => {
     title: "Q",
     body: "B",
   });
+});
+
+test("automatic titles use the first line, cut after a few words", () => {
+  equal(autoTitle("\n\n  Hello   world \nmore"), "Hello world");
+  equal(autoTitle("# Chapter one\n\ntext"), "Chapter one");
+  equal(
+    autoTitle(
+      "The quick brown fox jumps over the lazy dog, and then runs far away.",
+    ),
+    "The quick brown fox jumps over the lazy…",
+  );
+  equal(autoTitle("   \n "), "Untitled");
+});
+
+test("pasted texts are saved once per content", async () => {
+  const first = await savePasted("Hello world\n\nSecond paragraph", 1);
+  equal(first.added, true);
+  equal(first.text.title, "Hello world");
+  await addText({ title: "Other", source: "Other", origin: null }, 2);
+  const again = await savePasted("Hello world  \r\n\r\nSecond paragraph\n", 3);
+  equal(again.added, false);
+  equal(again.text.id, first.text.id);
+  deepEqual(
+    (await listTexts()).map(({ title }) => title),
+    ["Hello world", "Other"],
+  );
 });

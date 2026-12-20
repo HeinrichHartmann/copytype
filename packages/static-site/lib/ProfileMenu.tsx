@@ -21,8 +21,11 @@ import { getShellStrings } from "./strings.ts";
  */
 export function ProfileMenu({
   reload = reloadHere,
+  always = false,
 }: {
   readonly reload?: () => void;
+  /** Shows the avatar even with a single untouched profile (on Home). */
+  readonly always?: boolean;
 }) {
   const strings = getShellStrings(usePageData().locale);
   const raw = rawStorage();
@@ -37,7 +40,7 @@ export function ProfileMenu({
     document.addEventListener("pointerdown", close);
     return () => document.removeEventListener("pointerdown", close);
   }, [open]);
-  if (!isPersonalized(registry)) return null;
+  if (!always && !isPersonalized(registry)) return null;
   const current = registry.profiles.find(({ id }) => id === registry.current);
   const others = registry.profiles.filter(({ id }) => id !== registry.current);
   return (

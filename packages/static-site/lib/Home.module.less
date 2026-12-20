@@ -1,0 +1,103 @@
+.home {
+  display: block;
+}
+
+/* The first screen: only the greeting to type, and a hint that there is more. */
+.first {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  block-size: 100dvb;
+  padding-block: 3.5rem 0.5rem;
+}
+
+/* The trainer frame wants the whole window; Home keeps it to the first
+   screen and hides its chrome until the pointer comes near. */
+.greeting {
+  flex: 1;
+  min-block-size: 0;
+  overflow: hidden;
+
+  > * {
+    block-size: 100%;
+    min-block-size: 0 !important;
+  }
+  h1,
+  [role="toolbar"],
+  [role="status"] {
+    opacity: 0;
+    transition: opacity 180ms ease-out;
+  }
+  &:hover h1,
+  &:hover [role="toolbar"] {
+    opacity: 1;
+  }
+}
+
+.more {
+  align-self: center;
+  padding: 0.25rem 1rem;
+  color: inherit;
+  opacity: 0.4;
+  font-size: 1.6rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.more:hover,
+.more:focus-visible {
+  opacity: 0.8;
+}
+
+.below {
+  display: grid;
+  gap: 2.5rem;
+  padding-block: 3rem;
+}
+
+.section {
+  box-sizing: border-box;
+  inline-size: min(60rem, 100%);
+  margin-inline: auto;
+  padding-inline: 2rem;
+
+  h2 {
+    margin-block: 0 0.75rem;
+  }
+}
+
+.hint {
+  margin: 0;
+  opacity: 0.65;
+}
+
+.suggestions {
+  display: grid;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  a,
+  button {
+    padding: 0;
+    border: 0;
+    color: inherit;
+    background: none;
+    font: inherit;
+    text-align: start;
+    text-decoration: underline;
+    cursor: pointer;
+    text-decoration-color: color-mix(in srgb, currentcolor 35%, transparent);
+    text-underline-offset: 0.2em;
+  }
+
+  small {
+    opacity: 0.6;
+  }
+}
+
+.library {
+  display: block;
+}

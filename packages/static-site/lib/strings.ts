@@ -78,6 +78,20 @@ export type ShellStrings = {
   readonly updateText: string;
   /** `{name}` is replaced by the title. */
   readonly confirmDeleteText: string;
+  /** The typeable greeting on Home. */
+  readonly greeting: string;
+  readonly home: string;
+  readonly menu: string;
+  readonly moreBelow: string;
+  readonly favorites: string;
+  readonly favoritesHint: string;
+  readonly suggestions: string;
+  readonly pasted: string;
+  /** `{place}` is replaced by the reading position. */
+  readonly continueAt: string;
+  readonly randomDhammapada: string;
+  readonly randomPsalm: string;
+  readonly randomGoethe: string;
 };
 
 const en: ShellStrings = {
@@ -158,6 +172,19 @@ const en: ShellStrings = {
     "Plain text or Markdown (.md, .txt). A line starting with # begins a chapter, a blank line separates paragraphs, and long paragraphs are split at sentence ends. Optional front matter between two --- lines sets the title. A link can point to a file, a GitHub file or folder, a gist, or a GitHub Pages site.",
   updateText: "Update",
   confirmDeleteText: "Delete {name} from the Custom shelf?",
+  greeting:
+    "Welcome to Copytype. Get started by pasting a text or selecting one from the library.",
+  home: "Copytype",
+  menu: "Menu",
+  moreBelow: "More below",
+  favorites: "Favorites",
+  favoritesHint: "Star a text, a folder or a random source to keep it here.",
+  suggestions: "Suggestions",
+  pasted: "pasted",
+  continueAt: "continue at {place}",
+  randomDhammapada: "A random verse of the Dhammapada",
+  randomPsalm: "A random Psalm",
+  randomGoethe: "A random poem by Goethe",
 };
 
 const de: ShellStrings = {
@@ -239,6 +266,20 @@ const de: ShellStrings = {
     "Text oder Markdown (.md, .txt). Eine Zeile mit # am Anfang beginnt ein Kapitel, eine Leerzeile trennt Absätze, lange Absätze werden an Satzenden geteilt. Ein optionaler Kopf zwischen zwei Zeilen mit --- setzt den Titel. Ein Link kann auf eine Datei, eine GitHub-Datei oder einen Ordner, ein Gist oder eine GitHub-Pages-Seite zeigen.",
   updateText: "Aktualisieren",
   confirmDeleteText: "{name} aus „Eigene Texte“ löschen?",
+  greeting:
+    "Willkommen bei Copytype. Füge einen Text ein oder wähle einen aus der Bibliothek, um anzufangen.",
+  home: "Copytype",
+  menu: "Menü",
+  moreBelow: "Weiter unten",
+  favorites: "Favoriten",
+  favoritesHint:
+    "Markiere einen Text, einen Ordner oder eine Zufallsquelle mit einem Stern, um sie hier zu behalten.",
+  suggestions: "Vorschläge",
+  pasted: "eingefügt",
+  continueAt: "weiter bei {place}",
+  randomDhammapada: "Ein zufälliger Vers aus dem Dhammapada",
+  randomPsalm: "Ein zufälliger Psalm",
+  randomGoethe: "Ein zufälliges Gedicht von Goethe",
 };
 
 const table: Readonly<Record<LocaleId, ShellStrings>> = { en, de };

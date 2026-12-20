@@ -16,6 +16,7 @@
   .nav,
   .helpButton,
   .body [data-profile-menu],
+  .body [data-monk-logo],
   .body [role="toolbar"] {
     transition: opacity 180ms ease-out;
   }
@@ -149,6 +150,29 @@
   pointer-events: none;
 }
 
+/* Home: no rail; the monk logo opens it as a panel over the page. */
+.body[data-home] {
+  grid-template-areas: "main";
+  grid-template-columns: minmax(0, 1fr);
+
+  .nav {
+    display: none;
+  }
+}
+
+.body[data-home][data-menu-open] .nav {
+  display: block;
+  position: fixed;
+  inset-inline-start: 0.75rem;
+  inset-block-start: 3.75rem;
+  z-index: 19;
+  block-size: auto;
+  max-block-size: calc(100dvb - 4.5rem);
+  border: var(--separator-border);
+  border-radius: 0.6rem;
+  box-shadow: 0 0.35rem 1.5rem rgb(0 0 0 / 25%);
+}
+
 .body[data-faded]:has([data-practice-passage] textarea:focus) {
   .guide,
   .guideRing {
@@ -157,6 +181,7 @@
   .nav,
   .helpButton,
   [data-profile-menu],
+  [data-monk-logo],
   [role="toolbar"] {
     opacity: 0;
   }

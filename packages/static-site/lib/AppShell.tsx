@@ -39,6 +39,7 @@ import { type BuildInfo } from "./build-info.ts";
 import { GettingStarted } from "./GettingStarted.tsx";
 import { KeyboardHelp } from "./KeyboardHelp.tsx";
 import { LanguageCommands } from "./LanguageSwitch.tsx";
+import { MonkLogo } from "./MonkLogo.tsx";
 import { NavMenu } from "./NavMenu.tsx";
 import { ProfileCommands } from "./ProfileCommands.tsx";
 import { ProfileMenu } from "./ProfileMenu.tsx";
@@ -122,6 +123,9 @@ export function AppShell({
     Preferences.get(seenGuide) ? null : 0,
   );
   const wasOpen = useRef(false);
+  const home = pathname === "/";
+  const [menuOpen, setMenuOpen] = useState(false);
+  useEffect(() => setMenuOpen(false), [pathname]);
   const de = useIntl().locale.startsWith("de");
   const label = de ? "Darstellung" : "Appearance";
   const handsFreeLabel = de ? "Beim Tippen ausblenden" : "Hands-free mode";
@@ -186,6 +190,8 @@ export function AppShell({
     <div
       className={styles.body}
       data-fullscreen-target=""
+      data-home={home ? "" : undefined}
+      data-menu-open={menuOpen ? "" : undefined}
       data-faded={handsFree && faded && !section && !overlay ? "" : undefined}
       onInputCapture={
         handsFree && !faded
@@ -206,6 +212,9 @@ export function AppShell({
           setFaded(false);
       }}
     >
+      {home && (
+        <MonkLogo open={menuOpen} toggle={() => setMenuOpen(!menuOpen)} />
+      )}
       <nav className={styles.nav} aria-label={section ? label : undefined}>
         {section ? (
           <AppearanceNav section={section} show={show} />
@@ -276,7 +285,7 @@ export function AppShell({
         <PortalContainer />
         <Toaster />
       </div>
-      {guide != null && !section && (
+      {guide != null && !section && !home && (
         <GettingStarted
           step={guide}
           move={setGuide}
@@ -291,7 +300,7 @@ export function AppShell({
         noMatch={de ? "Kein passender Befehl" : "No such command"}
         description={de ? "Befehl ausführen" : "Run a command by name"}
       />
-      <ProfileMenu />
+      <ProfileMenu always={home} />
       <LeaderMenu locale={de ? "de" : "en"} />
       <KeyboardHelp onGuide={() => setGuide(0)} />
     </div>
