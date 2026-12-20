@@ -68,25 +68,27 @@ export function Home({
   return (
     <div className={styles.home} data-home="">
       <section className={styles.first}>
-        <div className={styles.letterhead} aria-hidden="true">
-          <Letterhead width={240} />
-        </div>
-        <div className={styles.greeting}>
-          <TextPractice
-            key={`${strings.greeting}:${round}`}
-            source={strings.greeting}
-            title=""
-            context={null}
-            practice={practice}
-            view={View.Bare}
-            finish={(result) => (
-              <Finish
-                strings={strings}
-                result={result}
-                again={() => setRound(round + 1)}
-              />
-            )}
-          />
+        <div className={styles.card}>
+          <div className={styles.letterhead} aria-hidden="true">
+            <Letterhead width={200} />
+          </div>
+          <div className={styles.greeting}>
+            <TextPractice
+              key={`${strings.greeting}:${round}`}
+              source={strings.greeting}
+              title=""
+              context={null}
+              practice={practice}
+              view={View.Bare}
+              finish={(result) => (
+                <Finish
+                  strings={strings}
+                  result={result}
+                  again={() => setRound(round + 1)}
+                />
+              )}
+            />
+          </div>
         </div>
         <ScrollCue className={styles.cue} label={strings.scrollCue} />
       </section>

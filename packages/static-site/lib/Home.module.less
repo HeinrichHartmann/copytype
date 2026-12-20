@@ -1,66 +1,77 @@
 .home {
   display: block;
+  /* The desk: the card of the first screen and the sheet below lie on it. */
+  background: var(
+    --paper-surround,
+    color-mix(in srgb, var(--background-color) 82%, #000)
+  );
 }
 
-/* The first screen: only the greeting to type, and a hint that there is more. */
-/* The letterhead sits higher on short screens; the greeting always starts
-   below it (--letterhead-top + its height), and the first screen grows
-   rather than letting the two overlap. */
+/* The first screen: a desk with one card on it. The card is a small canvas to
+   finish, not a page: the letterhead on top, the greeting inset below it. */
 .first {
-  --letterhead-top: clamp(1.5rem, 14dvb - 2rem, 11rem);
-  --letterhead-bottom: calc(var(--letterhead-top) + 21rem);
-
   display: flex;
   position: relative;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
   box-sizing: border-box;
-  block-size: max(100dvb, calc(var(--letterhead-bottom) + 22rem));
-  padding-block: 3.5rem 0.5rem;
+  block-size: max(100dvb, 34rem);
+  padding: 4rem 1rem 4rem;
 }
 
-/* The trainer frame wants the whole window; Home keeps it to the first
-   screen and shows only the text: no title row, toolbar or status, whatever
-   view the person saved (the view itself is forced to bare). */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  box-sizing: border-box;
+  inline-size: min(84rem, 100%, calc((100dvb - 9rem) * 1.5));
+  aspect-ratio: 3 / 2;
+  padding: clamp(2.5rem, 7vi, 5rem) clamp(1.25rem, 6vi, 3.5rem)
+    clamp(1.5rem, 5vi, 3rem);
+  background: var(--primary) var(--background-image, none) repeat 0 0 / 32rem
+    auto;
+  box-shadow:
+    0 0 0 1px var(--paper-edge, #0002),
+    0 0.25rem 1.5rem #0003;
+}
+
+/* The head of the card: the monk and the name, set on the paper. */
+.letterhead {
+  color: var(--copytype-logo-color);
+  pointer-events: none;
+}
+
+/* The text to type sits further in, on the card, without a paper of its own:
+   no title row, toolbar or status, whatever view the person saved (the view
+   itself is forced to bare). */
 .greeting {
   flex: 1;
-  min-block-size: 0;
-  overflow: hidden;
+  inline-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 16rem;
+  padding-inline: clamp(0rem, 8vi, 9rem);
+  padding-block-start: 0;
 
   > * {
     block-size: 100%;
-    min-block-size: 0 !important;
   }
 
-  /* The paper starts at 3.5rem; its text area begins under the letterhead
-     and keeps some room at the bottom, so it stays balanced on tall screens. */
   section {
-    padding-block: calc(var(--letterhead-bottom) - 3.5rem + 1rem) 12rem !important;
+    inline-size: 100% !important;
+    max-inline-size: none !important;
+    block-size: 100%;
+    min-block-size: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+    box-shadow: none !important;
   }
   header,
   [role="toolbar"],
   [role="status"] {
     display: none;
   }
-}
-
-/* The head of the letter: the monk and the name, set on the paper. */
-.letterhead {
-  display: flex;
-  position: absolute;
-  inset-inline: 0;
-  inset-block-start: var(--letterhead-top);
-  z-index: 1;
-  flex-direction: column;
-  gap: 0.4rem;
-  align-items: center;
-  color: var(--copytype-logo-color);
-  opacity: 1;
-  font-family: "Courier Prime", monospace;
-  font-size: 1.5rem;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-  pointer-events: none;
 }
 
 .cue,
@@ -90,11 +101,6 @@
 .onward:hover,
 .onward:focus-visible {
   opacity: 1;
-}
-
-/* The end screen is a plain frame: give it the width of the practice frame. */
-.greeting section:has(.finish) {
-  max-inline-size: calc(70rem + 0.5 * (70rem - 2 * clamp(1rem, 4vi, 4rem)));
 }
 
 .first:has(.finish) .cue {
