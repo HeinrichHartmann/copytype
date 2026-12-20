@@ -3,6 +3,15 @@ import { PlaySounds, soundProps } from "@keybr/textinput-sounds";
 import { useEffect } from "react";
 import { playBell } from "./bell.ts";
 
+/**
+ * Marks the passage on screen as finished: the bell rings and its card slides
+ * away. The trainer does this itself when the last character is typed; the
+ * `next` command calls it before it moves on.
+ */
+export function finishCard(): void {
+  document.dispatchEvent(new Event("copytype:passage-done"));
+}
+
 const cards =
   'html:is([data-color="typewriter"], [data-color="typewriter-dark"])';
 
@@ -44,12 +53,12 @@ export function CardTransition() {
       copy.querySelectorAll("textarea").forEach((e) => e.remove());
       ghost.append(copy);
       section.setAttribute("data-entering", "");
-      setTimeout(() => section.removeAttribute("data-entering"), 500);
+      setTimeout(() => section.removeAttribute("data-entering"), 1000);
       document.body.append(ghost);
       requestAnimationFrame(() => {
         requestAnimationFrame(() => ghost.setAttribute("data-leaving", ""));
       });
-      setTimeout(() => ghost.remove(), 900);
+      setTimeout(() => ghost.remove(), 1100);
     };
     document.addEventListener("copytype:passage-done", done);
     return () => document.removeEventListener("copytype:passage-done", done);

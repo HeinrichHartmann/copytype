@@ -15,6 +15,7 @@ import { useIntl } from "react-intl";
 import { Link, Navigate, useLocation, useNavigate } from "react-router";
 import { useAppearance } from "./AppearanceWorkspace.tsx";
 import { bookmarks } from "./bookmarks.ts";
+import { finishCard } from "./card-transition.tsx";
 import { ChapterJump } from "./ChapterJump.tsx";
 import {
   collectionPath,
@@ -25,7 +26,11 @@ import {
 import { findSetup } from "./language-setups.ts";
 import { openBook, selectBook, selectedBook } from "./library.ts";
 import * as styles from "./PracticeContent.module.less";
-import { randomPassage, type RandomScope } from "./random-passage.ts";
+import {
+  passageCount,
+  randomPassage,
+  type RandomScope,
+} from "./random-passage.ts";
 import { BookSession } from "./SharedPractice.tsx";
 import { getShellStrings } from "./strings.ts";
 
@@ -79,6 +84,27 @@ export function PracticeContent({
   };
   const de = locale.startsWith("de");
   useCommands([
+    {
+      name: "next",
+      leader: "nx",
+      description: de
+        ? "Abschnitt abschließen: Glocke und weiter zum nächsten"
+        : "Finish this passage: bell, then on to the next",
+      enabled: reading,
+      run: () => {
+        if (!book) return;
+        const index = scoped.get(lessonProps.books.paragraphIndex);
+        void passageCount(book, findEntry(book.id)).then((total) => {
+          if (index + 1 >= total) return;
+          finishCard();
+          bookmarks.reset(book, index + 1);
+          updateSettings(
+            scoped.set(lessonProps.books.paragraphIndex, index + 1),
+          );
+          focusTyping();
+        });
+      },
+    },
     {
       name: "random-verse",
       leader: "rv",

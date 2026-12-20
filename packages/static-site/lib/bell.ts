@@ -13,12 +13,12 @@ export function playBell(volume: number): void {
       if (audio.state !== "running") return;
       const start = audio.currentTime;
       const master = audio.createGain();
-      master.gain.value = 0.22 * volume;
+      master.gain.value = 0.09 * volume;
       master.connect(audio.destination);
       for (const [ratio, level, decay] of [
-        [1, 1, 1.1],
-        [2.76, 0.45, 0.6],
-        [5.4, 0.2, 0.3],
+        [1, 1, 0.9],
+        [2.76, 0.3, 0.45],
+        [5.4, 0.1, 0.2],
       ] as const) {
         const tone = audio.createOscillator();
         const gain = audio.createGain();

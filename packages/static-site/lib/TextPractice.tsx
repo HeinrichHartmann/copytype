@@ -16,6 +16,7 @@ import {
 } from "react";
 import { useIntl } from "react-intl";
 import { useNavigate } from "react-router";
+import { finishCard } from "./card-transition.tsx";
 import { ChapterJump } from "./ChapterJump.tsx";
 import { buildPassages, titleOf } from "./custom-text.ts";
 import {
@@ -144,6 +145,19 @@ function Content({
   const de = useIntl().locale.startsWith("de");
   // The same random jumps as in the books of the library.
   useCommands([
+    {
+      name: "next",
+      leader: "nx",
+      description: de
+        ? "Abschnitt abschließen: Glocke und weiter zum nächsten"
+        : "Finish this passage: bell, then on to the next",
+      enabled: index + 1 < passages.length,
+      run: () => {
+        finishCard();
+        setIndex((i) => i + 1);
+        focusTyping();
+      },
+    },
     {
       name: "random-verse",
       leader: "rv",
