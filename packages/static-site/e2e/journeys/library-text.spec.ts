@@ -17,6 +17,8 @@ test("pick a library text, type, go on", async ({ page }) => {
   );
   await page.getByRole("menuitem", { name: "Library", exact: true }).click();
   await expect(page.getByRole("menu")).toHaveCount(0);
+  await expect(page).toHaveURL(/#\/books\/pick/);
+  await expect(page.locator("[data-home]")).toHaveCount(0);
   const library = page.getByRole("heading", { name: "Library", exact: true });
   await expect(library).toBeVisible();
   await step(
