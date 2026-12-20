@@ -210,6 +210,12 @@ covered: speeds (wpm) computed from real keystroke timing; the "Last lesson"
 line is masked. Differences of 1 to 2 levels in a colour channel in the help
 button have been seen between runs.
 
+`returning-visitor` starts from a seeded returning profile (`e2e/returning.ts`:
+results in IndexedDB, settings, saved texts and a bookmark, System theme, dark
+scheme), built once per run and handed to Playwright as `storageState`.
+Its "Home rules" tests encode product rules; one is marked `test.fail` until
+the app meets it.
+
 To add a journey, copy a spec in `e2e/journeys/`, import `test`, `expect`,
 `step` (and `pasteText`) from `../support.ts`, and call
 `step(page, "name", "caption")` after each state worth seeing. Prefer roles and

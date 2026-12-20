@@ -3,6 +3,13 @@ import { expect, step, test } from "../support.ts";
 test("the home page", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByText("Copytype", { exact: true })).toBeVisible();
+  await page.emulateMedia({ colorScheme: "dark" });
+  await step(
+    page,
+    "first-visit-dark",
+    "First visit, fresh profile, with a dark system colour scheme.",
+  );
+  await page.emulateMedia({ colorScheme: "light" });
   await step(
     page,
     "first-visit",

@@ -34,17 +34,22 @@ const freezeCss = `
 }
 `;
 
+/** Applies the determinism tricks (clock, random, no animation) to a page. */
+export async function makeDeterministic(page: Page): Promise<void> {
+  await page.addInitScript(seedRandom, 12345);
+  await page.clock.setFixedTime(fixedTime);
+  await page.addInitScript((css) => {
+    document.addEventListener("DOMContentLoaded", () => {
+      const style = document.createElement("style");
+      style.textContent = css;
+      document.head.append(style);
+    });
+  }, freezeCss);
+}
+
 export const test = base.extend({
   page: async ({ page }, run) => {
-    await page.addInitScript(seedRandom, 12345);
-    await page.clock.setFixedTime(fixedTime);
-    await page.addInitScript((css) => {
-      document.addEventListener("DOMContentLoaded", () => {
-        const style = document.createElement("style");
-        style.textContent = css;
-        document.head.append(style);
-      });
-    }, freezeCss);
+    await makeDeterministic(page);
     await run(page);
   },
 });
