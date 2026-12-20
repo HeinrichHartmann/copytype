@@ -34,7 +34,9 @@ to the second row. The front door is the text, not the drill.
 - A **beautiful writing surface**: a small number of designs (Typewriter,
   Modern Classic, Gothic, Handwriting, Music...) that each combine font,
   paper, ink and sound into one coherent atmosphere.
-- A way to **share a text** with someone in a form that looks good.
+- A way to **share a text**: the URL of what you are typing is the link.
+- **For everyone in the family**, children included, without a special
+  mode.
 
 ### What it is not
 
@@ -60,6 +62,11 @@ to the second row. The front door is the text, not the drill.
    Errors are noticed quietly.
 6. **Private and local.** No accounts, no tracking. Shared links carry the
    text itself or point to the public library.
+7. **Simple enough for a child.** One product for everyone: if a child can
+   find a song and type it without help, it is calm enough for adults too.
+   Details a child does not understand (statistics) may be there, but
+   nothing may get in their way. An advanced mode with more controls is
+   possible later, but not planned.
 
 ## 2. Users and user stories
 
@@ -72,12 +79,11 @@ heart, by retyping it.*
 2. I am immediately in the typing surface with that text, in the default
    design (Typewriter) or the one I chose. No dialog, no setup.
 3. I type it passage by passage. When I am done, I see a short summary.
-4. If I want to keep it, I save it to My texts (and can favorite it); else
-   it is gone when I close the tab.
+4. The text is saved to My texts automatically. If I do not want to keep
+   it, I remove it later.
 
 **Acceptance:** paste to typing in zero extra actions; the home screen says
-so plainly ("Paste any text to copy-type it"); the design can be changed
-right there.
+so plainly; nothing to confirm or name before typing.
 
 ### Story 2: My morning practice (the ritual)
 
@@ -110,36 +116,35 @@ summary; nothing about speed is shown while I type.
 typist and has never seen the app.*
 
 1. I find or paste a poem, for example Goethe's "Wandrers Nachtlied" or
-   Schiller.
-2. I pick a design that suits it (Handwriting, Gothic, Modern Classic).
-3. I copy a link and send it.
-4. My mother opens the link. She sees the poem in that design, ready to be
-   **read** one stanza at a time, with an invitation (not a requirement) to
-   **type** it.
-5. If she types it, she copies the whole poem; only at the end does she see
-   a short, friendly summary.
+   Schiller, and pick a design that suits it.
+2. I copy the URL of the typing screen and send it. There is no share
+   dialog: the URL is the link.
+3. My mother opens it and sees the same poem in the same design. She can
+   read it by skipping ahead stanza by stanza, or type it.
 
 **Acceptance:** the link opens directly on the text in the chosen design,
-with no setup, profile or language choice; reading works without a keyboard
-(including on a phone); typing is one click away; it works for my own
-pasted texts, not only for library texts.
+with no setup; it works for my own pasted texts, not only for library
+texts.
 
 ### Story 4: Christmas songs for my kids (family)
 
 *My children, beginning typists, who know and love the songs.*
 
-1. I open the app on the kids' profile. The songs/christmas library is
-   their home screen: a grid of songs with titles and pictures.
-2. A child clicks the song they want.
-3. They type the lyrics, the whole song, with the playful Music design: a
-   childlike font, colorful, and a musical sound on each key.
-4. Only when the song is completely typed do they see a result, presented
-   as a celebration (stars, "you typed the whole song!"), not as numbers.
-5. They go back to the song grid and pick the next one.
+Children are a user group for the whole product, not a separate mode. If
+Copytype is a calm, simple typing experience, it works for them as it is.
 
-**Acceptance:** a profile can have a curated shelf as its home; a song is
-one unit to be completed (no splitting into word-count lessons); no
-statistics before the end; the end is joyful and simple.
+1. Once, I star the Christmas songs folder in their profile.
+2. A child opens the app, scrolls to Favorites and clicks Christmas songs,
+   or finds them in the library under Songs.
+3. They pick a song and type all of it, perhaps in the playful Music design
+   with a musical sound on each key.
+4. At the end they see the same summary as everyone: what they typed and
+   how long it took. Numbers they do not understand yet are fine.
+5. They go back and pick the next song.
+
+**Acceptance:** no kids' mode needed; a child can find and start a song
+without help after it was starred once; a whole song is one session; no
+statistics while typing.
 
 ### Secondary: the trainer (kept)
 
@@ -157,7 +162,7 @@ verse typed also feeds the per-key statistics.
 | **Source** | Where today's passages come from: one text ("the Dhammapada"), a collection ("Psalms", "Christmas songs"), or "my uploads". Random or sequential. |
 | **Session** | A finite set of passages typed in one sitting (for example 3 verses, or 1 whole poem). Begins with a greeting, ends with a summary. |
 | **Design** | A coherent atmosphere: font, colors, paper, caret, ink impression and sound theme. Chosen per profile; a shared link can carry one. |
-| **Profile** | A person on this device: name, avatar, design, home view, preferred source, statistics. |
+| **Profile** | A person on this device: name, avatar, design, favorites, statistics. |
 | **Practice / Training** | The two modes. Practice: sessions of texts. Training: keybr's adaptive drills. |
 
 The central new concept is the **session**. Today the app has lessons
@@ -165,44 +170,31 @@ The central new concept is the **session**. Today the app has lessons
 
 ## 4. Core views (target)
 
+Five screens; everything else is a state of these. Every screen has a URL,
+and copying it shares exactly what you see. See [wireframes.md](wireframes.md).
+
 1. **Home.** An almost empty, calm page: the typing surface in the
    default design (Typewriter), with a greeting as the text to type:
    "Welcome to Copytype. Get started by pasting a text or selecting one
-   from the library." The greeting is typeable, so the first thing you do
-   is already copy-typing. Pasting anywhere replaces it with your text.
-   Chrome is minimal: the monk logo top right, the profile avatar top left,
-   and a quiet link to the library. Nothing else is visible.
-   - *Scrolling down* (or one key) reveals what to choose from:
-     **favorites** first (one click into typing, for example "random
-     Dhammapada verse" or "random Psalm"), then random starters, then the
-     library collections and My texts. A favorite can be a text, a
-     collection or a random source.
-   - *Kids and other languages:* the Christmas songs live in the library
-     (Songs), so a child picks a song from there or from the profile's
-     favorites; a kids' profile can make the song shelf its home. The
-     language switch must be reachable from home, because the songs and
-     Goethe are German.
-2. **Session (typing surface).** The text in the chosen design, session
-   progress (verse 2 of 3) as a quiet indicator, nothing else by default.
-   Toolbar and commands on demand (Ctrl+P, Ctrl+J), as today.
-3. **Session summary.** The closing screen: today's accuracy, speed, time,
-   weak keys, trend against recent sessions, the passages you typed (with
-   references). Actions: another set, done.
-4. **Library.** Browse texts by collection (Scripture, Wisdom, Poetry,
-   Songs, Fiction, My texts), pick a text or set it as the source.
-   Includes the Custom shelf for your own texts and import.
-5. **Shared text view.** What a link receiver sees: the text, read mode
-   (one stanza at a time, arrows or swipe), an invitation to type, and a
-   minimal frame with no navigation clutter.
-6. **Designs.** Choose and preview a design with the real typing surface,
-   including its sound.
-7. **Progress.** Long-term statistics: sessions per day (a calm calendar),
-   speed and accuracy over time, per-key heat map. Mostly the existing
-   profile statistics, reframed.
-8. **Profiles.** Who is practicing; per profile: avatar, design, home view
-   and source.
-9. **Training.** The keybr trainer, typing test and layouts, grouped as one
-   secondary area.
+   from the library." Pasting anywhere replaces it with your text. The monk
+   logo top left (home and menu), the profile avatar top right. Below the
+   fold: **Favorites** (empty at first), **Suggestions** (recent pastes,
+   books to continue, random starters), then the Library.
+2. **Typing.** The text in the chosen design. Top: where you are in the
+   text, in its own terms ("Luke › 4 › 16–18"). Bottom: the session as
+   dots. Nothing else while typing; a quiet toolbar on demand. Reading is
+   skipping ahead passage by passage.
+3. **Session summary.** The same closing screen for everyone: "This is how
+   you did today", passages, time, accuracy, speed, keys to watch.
+   Actions: another set, done.
+4. **Library root.** A few big folders (Scripture, Wisdom, Poetry, Songs,
+   Stories, My texts) with small previews of what is inside.
+5. **Library folder.** The same view at every depth: folders and texts as
+   cards, a breadcrumb back. Any folder can be a favorite.
+
+Later, not drawn yet: Designs, Profiles, Progress (long-term statistics),
+and Training (the keybr trainer, typing test and layouts, as a secondary
+area).
 
 ## 5. Name and branding
 
@@ -243,9 +235,11 @@ What exists today (December 2026) against the target.
 | Area | Target | Today | Gap |
 | --- | --- | --- | --- |
 | Library | Scripture, wisdom, poetry, songs, fiction | 73 texts: 4 Gospels and Psalms (en, de), Dhammapada and other wisdom, 25 poems (Goethe...), 6 Christmas songs, classics and fiction; translations linked by `work` | Small: Schiller is missing; curation by mood or theme (no "wisdom" home row yet) |
-| Own texts | Paste is the front door; upload, link | Scratch pad on paste, Custom shelf, `.md`/`.txt` and link import, IndexedDB per profile | Done |
-| Favorites | One click from home into typing | None | **Missing** |
-| Random passage | One action | `random-*` commands, `Ctrl+J r v` | Exists, but only as a command; not offered on a home screen |
+| Own texts | Paste is the front door, always saved | Scratch pad on paste (kept only when saved), Custom shelf, `.md`/`.txt` and link import, IndexedDB per profile | Partial: save every paste automatically |
+| Favorites and suggestions | One click from home into typing | None | **Missing** |
+| Random passage | One action | `random-*` commands, `Ctrl+J r v` | Exists, but only as a command; to be offered as favorites and suggestions |
+| **Library as folders** | Folder tree, one view at every depth | Library root with highlights and collections | Partial: needs the simpler folder view |
+| Position in the text | "Luke › 4 › 16–18" while typing | Chapter jump in the title area | Partial |
 | Passage splitting | Verse, stanza, paragraph | Verses, stanzas, paragraphs within a 10×80 box | Done |
 | **Session** | Finite set with start and end | Lessons by word count (5–50); passages follow one after another without an end | **Missing**: session length, progress indicator, end |
 | **Session summary** | Calm closing screen | Per-lesson results and the profile statistics page; daily goal alerts | **Missing** as a closing moment; statistics exist and can be reused |
@@ -254,37 +248,36 @@ What exists today (December 2026) against the target.
 | Sound | Clicky on headphones | Default, mechanical, typewriter and music sound themes | Done |
 | Calm typing | No stats while typing | Indicators bar shows speed and accuracy in the normal view; event alerts | Partial: a practice mode should hide them |
 | **Installable app** | Desktop icon, opens like an app | No web app manifest or service worker | **Missing**: manifest, icons, offline cache |
-| Profiles | Per person, own home and design | Local profiles with avatars, separate storage and theme | Partial: no per-profile home view or default source |
-| Kids' mode | Shelf home, whole song, celebration at end | Songs exist; Music design exists | **Missing**: whole-text unit, shelf home, celebration ending |
-| **Sharing** | Link opens text in a design, readable, typeable | Shareable passage URLs for library texts | Partial: no sharing of own texts (they live only in IndexedDB), no design in the link, no read-only mode, no phone reading |
+| Profiles | Per person, own design and favorites | Local profiles with avatars, separate storage and theme | Partial: favorites per profile missing |
+| Kids | Same product, simple enough for children | Songs and the Music design exist | Covered by the stories above; check each screen with a child |
+| **Sharing** | The URL is the share link, for any text and design | Shareable passage URLs for library texts | Partial: own texts are not in the URL (they live only in IndexedDB), the design is not in the URL |
 | Trainer | Kept, secondary | Guided, words, typing test and layouts are first-class in navigation | Needs regrouping under Training |
 | Commands | Keyboard-first | Ctrl+P command line, Ctrl+J leader menu | Done |
-| Name and branding | Own name, icon, copy | Still "keybr" in titles; README is upstream's | **Missing** |
-| README / docs | Describe the product | Upstream README; fork notes in `docs/fork.md` | **Missing** |
+| Name and branding | Own name, icon, copy | Repository renamed to `copytype`, README rewritten (2026-12-20); app titles still say keybr | Partial: in-app name, icon, Help |
 | Testing | Journeys verified visually | Unit tests and jsdom; no browser journeys | Missing: gallery of journeys (planned separately) |
 
 ### Summary
 
 The ingredients are mostly there: the library, own texts, passages, designs,
 sound, profiles and commands. What is missing is the **shape around them**:
-a home that begins the ritual, a session with an end, a closing summary, an
-installable app, sharing that works for anyone, and a name that says what it
-is.
+a home that begins the ritual, a session with an end, a closing summary, a
+simple folder library, favorites, an installable app, and links that carry
+any text.
 
 ## 7. Suggested order
 
-1. Agree on this brief: premise, stories, concepts, name direction.
-2. **Home with paste first, design picker and favorites** (Story 1).
+1. Agree on this brief and the [wireframes](wireframes.md).
+2. **Home**: typeable greeting, paste as the front door, favorites and
+   suggestions below the fold (Story 1).
 3. **Session + summary**: the core loop of Story 2. Biggest impact on how
    the product feels.
-4. **Installable app** (manifest, icons, offline): small, and essential for
-   the morning habit.
-5. **Navigation regrouping**: Practice first, Training second; calm mode
+4. **Library as folders**, with favorites on any folder (Stories 2 and 4).
+5. **Typing position line** (where you are in the text) and calm typing
    without live statistics.
-6. **Sharing** of own texts with a design and read mode (Story 3).
-7. **Kids' profile home** and whole-text sessions with a celebration
-   (Story 4).
-8. **Name, icon, README, Help**: once the shape is settled, rebrand.
+6. **Installable app** (manifest, icons, offline): small, and essential for
+   the morning habit.
+7. **Sharing by URL** for own texts and with the design (Story 3).
+8. **Name, icon, Help**: once the shape is settled, finish the rebrand.
 9. The **journey gallery** runs alongside from step 2, so each step can be
    seen and reviewed.
 
