@@ -2,13 +2,27 @@ import { expect, step, test } from "../support.ts";
 
 test("pick a library text, type, go on", async ({ page }) => {
   await page.goto("/");
+  await page.getByRole("button", { name: /^Copytype/ }).click();
+  await expect(page.getByRole("menu")).toBeVisible();
+  await step(
+    page,
+    "menu",
+    "The logo opens the menu, the only navigation: Home, Library, My texts, Design, Profile, Help.",
+  );
+  await page.getByRole("menuitem", { name: /Training/ }).click();
+  await step(
+    page,
+    "menu-training",
+    "Training unfolds the keybr trainer: guided lessons, common words, typing test, layouts.",
+  );
+  await page.getByRole("menuitem", { name: "Library", exact: true }).click();
+  await expect(page.getByRole("menu")).toHaveCount(0);
   const library = page.getByRole("heading", { name: "Library", exact: true });
-  await library.evaluate((e) => e.scrollIntoView({ block: "start" }));
   await expect(library).toBeVisible();
   await step(
     page,
     "library",
-    "The library below Home: texts in collections, with covers.",
+    "The library, opened from the menu: texts in collections, with covers.",
   );
 
   await page.getByRole("button", { name: /The Dhammapada/ }).click();

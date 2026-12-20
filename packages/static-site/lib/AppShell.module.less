@@ -1,9 +1,23 @@
+/* One column: no sidebar. The appearance settings bring their own nav. */
 .body {
   display: grid;
-  grid-template-areas: "nav main";
+  grid-template-areas: "main";
   grid-template-rows: 1fr;
-  grid-template-columns: 13rem minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   min-block-size: 100vb;
+}
+
+.body[data-appearance] {
+  grid-template-areas: "nav main";
+  grid-template-columns: 13rem minmax(0, 1fr);
+}
+
+/* The logo and its menu: fixed in the very top left corner; never fades. */
+.menuRoot {
+  position: fixed;
+  inset-inline-start: 0.9rem;
+  inset-block-start: 0.6rem;
+  z-index: 20;
 }
 
 .main {
@@ -38,7 +52,7 @@
 }
 
 @media (max-width: 60rem) {
-  .body {
+  .body[data-appearance] {
     grid-template-areas: "nav" "main";
     grid-template-rows: auto auto;
     grid-template-columns: minmax(0, 1fr);
@@ -112,18 +126,6 @@
   }
   &::backdrop {
     background: rgb(0 0 0 / 40%);
-  }
-}
-
-/* Home keeps the rail's column, so the paper sits where it does on every
-   other screen, but shows the rail only when the monk logo opens it. */
-.body[data-home]:not([data-menu-open]) .nav {
-  visibility: hidden;
-}
-
-@media (max-width: 60rem) {
-  .body[data-home]:not([data-menu-open]) .nav {
-    display: none;
   }
 }
 

@@ -47,7 +47,7 @@ upstream files.
 - `packages/static-site/lib/Home.tsx`, `Home.module.less`, `MonkLogo.tsx`,
   `MonkLogo.module.less`, `logo.generated.ts`, `scripts/build-logo.js`,
   `assets/logo/` and `assets/favicon.svg`: the logo (traced from
-  `assets/logo/source.png` with `trace.py`; `build-logo.js` turns the SVGs
+  `assets/logo/source.png` with `solid.py` and `trace_solid.py`, solid shapes; `build-logo.js` turns the SVGs
   into path data drawn inline in the ink of the design: the stacked logo is
   the letterhead on Home's paper, the horizontal one the small logo top
   left, the bold mark the favicon). Home's greeting ends in a short finish on
@@ -66,7 +66,11 @@ upstream files.
   one color) goes Home; on Home it opens the hidden rail. The
   same mark is the SVG favicon (`html-plugin.js` emits `favicon.svg` when
   given `faviconSvg`). `ProfileMenu` takes an `always` prop so the avatar
-  shows on Home even with one profile. The keybr-style getting-started tour
+  shows on Home even with one profile. There is no sidebar: the logo top
+  left opens the only navigation, a menu (`NavMenu.tsx`): Home, Library, My
+  texts, Design, Profile, Help, then Training (guided lessons, common words,
+  typing test, layouts, preferences), the language and the source/license
+  notice. The appearance settings still bring their own side nav. The keybr-style getting-started tour
   was removed (with its `data-guide-target` marks, also the one in
   `page-practice/lib/practice/Controls.tsx`). Home shows only the greeting:
   its frame header, toolbar and status are hidden, and it forces the bare

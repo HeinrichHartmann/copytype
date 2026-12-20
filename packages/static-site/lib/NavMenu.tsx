@@ -1,16 +1,10 @@
+import { useExecute } from "@keybr/commands";
 import { useIntlDisplayNames } from "@keybr/intl";
 import { KeyboardOptions } from "@keybr/keyboard";
 import { type PageInfo, Pages, usePageData } from "@keybr/pages-shared";
 import { type Settings, useSettings } from "@keybr/settings";
-import { Icon } from "@keybr/widget";
-import {
-  mdiBookOpenPageVariantOutline,
-  mdiFormatListBulleted,
-  mdiKeyboardOutline,
-  mdiTune,
-} from "@mdi/js";
 import { clsx } from "clsx";
-import { type ReactNode } from "react";
+import { useState } from "react";
 import { useIntl } from "react-intl";
 import { NavLink, useLocation } from "react-router";
 import {
@@ -24,112 +18,98 @@ import { useLocaleControl } from "./LocaleContext.tsx";
 import * as extra from "./NavMenu.module.less";
 import { getShellStrings } from "./strings.ts";
 
+/**
+ * The menu under the logo, the only navigation: the places of Copytype, then
+ * the trainer kept from keybr under "Training", then language and license.
+ */
 export function NavMenu({
   buildInfo = defaultBuildInfo,
+  close,
 }: {
   readonly buildInfo?: BuildInfo;
+  readonly close: () => void;
 }) {
   const strings = getShellStrings(usePageData().locale);
   const de = useIntl().locale.startsWith("de");
+  const execute = useExecute();
+  const [training, setTraining] = useState(false);
+  const { pathname } = useLocation();
+  const item = (to: string, label: string, state?: object) => (
+    <NavLink
+      role="menuitem"
+      className={({ isActive }) => clsx(extra.link, isActive && extra.active)}
+      to={to}
+      end={true}
+      state={state}
+      onClick={close}
+    >
+      {label}
+    </NavLink>
+  );
   return (
-    <div className={extra.rail}>
-      <MenuItem>
-        <RailLink
-          to="/guided"
-          label={strings.guided}
-          icon={mdiKeyboardOutline}
-        />
-      </MenuItem>
-      <MenuItem>
-        <RailLink
-          to="/books/pick"
-          label={strings.books}
-          icon={mdiBookOpenPageVariantOutline}
-        />
-      </MenuItem>
-      <MenuItem>
-        <RailLink
-          to="/words"
-          label={strings.words}
-          icon={mdiFormatListBulleted}
-        />
-      </MenuItem>
-      <MenuItem>
-        <MenuItemLink page={Pages.profile} />
-      </MenuItem>
-      <MenuItem>
-        <MenuItemLink page={Pages.typingTest} />
-      </MenuItem>
-      <MenuItem>
-        <RailLink
-          to="/preferences"
-          label={de ? "Einstellungen" : "Preferences"}
-          icon={mdiTune}
-        />
-      </MenuItem>
-      <MenuItem>
-        <MenuItemLink page={Pages.help} />
-      </MenuItem>
-      <MenuItem>
-        <MenuItemLink page={Pages.layouts} />
-      </MenuItem>
-      <MenuItem>
-        <Footer buildInfo={buildInfo} />
-      </MenuItem>
+    <div className={extra.menu} role="menu" aria-label={strings.menu}>
+      {item("/", strings.homePage)}
+      {item("/books/pick", strings.books)}
+      {item("/books/pick", strings.myTexts, { shelf: true })}
+      <button
+        type="button"
+        role="menuitem"
+        className={extra.link}
+        onClick={() => {
+          close();
+          execute("open-appearance");
+        }}
+      >
+        {strings.design}
+      </button>
+      <MenuItemLink page={Pages.profile} close={close} />
+      <MenuItemLink page={Pages.help} close={close} />
+      <hr className={extra.divider} />
+      <button
+        type="button"
+        role="menuitem"
+        className={extra.link}
+        aria-expanded={training}
+        onClick={() => setTraining(!training)}
+      >
+        {strings.training}{" "}
+        <span aria-hidden="true">{training ? "⌄" : "›"}</span>
+      </button>
+      {training && (
+        <div className={extra.sub}>
+          {item("/guided", strings.guided)}
+          {item("/words", strings.words)}
+          <MenuItemLink page={Pages.typingTest} close={close} />
+          <MenuItemLink page={Pages.layouts} close={close} />
+          {item("/preferences", de ? "Einstellungen" : "Preferences", {
+            from: pathname,
+          })}
+        </div>
+      )}
+      <Footer buildInfo={buildInfo} />
     </div>
   );
-}
-
-function MenuItem({ children }: { readonly children: ReactNode }) {
-  return <div>{children}</div>;
 }
 
 function MenuItemLink({
   page: {
     path,
-    link: { label, title, icon },
+    link: { label },
   },
+  close,
 }: {
   readonly page: PageInfo;
+  readonly close: () => void;
 }) {
   const { formatMessage } = useIntl();
   return (
-    <RailLink
-      to={path}
-      label={formatMessage(label)}
-      title={title && formatMessage(title)}
-      icon={icon ?? ""}
-    />
-  );
-}
-
-function RailLink({
-  to,
-  label,
-  title,
-  icon,
-}: {
-  to: string;
-  label: string;
-  title?: string;
-  icon: string;
-}) {
-  const { pathname } = useLocation();
-  return (
     <NavLink
-      className={({ isActive }) =>
-        clsx(
-          extra.link,
-          (isActive || (to === "/books/pick" && pathname === "/books")) &&
-            extra.active,
-        )
-      }
-      to={to}
-      state={to === "/preferences" ? { from: pathname } : undefined}
-      title={title}
+      role="menuitem"
+      className={({ isActive }) => clsx(extra.link, isActive && extra.active)}
+      to={path}
+      onClick={close}
     >
-      <Icon className={extra.icon} shape={icon} />
-      <span>{label}</span>
+      {formatMessage(label)}
     </NavLink>
   );
 }

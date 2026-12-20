@@ -45,7 +45,7 @@ function renderMenu(locale: string, available = ["en", "de"]) {
           <FakeSettingsContext>
             <SettingsProbe />
             <MemoryRouter>
-              <NavMenu buildInfo={buildInfo} />
+              <NavMenu buildInfo={buildInfo} close={() => {}} />
             </MemoryRouter>
           </FakeSettingsContext>
         </FakeIntlProvider>
@@ -54,15 +54,18 @@ function renderMenu(locale: string, available = ["en", "de"]) {
   );
 }
 
-test("offers the expected entries", () => {
+test("offers the expected entries, training folded", async () => {
   const r = renderMenu("en");
 
+  for (const name of ["Home", "Library", "My texts", "Profile", "Help"]) {
+    isNotNull(r.getByRole("menuitem", { name }));
+  }
+  isNotNull(r.getByRole("menuitem", { name: "Design" }));
+  isNull(r.queryByText("Guided lessons"));
+  await userEvent.click(r.getByRole("menuitem", { name: /Training/ }));
   isNotNull(r.queryByText("Guided lessons"));
-  isNotNull(r.queryByText("Library"));
   isNotNull(r.queryByText("Common words"));
-  isNotNull(r.queryByText("Profile"));
   isNotNull(r.queryByText("Typing Test"));
-  isNotNull(r.queryByText("Help"));
   isNotNull(r.queryByText("Layouts"));
 
   r.unmount();

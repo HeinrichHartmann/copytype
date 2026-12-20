@@ -57,6 +57,32 @@ const pages = {
   layouts: () => <div>layouts-page</div>,
 };
 
+const training = [
+  "Guided lessons",
+  "Common words",
+  "Typing Test",
+  "Layouts",
+  "Preferences",
+];
+
+/** Opens the logo menu (and Training if needed) and picks an entry. */
+async function go(r: ReturnType<typeof render>, name: string) {
+  if (r.queryByRole("menu") == null) {
+    await userEvent.click(r.getByRole("button", { name: /^Copytype/ }));
+  }
+  if (training.includes(name) && r.queryByRole("menuitem", { name }) == null) {
+    await userEvent.click(r.getByRole("menuitem", { name: /Training/ }));
+  }
+  await userEvent.click(r.getByRole("menuitem", { name }));
+}
+
+/** Opens the logo menu, where language and license live. */
+async function openMenu(r: ReturnType<typeof render>) {
+  if (r.queryByRole("menu") == null) {
+    await userEvent.click(await r.findByRole("button", { name: /^Copytype/ }));
+  }
+}
+
 test.beforeEach(async () => {
   await new Promise((resolve) => {
     const request = indexedDB.deleteDatabase("static-site-custom");
@@ -98,12 +124,14 @@ test("fragment selects the page", async () => {
   r.unmount();
 });
 
-test("Preferences opens on the active test and keeps appearance controls out of input rules", async () => {
+test("Preferences opens on the active test and keeps appearance controls out of input rules", async (t) => {
+  t.mock.method(PhoneticModelLoader, "loader", FakePhoneticModel.loader);
   window.location.hash = "#/typing-test";
   const r = render(
     <App pages={pages} buildInfo={buildInfo} initial={() => "en"} />,
   );
-  await userEvent.click(await r.findByRole("link", { name: "Preferences" }));
+  await r.findByRole("button", { name: /^Copytype/ });
+  await go(r, "Preferences");
   await r.findByText("Choose what text to type in the test.");
   await userEvent.click(r.getByText("Input", { exact: true }));
   isNotNull(r.queryByText("Stop cursor on error"));
@@ -271,26 +299,28 @@ test("sidebar modes, book selection and language-specific resume", async () => {
     />,
   );
   await r.findByText("guided");
-  await userEvent.click(r.getByRole("link", { name: "Common words" }));
+  await go(r, "Common words");
   await r.findByText("wordlist");
-  await userEvent.click(r.getByRole("link", { name: "Library" }));
+  await go(r, "Library");
   const pick = await r.findByRole("button", { name: /The Call of the Wild/ });
   equal(r.queryByRole("button", { name: /Wunderland/ }), null);
   await userEvent.click(pick);
   await r.findByText("books");
-  await userEvent.click(r.getByRole("link", { name: "Guided lessons" }));
+  await go(r, "Guided lessons");
   await r.findByText("guided");
-  await userEvent.click(r.getByRole("link", { name: "Library" }));
+  await go(r, "Library");
   const resume = await r.findByRole("button", {
     name: /Continue reading.*The Call of the Wild/,
   });
   await userEvent.click(resume);
   await r.findByText("books");
+  await openMenu(r);
   await userEvent.selectOptions(r.getByLabelText("Language"), "de");
   await userEvent.click(await r.findByRole("button", { name: /Wunderland/ }));
   await r.findByText(Book.DE_ALICE_WONDERLAND.title);
   // German Alice has an English translation: switching the language opens it
   // at the same place instead of the last English book.
+  await openMenu(r);
   await userEvent.selectOptions(r.getByLabelText("Sprache"), "en");
   await r.findByText(Book.EN_ALICE_WONDERLAND.title);
   const location = within(
@@ -385,6 +415,7 @@ test("switching the language changes shell texts and applies the setup", async (
   const r = render(
     <App pages={pages} buildInfo={buildInfo} initial={() => "en"} />,
   );
+  await openMenu(r);
   await waitFor(() => isNotNull(r.queryByText("Source code")));
 
   await userEvent.selectOptions(r.getByLabelText("Language"), "de");
@@ -533,6 +564,7 @@ test("a stored choice leaves the settings unchanged", async () => {
     <App pages={pages} buildInfo={buildInfo} initial={() => "de"} />,
   );
 
+  await openMenu(r);
   await waitFor(() => isNotNull(r.queryByText("Quellcode")));
   await new Promise((resolve) => setTimeout(resolve, 100));
   equal(localStorage.getItem("settings"), '{"marker":1}');
@@ -552,18 +584,18 @@ test("the shell stays mounted across routes and each screen has one title", asyn
   );
   await r.findByRole("heading", { name: "Library", level: 1 });
   const main = r.getByRole("main");
-  const sidebarLink = r.getByRole("link", { name: "Help" });
+  const logo = r.getByRole("button", { name: /^Copytype/ });
   for (const [link, title] of [
     ["Common words", "Common words"],
     ["Guided lessons", "Guided lessons"],
     ["Help", "Help"],
     ["Layouts", "Layouts"],
   ]) {
-    await userEvent.click(r.getByRole("link", { name: link }));
+    await go(r, link);
     await within(main).findByRole("heading", { name: title, level: 1 });
     equal(within(main).getAllByRole("heading", { level: 1 }).length, 1);
     equal(r.getByRole("main"), main);
-    equal(r.getByRole("link", { name: "Help" }), sidebarLink);
+    equal(r.getByRole("button", { name: /^Copytype/ }), logo);
   }
   r.unmount();
 });

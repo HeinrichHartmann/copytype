@@ -82,6 +82,10 @@ export type ShellStrings = {
   readonly greeting: string;
   readonly home: string;
   readonly menu: string;
+  readonly homePage: string;
+  readonly myTexts: string;
+  readonly design: string;
+  readonly training: string;
   readonly favorites: string;
   readonly favoritesHint: string;
   readonly suggestions: string;
@@ -186,6 +190,10 @@ const en: ShellStrings = {
     "Welcome to Copytype. Get started by pasting a text or selecting one from the library.",
   home: "Copytype",
   menu: "Menu",
+  homePage: "Home",
+  myTexts: "My texts",
+  design: "Design",
+  training: "Training",
   favorites: "Favorites",
   favoritesHint: "Star a text, a folder or a random source to keep it here.",
   suggestions: "Suggestions",
@@ -288,6 +296,10 @@ const de: ShellStrings = {
     "Willkommen bei Copytype. Füge einen Text ein oder wähle einen aus der Bibliothek, um anzufangen.",
   home: "Copytype",
   menu: "Menü",
+  homePage: "Start",
+  myTexts: "Meine Texte",
+  design: "Design",
+  training: "Training",
   favorites: "Favoriten",
   favoritesHint:
     "Markiere einen Text, einen Ordner oder eine Zufallsquelle mit einem Stern, um sie hier zu behalten.",

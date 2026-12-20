@@ -155,6 +155,18 @@ export function AppShell({
   const home = pathname === "/";
   const [menuOpen, setMenuOpen] = useState(false);
   useEffect(() => setMenuOpen(false), [pathname]);
+  const menuRoot = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!menuOpen) return;
+    menuRoot.current
+      ?.querySelector<HTMLElement>("[role=menuitem]")
+      ?.focus({ preventScroll: true });
+    const outside = (event: Event) => {
+      if (!menuRoot.current?.contains(event.target as Node)) setMenuOpen(false);
+    };
+    document.addEventListener("pointerdown", outside);
+    return () => document.removeEventListener("pointerdown", outside);
+  }, [menuOpen]);
   const de = useIntl().locale.startsWith("de");
   const label = de ? "Darstellung" : "Appearance";
   const handsFreeLabel = de ? "Beim Tippen ausblenden" : "Hands-free mode";
@@ -220,7 +232,7 @@ export function AppShell({
       className={styles.body}
       data-fullscreen-target=""
       data-home={home ? "" : undefined}
-      data-menu-open={menuOpen ? "" : undefined}
+      data-appearance={section ? "" : undefined}
       data-faded={handsFree && faded && !section && !overlay ? "" : undefined}
       onInputCapture={
         handsFree && !faded
@@ -241,18 +253,28 @@ export function AppShell({
           setFaded(false);
       }}
     >
-      <MonkLogo
-        home={home}
-        open={menuOpen}
-        onClick={() => (home ? setMenuOpen(!menuOpen) : void navigate("/"))}
-      />
-      <nav className={styles.nav} aria-label={section ? label : undefined}>
-        {section ? (
-          <AppearanceNav section={section} show={show} />
-        ) : (
-          <NavMenu buildInfo={buildInfo} />
+      <div
+        ref={menuRoot}
+        className={styles.menuRoot}
+        data-monk-menu=""
+        onKeyDown={(event) => {
+          if (event.key === "Escape" && menuOpen) {
+            event.stopPropagation();
+            setMenuOpen(false);
+            menuRoot.current?.querySelector("button")?.focus();
+          }
+        }}
+      >
+        <MonkLogo open={menuOpen} onClick={() => setMenuOpen(!menuOpen)} />
+        {menuOpen && (
+          <NavMenu buildInfo={buildInfo} close={() => setMenuOpen(false)} />
         )}
-      </nav>
+      </div>
+      {section && (
+        <nav className={styles.nav} aria-label={label}>
+          <AppearanceNav section={section} show={show} />
+        </nav>
+      )}
       <main className={styles.main}>
         <AppearanceWorkspace>
           <DefaultDesign apply={newProfile} />

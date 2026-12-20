@@ -43,15 +43,13 @@ export function Letterhead({ width = 240 }: { readonly width?: number }) {
 }
 
 /**
- * The Copytype logo, fixed top left on every screen, also while typing. On
- * Home, which hides the rail, it opens the navigation; elsewhere it goes Home.
+ * The Copytype logo, fixed top left on every screen, also while typing. It
+ * opens the menu, the only navigation.
  */
 export function MonkLogo({
-  home,
   open = false,
   onClick,
 }: {
-  readonly home: boolean;
   readonly open?: boolean;
   readonly onClick: () => void;
 }) {
@@ -61,9 +59,10 @@ export function MonkLogo({
       type="button"
       className={styles.logo}
       data-monk-logo=""
-      title={home ? strings.menu : strings.home}
-      aria-label={home ? `${strings.home} · ${strings.menu}` : strings.home}
-      aria-expanded={home ? open : undefined}
+      title={strings.menu}
+      aria-label={`${strings.home} · ${strings.menu}`}
+      aria-haspopup="menu"
+      aria-expanded={open}
       onClick={onClick}
     >
       <Logo shape={horizontal} height={30} />

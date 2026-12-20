@@ -4,8 +4,15 @@ import { ScreenFrame } from "@keybr/pages-shared";
 import { useSettings } from "@keybr/settings";
 import { Icon } from "@keybr/widget";
 import { mdiArrowRight, mdiFolderOutline, mdiMagnify } from "@mdi/js";
+import { useEffect } from "react";
 import { useIntl } from "react-intl";
-import { Link, useNavigate, useParams, useSearchParams } from "react-router";
+import {
+  Link,
+  useLocation,
+  useNavigate,
+  useParams,
+  useSearchParams,
+} from "react-router";
 import {
   childCollections,
   collectionHref,
@@ -53,6 +60,15 @@ export function LibraryBrowser() {
   const searching = query.trim().length > 0;
   const all = collection === "all";
   const navigate = useNavigate();
+  // "My texts" in the menu opens the library at the Custom shelf.
+  const shelf = (useLocation().state as { shelf?: boolean } | null)?.shelf;
+  useEffect(() => {
+    if (shelf) {
+      document
+        .getElementById("custom-shelf")
+        ?.scrollIntoView({ block: "start" });
+    }
+  }, [shelf]);
   const resume = selectedBook(settings, language);
   const open = (book: Book) => {
     updateSettings(selectBook(settings, book));
