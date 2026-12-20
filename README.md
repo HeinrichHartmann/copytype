@@ -1,41 +1,39 @@
-[![CI](https://github.com/aradzie/keybr.com/actions/workflows/ci.yml/badge.svg)](https://github.com/aradzie/keybr.com/actions/workflows/ci.yml)
+# Copytype
 
-# [keybr.com](https://www.keybr.com/) is not (just) a typing test
+A mindful copy-typing practice. Type the texts you love, a verse at a time.
 
-<p align="center">
-    <img src="assets/screenshot.png" alt="screenshot" width="600"/>
-</p>
+Paste any text and start typing it, or pick one from the library: a verse
+from the Dhammapada, a Psalm, a passage from the Gospels, a poem by Goethe,
+a Christmas song. Choose a design, such as a typewriter with its clicky
+sound, and type slowly and attentively. Your touch typing improves along
+the way, and you see how you did at the end.
 
-It's the smartest way to learn touch typing and improve your typing speed.
-On the surface, it looks pretty simple: it shows you a piece of text, and you type it out.
-But the devil is in the details — keybr.com offers a few unique features:
+Copytype runs entirely in the browser as static files. There are no
+accounts, and your texts and statistics stay on your device.
 
-* keybr.com tracks every single keystroke and computes statistics for each individual key.
-* It automatically generates lessons that focus on your weakest keys.
-* You can set your own target typing speed, and it tracks your progress toward that goal.
-* It starts with a small set of the most frequent letters in your language.
-* More letters are added once you reach the target speed with the current ones.
-* It can even predict how many more lessons you will need to complete to reach your target speed.
-* It provides a beautiful profile page with detailed graphs showing your learning progress.
-* It offers plenty of modes and configuration options.
+- Try it: https://keybr.heinrichhartmann.com
+- Product direction: [docs/product-brief.md](docs/product-brief.md)
+- How this fork differs from upstream: [docs/fork.md](docs/fork.md)
 
-<p align="center">
-    <img src="docs/assets/graph.png" alt="screenshot" width="600"/>
-</p>
+## Built on keybr.com
 
-## Can I contribute?
+Copytype is a fork of [keybr.com](https://github.com/aradzie/keybr.com) by
+Aliaksandr Radzivanovich, the smart touch typing trainer with per-key
+statistics and adaptive lessons. Its typing engine, statistics and trainer
+are the foundation of this project. Thank you.
 
-Yes!
+## Development
 
-* **[Give us a ⭐️.](https://github.com/aradzie/keybr.com)** Help this project gain visibility and stand out.
-* **[Report a bug.](https://github.com/aradzie/keybr.com/issues)** If something is not working, let us know.
-* **[Suggest a feature.](https://github.com/aradzie/keybr.com/issues)** We are open to new ideas.
-* **[Translate.](./docs/translations.md)** If you want to see keybr.com in your language.
-* **[Getting started.](./docs/getting_started.md)** Launch a local instance of keybr.com, make a pull request.
-* **[Add a keyboard.](docs/custom_keyboard.md)** Add a custom keyboard to keybr.com
-* **[Add a language.](docs/custom_language.md)** Add a custom language to keybr.com
-* **[Join our Discord server](https://discord.gg/gY4RA4enVH).** To discuss things in a less formal way.
+```shell
+npm install
+npm run build-static -w @keybr/static-site   # build the static site
+npm test                                     # run the tests
+```
+
+See [docs/getting_started.md](docs/getting_started.md) and
+[packages/static-site/README.md](packages/static-site/README.md).
 
 ## License
 
-Released under the GNU Affero General Public License v3.0.
+GNU Affero General Public License v3.0, like keybr.com. See
+[LICENSE](LICENSE).

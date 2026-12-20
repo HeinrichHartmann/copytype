@@ -47,7 +47,7 @@ const git = (...args) =>
 
 export const defaultRepositoryUrl =
   process.env.STATIC_SITE_REPOSITORY_URL ??
-  "https://github.com/HeinrichHartmann/keybr";
+  "https://github.com/HeinrichHartmann/copytype";
 
 function normalize(url) {
   return url

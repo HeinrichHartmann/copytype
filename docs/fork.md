@@ -13,7 +13,7 @@ upstream files.
   generator, source-state warning, and the static and runtime checks. See
   `packages/static-site/README.md`.
 - `.github/workflows/pages.yml` builds the static site and deploys it to
-  GitHub Pages (https://heinrichhartmann.github.io/keybr/) on every push
+  GitHub Pages (https://heinrichhartmann.github.io/copytype/) on every push
   to `main`. Upstream's `ci.yml` is untouched and also runs on the fork.
 - `packages/page-practice/lib/practice/keyboard-visibility.tsx` (and its
   `.module.less`): the hover "×" that hides the practice keyboard and the
@@ -117,6 +117,9 @@ upstream files.
   text) backs the `random-*` commands.
 
 ## Touched upstream files
+
+- `README.md` is replaced by the Copytype README (product summary and
+  credit to keybr.com). On a merge conflict, keep the fork's version.
 
 - `package-lock.json` is regenerated because a workspace package was added.
   On a merge conflict, take upstream's version and run `npm install` again.

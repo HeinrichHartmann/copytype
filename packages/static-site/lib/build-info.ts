@@ -7,7 +7,8 @@ export type BuildInfo = {
 declare const STATIC_SITE_REPOSITORY_URL: string;
 declare const STATIC_SITE_COMMIT: string;
 
-export const defaultRepositoryUrl = "https://github.com/HeinrichHartmann/keybr";
+export const defaultRepositoryUrl =
+  "https://github.com/HeinrichHartmann/copytype";
 
 export const buildInfo: BuildInfo = {
   repositoryUrl:
