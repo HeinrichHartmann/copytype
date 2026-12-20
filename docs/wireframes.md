@@ -5,7 +5,7 @@ They show structure only: what is on each screen and how screens connect.
 No colors, fonts or final wording. `▬▬▬` is text, `[ ]` is a button or link,
 `|` is the caret.
 
-Version 2. Changes from version 1:
+Version 3: simplified. Changes from version 1:
 
 - Pasted texts are always saved; you remove them later if you want.
 - No share dialog and no special receiver view: the URL of the typing
@@ -17,8 +17,8 @@ Version 2. Changes from version 1:
   Library.
 - Typing shows where you are in the text (book, chapter, verse) at the top
   and the session progress as dots at the bottom.
-- The library is a folder tree you browse step by step, not a page of
-  highlights.
+- The library is a folder tree you browse step by step: one folder view,
+  the same at every depth.
 
 ## Principles for these screens
 
@@ -135,24 +135,10 @@ The same surface for pasted texts, verses, poems and songs.
 └────────────────────────────────────────────────────────────┘
 ```
 
-**Top: where you are in the text.** A breadcrumb of the text's own
-structure, in its own terms:
+**Top: where you are in the text**, in its own terms, for example
+"Luke › 4 › 16–18" or "Goethe › Erlkönig › stanza 3".
 
-| Text | Top line |
-| --- | --- |
-| Gospel | Luke › 4 › 16–18 |
-| Psalms | Psalms › 23 |
-| Dhammapada | Dhammapada › 1 The Twin-Verses › 2 |
-| Novel | Alice in Wonderland › II The Pool of Tears › ¶ 14 |
-| Poem | Goethe › Erlkönig › stanza 3 of 8 |
-| Pasted text | My texts › "Untitled, 20 Dec" › ¶ 2 of 5 |
-
-Each part is a link: the book name opens its folder in the library, the
-chapter opens a chapter list.
-
-**Bottom: how far you are in this session.** Dots, one per passage in the
-session: ● done, ○ to come. A whole poem or song counts as its own session,
-with one dot per stanza.
+**Bottom: how far you are in this session**, one dot per passage.
 
 **Everything else is hidden while typing.** On mouse move, or with Ctrl+P
 and Ctrl+J, a quiet toolbar appears: previous / next passage, ☆ favorite,
@@ -240,27 +226,9 @@ the same at any depth, like a file explorer, with a breadcrumb to go back.
 └────────────────────────────────────────────────────────────┘
 ```
 
-A larger folder, with subfolders first and then texts as a list:
-
-```
-┌────────────────────────────────────────────────────────────┐
-│ [monk]   Library › Poetry › Goethe                    (☺)  │
-│                                                  [☆ folder]│
-│   ▸ Balladen (6)                                           │
-│   ▸ Lieder (9)                                             │
-│     Erlkönig                       8 stanzas        [☆]    │
-│     Wandrers Nachtlied             1 stanza         [☆]    │
-│     Heidenröslein                  3 stanzas        [☆]    │
-│     ▬▬▬▬▬▬▬▬▬▬▬▬▬▬                 ▬▬▬▬▬▬▬▬         [☆]    │
-│                                                            │
-│   [Random poem from this folder]                           │
-└────────────────────────────────────────────────────────────┘
-```
-
-- Small folders (songs) show covers; large ones (a poet, the Psalms) show a
-  list. Same screen, two densities.
-- Clicking a text opens Typing at its start or where you left off.
-- Every folder can be a favorite, and offers "random from this folder".
+- One kind of folder view at every depth: folders and texts as cards,
+  folders first. Clicking a text opens Typing where you left off.
+- Any folder can be a favorite.
 
 ---
 
