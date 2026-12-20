@@ -3,13 +3,19 @@
 }
 
 /* The first screen: only the greeting to type, and a hint that there is more. */
+/* The letterhead sits higher on short screens; the greeting always starts
+   below it (--letterhead-top + its height), and the first screen grows
+   rather than letting the two overlap. */
 .first {
+  --letterhead-top: clamp(1.5rem, 14dvb - 2rem, 11rem);
+  --letterhead-bottom: calc(var(--letterhead-top) + 21rem);
+
   display: flex;
   position: relative;
   flex-direction: column;
   justify-content: center;
   box-sizing: border-box;
-  block-size: 100dvb;
+  block-size: max(100dvb, calc(var(--letterhead-bottom) + 22rem));
   padding-block: 3.5rem 0.5rem;
 }
 
@@ -25,6 +31,12 @@
     block-size: 100%;
     min-block-size: 0 !important;
   }
+
+  /* The paper starts at 3.5rem; its text area begins under the letterhead
+     and keeps some room at the bottom, so it stays balanced on tall screens. */
+  section {
+    padding-block: calc(var(--letterhead-bottom) - 3.5rem + 1rem) 12rem !important;
+  }
   header,
   [role="toolbar"],
   [role="status"] {
@@ -37,7 +49,7 @@
   display: flex;
   position: absolute;
   inset-inline: 0;
-  inset-block-start: 11rem;
+  inset-block-start: var(--letterhead-top);
   z-index: 1;
   flex-direction: column;
   gap: 0.4rem;
@@ -93,7 +105,7 @@
   display: grid;
   gap: 1.5rem;
   justify-items: center;
-  padding-block: 30rem 4rem;
+  padding-block: 2rem 4rem;
   font-family: "Courier Prime", monospace;
   text-align: center;
 }
