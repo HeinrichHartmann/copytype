@@ -15,9 +15,8 @@ export function finishCard(): void {
 const cards =
   'html:is([data-color="typewriter"], [data-color="typewriter-dark"])';
 
-/** How long the card takes to leave and to come in (see entry.less). */
-const leaveMs = 550;
-const enterMs = 600;
+/** How long the two cards take to change places (see entry.less). */
+const moveMs = 700;
 
 /**
  * Rings a bell when a passage is typed and lets its card go: the next passage
@@ -81,12 +80,13 @@ export function CardTransition() {
         overflow: "hidden",
       });
       // How far the cards travel: the old one until it is off the screen, the
-      // new one from just below the screen.
-      layer.style.setProperty("--exit", `${-(cardBox.bottom + 24)}px`);
-      section.style.setProperty(
-        "--enter",
-        `${window.innerHeight - cardBox.top + 24}px`,
-      );
+      // new one from just below it. They move together, with the same timing,
+      // and the new one never starts closer than the old one goes, so they
+      // do not overlap.
+      const leave = cardBox.bottom + 40;
+      const enter = Math.max(leave, window.innerHeight - cardBox.top + 8);
+      layer.style.setProperty("--exit", `${-leave}px`);
+      section.style.setProperty("--enter", `${enter}px`);
       layer.append(copy);
       document.body.append(layer);
       ghost = layer;
@@ -95,11 +95,17 @@ export function CardTransition() {
       layer.setAttribute("data-leaving", "");
       section.setAttribute("data-entering", "");
       entering = section;
-      timers.push(setTimeout(settle, Math.max(leaveMs, enterMs) + 100));
+      timers.push(setTimeout(settle, moveMs + 100));
+    };
+    // The last passage of a text: the bell, but the card stays where it is.
+    const last = () => {
+      if (sounds !== PlaySounds.None) playBell(volume);
     };
     document.addEventListener("copytype:passage-done", done);
+    document.addEventListener("copytype:text-done", last);
     return () => {
       document.removeEventListener("copytype:passage-done", done);
+      document.removeEventListener("copytype:text-done", last);
       settle();
     };
   }, [sounds, volume]);

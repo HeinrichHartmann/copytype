@@ -119,7 +119,11 @@ function useLessonState(
         // text is still on screen (the static site plays a bell and slides
         // the card away, see card-transition.tsx).
         try {
-          document.dispatchEvent(new Event("copytype:passage-done"));
+          document.dispatchEvent(
+            new Event(
+              poemFinished ? "copytype:text-done" : "copytype:passage-done",
+            ),
+          );
         } catch {
           // A decoration must never get in the way of typing.
         }
