@@ -2,7 +2,8 @@
 
 Status: draft for discussion, 2026-12-20. This describes the target picture,
 not the current state. The gap analysis at the end compares the two. UX
-design (screen layouts, flows) comes after this brief is agreed.
+design (screen layouts, flows) comes after this brief is agreed; first
+rough screens are in [wireframes.md](wireframes.md).
 
 ## 1. Premise
 
