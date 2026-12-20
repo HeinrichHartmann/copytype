@@ -1,7 +1,7 @@
-name: Deploy to keybr.heinrichhartmann.com
+name: Deploy to copytype.heinrichhartmann.com
 
 # Fork-only workflow (not in upstream). Builds the static site and uploads it
-# to the private S3 bucket behind https://keybr.heinrichhartmann.com. AWS access
+# to the private S3 bucket behind https://copytype.heinrichhartmann.com. AWS access
 # is by GitHub OIDC (no stored keys); the role trusts only this repository's
 # `main` branch. Provisioned by Cloud Admin, see docs/fork.md.
 
@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  BUCKET: keybr.heinrichhartmann.com
+  BUCKET: copytype.heinrichhartmann.com
   OUT: packages/static-site/build
 
 jobs:

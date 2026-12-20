@@ -11,7 +11,7 @@ the way, and you see how you did at the end.
 Copytype runs entirely in the browser as static files. There are no
 accounts, and your texts and statistics stay on your device.
 
-- Try it: https://keybr.heinrichhartmann.com
+- Try it: https://copytype.heinrichhartmann.com
 - Product direction: [docs/product-brief.md](docs/product-brief.md)
 - How this fork differs from upstream: [docs/fork.md](docs/fork.md)
 
