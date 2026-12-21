@@ -109,3 +109,34 @@
 .item:focus-visible {
   background: color-mix(in srgb, var(--text-color) 10%, transparent);
 }
+
+/* The global settings of the person: theme and language. */
+.settings {
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.75rem 0.75rem 0.4rem;
+  border-block-start: 1px solid
+    color-mix(in srgb, var(--text-color) 15%, transparent);
+}
+
+.setting {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.85em;
+
+  > span {
+    opacity: 0.7;
+  }
+}
+
+.select {
+  inline-size: 100%;
+  max-inline-size: none;
+  padding: 0.4rem;
+  border: var(--separator-border);
+  border-radius: 0.4rem;
+  color: var(--text-color);
+  background-color: var(--background-color);
+  font: inherit;
+  font-size: 1rem;
+}

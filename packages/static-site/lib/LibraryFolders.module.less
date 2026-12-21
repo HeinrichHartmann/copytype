@@ -1,0 +1,89 @@
+@import "./control-plane.less";
+
+/* Folders and texts as cards, the same at every depth (1rem = 10px). */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr));
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  position: relative;
+}
+
+.folder {
+  .cp-card();
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  inline-size: 100%;
+  block-size: 100%;
+  min-block-size: 16rem;
+  padding: 1.8rem 2rem;
+}
+
+.covers {
+  display: flex;
+  gap: 0.8rem;
+  min-block-size: 9rem;
+
+  img {
+    .cp-cover(6rem);
+  }
+}
+
+.text {
+  align-items: flex-start;
+
+  > img {
+    .cp-cover(9rem);
+  }
+}
+
+.heading {
+  display: grid;
+  gap: 0.4rem;
+  padding-inline-end: 3.6rem;
+
+  strong {
+    .cp-title();
+    font-size: 1.8rem;
+  }
+
+  small {
+    .cp-meta();
+  }
+}
+
+.mine {
+  .cp-slot();
+  justify-content: center;
+  background: none;
+  box-shadow: none;
+
+  small {
+    .cp-body();
+  }
+
+  &:hover,
+  &:focus-visible {
+    box-shadow: none;
+  }
+}
+
+.star {
+  .cp-star();
+}
+
+/* Beat the library page's plain link color: a folder is a card, a slot is
+   an empty place on the desk. */
+.grid .folder {
+  color: var(--card-ink, var(--text-color));
+}
+
+.grid .mine {
+  color: var(--desk-ink, var(--text-color));
+}

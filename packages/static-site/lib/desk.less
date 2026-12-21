@@ -1,0 +1,35 @@
+// The desk (background). See surfaces.less for the idea.
+//
+// There is one desk today: the theme's own surround (the grey of the
+// typewriter, black for the chalkboard, the page color for the rest). Another
+// desk is a block that sets `--desk-color`, optionally `--desk-image` and
+// `--desk-size`, and `--desk-ink` for text lying on it, under a selector such
+// as `html[data-desk="..."]`. Nothing else has to change.
+
+:root {
+  --desk-color: var(
+    --paper-surround,
+    color-mix(in srgb, var(--background-color) 82%, #000)
+  );
+}
+
+// A screen that stands on the desk (see `useDesk` in desk.tsx).
+:root body[data-desk-active] {
+  color: var(--desk-ink, var(--text-color));
+  background-color: var(--desk-color);
+  background-image: var(--desk-image, none);
+  background-attachment: scroll;
+  background-position: 0 0;
+  background-size: var(--desk-size, auto);
+  background-repeat: repeat;
+}
+
+// Titles outside the cards take the desk ink, and the Home shell must not
+// paint its own surround over the desk.
+:root body[data-desk-active] h1 {
+  color: var(--desk-ink, var(--text-color));
+}
+
+:root body[data-desk-active] [data-fullscreen-target]:has([data-home]) {
+  background: none !important;
+}

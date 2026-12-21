@@ -1,8 +1,23 @@
+import { type Page } from "@playwright/test";
 import { expect, step, test } from "../support.ts";
+
+/** Answers the "Load the typewriter font?" modal, which holds the focus. */
+async function answerFontDialog(page: Page) {
+  await page.getByRole("button", { name: "Use the built-in font" }).click();
+}
+
+const greeting =
+  "Welcome to Copytype. You can get started right here by typing this sentence, or by pasting a text or picking one from the library.";
 
 test("the home page", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("button", { name: /^Copytype/ })).toBeVisible();
+  await step(
+    page,
+    "font-dialog",
+    "First visit: the modal asks whether to load the typewriter font.",
+  );
+  await answerFontDialog(page);
   await page.emulateMedia({ colorScheme: "dark" });
   await step(
     page,
@@ -23,9 +38,7 @@ test("the home page", async ({ page }) => {
     "Typing the first words of the greeting.",
   );
 
-  await page.keyboard.type(
-    "type. Get started by pasting a text or selecting one from the library.",
-  );
+  await page.keyboard.type(greeting.slice("Welcome to Copy".length));
   await page.waitForTimeout(800);
   await step(
     page,
@@ -43,18 +56,39 @@ test("the home page", async ({ page }) => {
 
   await page
     .getByRole("heading", { name: "Favorites" })
-    .evaluate((e) => e.scrollIntoView({ block: "start" }));
+    .evaluate((e) => window.scrollBy(0, e.getBoundingClientRect().top - 330));
   await expect(
     page.getByRole("heading", { name: "Suggestions" }),
   ).toBeVisible();
   await step(
     page,
     "below-the-fold",
-    "Below the fold: Favorites (empty) and Suggestions with random starters.",
+    "Below the fold: Favorites (empty), Suggestions as rows with a star, and the library.",
   );
 
   await page
-    .getByRole("button", { name: "A random verse of the Dhammapada" })
+    .getByRole("button", { name: /Add to favorites: A random Psalm/ })
+    .click();
+  await page
+    .getByRole("heading", { name: "Library", level: 2 })
+    .evaluate((e) => e.scrollIntoView({ block: "start" }));
+  await step(
+    page,
+    "favorite-and-library",
+    "A starred suggestion moves up to Favorites as a card; the library root is a few folder cards with cover previews.",
+  );
+
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.locator("[data-profile-menu] button").first().click();
+  await step(
+    page,
+    "profile-menu",
+    "The avatar menu: who is typing, and the global theme and language.",
+  );
+  await page.keyboard.press("Escape");
+
+  await page
+    .getByRole("button", { name: /^A random verse of the Dhammapada/ })
     .click();
   await expect(page).toHaveURL(/#\/books/);
   await expect(page.getByText(/Verse \d+ \/ 423/)).toBeVisible();
@@ -71,9 +105,6 @@ test("the home page", async ({ page }) => {
 // Product rules for the Home of a fresh profile. A rule the app does not meet
 // yet is marked `test.fail` with a note; the run turns red when the app
 // catches up, as a reminder to remove the marker.
-
-const greeting =
-  "Welcome to Copytype. Get started by pasting a text or selecting one from the library.";
 
 test.describe("Home rules (fresh profile)", () => {
   test("types the greeting in Courier Prime", async ({ page }) => {
@@ -109,6 +140,7 @@ test.describe("Home rules (fresh profile)", () => {
       await expect(
         page.getByRole("button", { name: /^Copytype/ }),
       ).toBeVisible();
+      await answerFontDialog(page);
       await page.evaluate(() => document.fonts.ready);
       await page.waitForLoadState("networkidle");
       await page.keyboard.type(greeting);

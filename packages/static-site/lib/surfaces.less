@@ -1,0 +1,52 @@
+// Two layers, never mixed.
+//
+//   DESK  the background everything stands on: a scribe's desk, an artist's
+//         mat, a whiteboard, empty space, plain white or black. It is only a
+//         background, never a place to write. Set by `html[data-desk]`
+//         (desk.less); a screen stands on it with `useDesk()`.
+//   CARD  the material of the things on the desk: the typing surface and
+//         every card you click. It is the theme's own writing material
+//         (paper, chalkboard, ...), so the typing card and the folder cards
+//         are made of the same stuff.
+//
+// Ink follows the layer: text on the desk uses `--desk-ink`, text on a card
+// uses the theme's text color.
+
+// The material of a card. `@lift` is the height above the desk.
+.card-material(@lift: 1rem) {
+  color: var(--card-ink, var(--text-color));
+  background: var(--card-color, var(--primary))
+    var(--card-image, var(--background-image, none)) repeat 0 0 / 32rem auto;
+  box-shadow:
+    0 0 0 1px var(--card-edge, var(--paper-edge, #0002)),
+    0 (@lift / 4) @lift #0003;
+}
+
+// A card you can click: it rises a little on hover.
+.card-button(@lift: 1rem) {
+  .card-material(@lift);
+  border: 0;
+  border-radius: 0.6rem;
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 120ms ease-out,
+    box-shadow 120ms ease-out;
+
+  &:hover,
+  &:focus-visible {
+    box-shadow:
+      0 0 0 1px var(--card-edge, var(--paper-edge, #0002)),
+      0 0.6rem 2rem #0004;
+    transform: translateY(-2px);
+  }
+}
+
+// An empty place on the desk where a card could go.
+.desk-slot() {
+  border: 1px dashed
+    color-mix(in srgb, var(--desk-ink, var(--text-color)) 40%, transparent);
+  border-radius: 0.6rem;
+}

@@ -3,15 +3,22 @@ import { KeyboardOptions } from "@keybr/keyboard";
 import { lessonProps } from "@keybr/lesson";
 import { View } from "@keybr/page-practice";
 import { useSettings } from "@keybr/settings";
-import { type ComponentType, useEffect, useState } from "react";
+import { type ComponentType, type ReactNode, useEffect, useState } from "react";
 import { useIntl } from "react-intl";
 import { Link, useNavigate } from "react-router";
 import { bookmarks } from "./bookmarks.ts";
-import { type LibraryText, libraryTexts } from "./collections.ts";
+import {
+  collectionHref,
+  collectionTitle,
+  type LibraryText,
+  libraryTexts,
+} from "./collections.ts";
 import { type CustomText, listTexts } from "./custom-library.ts";
+import { useDesk } from "./desk.tsx";
+import { type Favorite, useFavorites } from "./favorites.ts";
 import * as styles from "./Home.module.less";
 import { selectBook, selectedBook } from "./library.ts";
-import { LibraryBrowser } from "./LibraryBrowser.tsx";
+import { FolderGrid } from "./LibraryFolders.tsx";
 import { Letterhead } from "./MonkLogo.tsx";
 import {
   type CustomPracticeProps,
@@ -63,6 +70,7 @@ export function Home({
 }: {
   readonly practice: ComponentType<CustomPracticeProps>;
 }) {
+  useDesk();
   const strings = getShellStrings(useIntl().locale);
   const [round, setRound] = useState(0);
   return (
@@ -93,14 +101,7 @@ export function Home({
         <ScrollCue className={styles.cue} label={strings.scrollCue} />
       </section>
       <div id="home-below" className={styles.below}>
-        <section className={styles.section} aria-labelledby="home-favorites">
-          <h2 id="home-favorites">{strings.favorites}</h2>
-          <p className={styles.hint}>{strings.favoritesHint}</p>
-        </section>
-        <Suggestions strings={strings} />
-        <section className={styles.library}>
-          <LibraryBrowser />
-        </section>
+        <Shelves strings={strings} />
       </div>
     </div>
   );
@@ -194,11 +195,24 @@ export function Finish({
   );
 }
 
-function Suggestions({ strings }: { readonly strings: ShellStrings }) {
+/** One way to a text: a link or an action, and what to star for it. */
+type Way = {
+  readonly favorite: Favorite;
+  readonly title: string;
+  readonly note?: string;
+  readonly cover?: string;
+  readonly to?: string;
+  readonly state?: object;
+  readonly run?: () => void;
+};
+
+/** Favorites, Suggestions and the library: the fast paths, then browsing. */
+function Shelves({ strings }: { readonly strings: ShellStrings }) {
   const { locale } = useIntl();
   const { settings, updateSettings } = useSettings();
   const { language } = KeyboardOptions.from(settings);
   const navigate = useNavigate();
+  const { favorites, has, toggle } = useFavorites();
   const [recent, setRecent] = useState<readonly CustomText[]>([]);
   useEffect(() => {
     let active = true;
@@ -218,7 +232,6 @@ function Suggestions({ strings }: { readonly strings: ShellStrings }) {
   }, []);
   const texts = libraryTexts(language);
   const resume = selectedBook(settings, language);
-  const available = starters.filter((starter) => texts.some(starter.matches));
   const open = (book: Book, index?: number) => {
     let next = selectBook(settings, book);
     if (index != null) {
@@ -237,44 +250,174 @@ function Suggestions({ strings }: { readonly strings: ShellStrings }) {
       day: "numeric",
       month: "short",
     });
+  const starterWay = (starter: Starter): Way => ({
+    favorite: { kind: "starter", id: starter.label },
+    title: strings[starter.label],
+    note: strings.randomSource,
+    run: () => void draw(starter),
+  });
+  const bookWay = (book: Book, note: string): Way => ({
+    favorite: { kind: "book", id: book.id },
+    title: book.title,
+    note,
+    cover: book.coverImage,
+    run: () => open(book),
+  });
+  const suggestions: Way[] = [
+    ...recent.map((text): Way => ({
+      favorite: { kind: "custom", id: text.id },
+      title: text.title,
+      note: `${strings.pasted} ${date(text.addedAt)}`,
+      to: `/custom/${text.id}`,
+    })),
+    ...(resume ? [bookWay(resume, strings.continueReading)] : []),
+    ...starters
+      .filter((starter) => texts.some(starter.matches))
+      .map(starterWay),
+  ];
+  // A favorite that no longer resolves (another language, a deleted text)
+  // is kept quietly and just not shown.
+  const resolve = ({ kind, id }: Favorite): Way | null => {
+    switch (kind) {
+      case "book": {
+        const found = texts.find(({ book }) => book.id === id);
+        return found ? bookWay(found.book, found.entry.author) : null;
+      }
+      case "folder":
+        return {
+          favorite: { kind, id },
+          title: collectionTitle(id, locale),
+          note: strings.folder,
+          to: collectionHref(id),
+        };
+      case "starter": {
+        const starter = starters.find(({ label }) => label === id);
+        return starter && texts.some(starter.matches)
+          ? starterWay(starter)
+          : null;
+      }
+      case "custom": {
+        const found = recent.find((text) => text.id === id);
+        return found
+          ? {
+              favorite: { kind, id },
+              title: found.title,
+              note: `${strings.pasted} ${date(found.addedAt)}`,
+              to: `/custom/${id}`,
+            }
+          : null;
+      }
+    }
+  };
+  const kept = favorites.flatMap((favorite) => resolve(favorite) ?? []);
+  const card = (way: Way, starred: boolean) => (
+    <li key={favoriteId(way.favorite)} className={styles.cardItem}>
+      <WayLink className={styles.wayCard} way={way}>
+        {way.cover && <img src={way.cover} alt="" loading="lazy" />}
+        <span className={styles.cardText}>
+          <strong>{way.title}</strong>
+          {way.note && <small>{way.note}</small>}
+        </span>
+      </WayLink>
+      <Star
+        strings={strings}
+        way={way}
+        starred={starred}
+        toggle={toggle}
+        className={styles.cardStar}
+      />
+    </li>
+  );
   return (
-    <section className={styles.section} aria-labelledby="home-suggestions">
-      <h2 id="home-suggestions">{strings.suggestions}</h2>
-      <ul className={styles.suggestions}>
-        {recent.map((text) => (
-          <li key={text.id}>
-            <Link className={styles.suggestion} to={`/custom/${text.id}`}>
-              <strong>{text.title}</strong>
-              <small>
-                {strings.pasted} {date(text.addedAt)}
-              </small>
-            </Link>
-          </li>
-        ))}
-        {resume && (
-          <li>
-            <button
-              type="button"
-              className={styles.suggestion}
-              onClick={() => open(resume)}
-            >
+    <>
+      {resume && (
+        <section className={styles.section} aria-labelledby="home-continue">
+          <h2 id="home-continue">{strings.continueLabel}</h2>
+          <button
+            type="button"
+            className={styles.continueCard}
+            onClick={() => open(resume)}
+          >
+            <img src={resume.coverImage} alt="" />
+            <span className={styles.cardText}>
               <strong>{resume.title}</strong>
-              <small>{strings.continueReading}</small>
-            </button>
-          </li>
-        )}
-        {available.map((starter) => (
-          <li key={starter.label}>
-            <button
-              type="button"
-              className={styles.suggestion}
-              onClick={() => void draw(starter)}
-            >
-              <strong>{strings[starter.label]}</strong>
-            </button>
-          </li>
-        ))}
-      </ul>
-    </section>
+              <small>{resume.author}</small>
+            </span>
+            <span className={styles.go} aria-hidden="true">
+              →
+            </span>
+          </button>
+        </section>
+      )}
+      <section className={styles.section} aria-labelledby="home-favorites">
+        <h2 id="home-favorites">{strings.favorites}</h2>
+        <ul className={styles.cards}>
+          {kept.map((way) => card(way, true))}
+          {kept.length === 0 && (
+            <li className={styles.emptySlot}>{strings.favoritesHint}</li>
+          )}
+        </ul>
+      </section>
+      <section className={styles.section} aria-labelledby="home-suggestions">
+        <h2 id="home-suggestions">{strings.suggestions}</h2>
+        <ul className={styles.cards}>
+          {suggestions.map((way) => card(way, has(way.favorite)))}
+        </ul>
+      </section>
+      <section className={styles.library} aria-labelledby="home-library">
+        <h2 id="home-library">{strings.library}</h2>
+        <FolderGrid onOpen={open} withMine={true} />
+      </section>
+    </>
+  );
+}
+
+const favoriteId = ({ kind, id }: Favorite) => `${kind}:${id}`;
+
+function WayLink({
+  way,
+  className,
+  children,
+}: {
+  readonly way: Way;
+  readonly className: string;
+  readonly children: ReactNode;
+}) {
+  return way.to != null ? (
+    <Link className={className} to={way.to} state={way.state}>
+      {children}
+    </Link>
+  ) : (
+    <button type="button" className={className} onClick={() => way.run?.()}>
+      {children}
+    </button>
+  );
+}
+
+function Star({
+  strings,
+  way,
+  starred,
+  toggle,
+  className,
+}: {
+  readonly strings: ShellStrings;
+  readonly way: Way;
+  readonly starred: boolean;
+  readonly toggle: (favorite: Favorite) => void;
+  readonly className: string;
+}) {
+  const label = `${starred ? strings.removeFavorite : strings.addFavorite}: ${way.title}`;
+  return (
+    <button
+      type="button"
+      className={className}
+      aria-pressed={starred}
+      aria-label={label}
+      title={label}
+      onClick={() => toggle(way.favorite)}
+    >
+      <span aria-hidden="true">{starred ? "★" : "☆"}</span>
+    </button>
   );
 }

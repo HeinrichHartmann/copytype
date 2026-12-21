@@ -38,10 +38,12 @@ import { AppearanceWorkspace, useAppearance } from "./AppearanceWorkspace.tsx";
 import * as styles from "./AppShell.module.less";
 import { type BuildInfo } from "./build-info.ts";
 import { KeyboardHelp } from "./KeyboardHelp.tsx";
+import { LanguageSelector } from "./LanguageSelector.tsx";
 import { LanguageCommands } from "./LanguageSwitch.tsx";
 import { MonkLogo } from "./MonkLogo.tsx";
 import { NavMenu } from "./NavMenu.tsx";
 import { ProfileCommands } from "./ProfileCommands.tsx";
+import * as profile from "./ProfileMenu.module.less";
 import { ProfileMenu } from "./ProfileMenu.tsx";
 import { activeProfileId, themeCookieKey } from "./profiles.ts";
 
@@ -52,26 +54,30 @@ function ThemePicker() {
   const { color } = useTheme();
   const { workspace, select } = useAppearance();
   const de = useIntl().locale.startsWith("de");
+  const label = de ? "Design" : "Theme";
   return (
-    <select
-      className={styles.themePicker}
-      aria-label={de ? "Design" : "Theme"}
-      title={de ? "Ein Farbdesign auswählen." : "Choose a color theme."}
-      value={workspace.custom ? "custom" : color}
-      onChange={(event) => select(event.currentTarget.value)}
-    >
-      {[...COLORS].map(({ id, name }) => (
-        <option key={id} value={id}>
-          {id === "custom"
-            ? de
-              ? "Eigenes Design"
-              : "Custom"
-            : id === "music" && de
-              ? "Musik"
-              : name}
-        </option>
-      ))}
-    </select>
+    <label className={profile.setting}>
+      <span>{label}</span>
+      <select
+        className={profile.select}
+        aria-label={label}
+        title={de ? "Ein Farbdesign auswählen." : "Choose a color theme."}
+        value={workspace.custom ? "custom" : color}
+        onChange={(event) => select(event.currentTarget.value)}
+      >
+        {[...COLORS].map(({ id, name }) => (
+          <option key={id} value={id}>
+            {id === "custom"
+              ? de
+                ? "Eigenes Design"
+                : "Custom"
+              : id === "music" && de
+                ? "Musik"
+                : name}
+          </option>
+        ))}
+      </select>
+    </label>
   );
 }
 
@@ -279,6 +285,15 @@ export function AppShell({
         <AppearanceWorkspace>
           <DefaultDesign apply={newProfile} />
           <ThemeCommands />
+          <ProfileMenu
+            always={true}
+            settings={
+              <>
+                <ThemePicker />
+                <LanguageSelector />
+              </>
+            }
+          />
           <ProfileCommands />
           <LanguageCommands />
           <div hidden={section != null}>
@@ -298,12 +313,8 @@ export function AppShell({
                       onClick={() => execute("toggle-hands-free")}
                     />
                   ),
-                  // Not on own texts: the scratch pad and the Custom shelf.
-                  picker:
-                    pathname === "/scratch" ||
-                    pathname.startsWith("/custom/") ? null : (
-                      <ThemePicker />
-                    ),
+                  // The theme lives in the profile menu.
+                  picker: null,
                   settings: (
                     <IconButton
                       ref={tool}
@@ -344,7 +355,6 @@ export function AppShell({
         noMatch={de ? "Kein passender Befehl" : "No such command"}
         description={de ? "Befehl ausführen" : "Run a command by name"}
       />
-      <ProfileMenu always={home} />
       <LeaderMenu locale={de ? "de" : "en"} />
       <KeyboardHelp />
     </div>

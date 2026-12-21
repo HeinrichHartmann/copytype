@@ -88,6 +88,13 @@ export type ShellStrings = {
   readonly training: string;
   readonly favorites: string;
   readonly favoritesHint: string;
+  readonly addFavorite: string;
+  readonly removeFavorite: string;
+  readonly folder: string;
+  readonly pasteOrImport: string;
+  readonly continueLabel: string;
+  readonly library: string;
+  readonly randomSource: string;
   readonly suggestions: string;
   readonly pasted: string;
   /** `{place}` is replaced by the reading position. */
@@ -187,7 +194,7 @@ const en: ShellStrings = {
   updateText: "Update",
   confirmDeleteText: "Delete {name} from the Custom shelf?",
   greeting:
-    "Welcome to Copytype. Get started by pasting a text or selecting one from the library.",
+    "Welcome to Copytype. You can get started right here by typing this sentence, or by pasting a text or picking one from the library.",
   home: "Copytype",
   menu: "Menu",
   homePage: "Home",
@@ -196,6 +203,13 @@ const en: ShellStrings = {
   training: "Training",
   favorites: "Favorites",
   favoritesHint: "Star a text, a folder or a random source to keep it here.",
+  addFavorite: "Add to favorites",
+  removeFavorite: "Remove from favorites",
+  folder: "Folder",
+  pasteOrImport: "Paste a text anywhere, or import a file",
+  continueLabel: "Continue",
+  library: "Library",
+  randomSource: "Random passage",
   suggestions: "Suggestions",
   pasted: "pasted",
   continueAt: "continue at {place}",
@@ -293,7 +307,7 @@ const de: ShellStrings = {
   updateText: "Aktualisieren",
   confirmDeleteText: "{name} aus „Eigene Texte“ löschen?",
   greeting:
-    "Willkommen bei Copytype. Füge einen Text ein oder wähle einen aus der Bibliothek, um anzufangen.",
+    "Willkommen bei Copytype. Du kannst gleich hier anfangen, diesen Satz abzutippen, oder einen Text einfügen oder aus der Bibliothek wählen.",
   home: "Copytype",
   menu: "Menü",
   homePage: "Start",
@@ -303,6 +317,13 @@ const de: ShellStrings = {
   favorites: "Favoriten",
   favoritesHint:
     "Markiere einen Text, einen Ordner oder eine Zufallsquelle mit einem Stern, um sie hier zu behalten.",
+  addFavorite: "Zu den Favoriten",
+  removeFavorite: "Aus den Favoriten entfernen",
+  folder: "Ordner",
+  pasteOrImport: "Füge irgendwo einen Text ein oder importiere eine Datei",
+  continueLabel: "Weiterlesen",
+  library: "Bibliothek",
+  randomSource: "Zufälliger Abschnitt",
   suggestions: "Vorschläge",
   pasted: "eingefügt",
   continueAt: "weiter bei {place}",

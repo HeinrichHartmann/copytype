@@ -1,0 +1,82 @@
+@import "./surfaces.less";
+
+// The type of the control plane (Home below the typing card, the library).
+// The cards are the card material and the plane is the desk (surfaces.less).
+// It speaks in the interface font, never in the typewriter face, which
+// belongs to the text.
+//
+// NOTE: the root font size of this app is 10px, so 1rem = 10px.
+//
+// Five sizes, two weights:
+//   label  13px  600  uppercase, spaced      section names
+//   meta   14px  400                         counts, authors, notes
+//   body   15px  400                         hints and explanations
+//   title  17px  600                         card titles
+//   lead   24px  600                         the one thing to continue
+
+.cp-label() {
+  margin: 0 0 1.4rem;
+  opacity: 0.7;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.cp-title() {
+  font-size: 1.7rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.cp-meta() {
+  opacity: 0.7;
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.cp-body() {
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+// A thing you can click: a card of the theme's material, lying on the desk.
+.cp-card() {
+  .card-button(1.2rem);
+  box-sizing: border-box;
+}
+
+.cp-slot() {
+  .desk-slot();
+}
+
+.cp-cover(@width) {
+  object-fit: cover;
+  inline-size: @width;
+  aspect-ratio: 2 / 3;
+  border-radius: 0.2rem;
+  box-shadow: 0 1px 4px #0005;
+}
+
+// The star at the top right corner of every card.
+.cp-star() {
+  position: absolute;
+  inset-inline-end: 0.8rem;
+  inset-block-start: 0.8rem;
+  padding: 0.4rem 0.6rem;
+  border: 0;
+  color: inherit;
+  background: none;
+  opacity: 0.5;
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+
+  &:hover,
+  &:focus-visible,
+  &[aria-pressed="true"] {
+    opacity: 1;
+  }
+}

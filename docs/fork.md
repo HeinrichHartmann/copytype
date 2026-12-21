@@ -461,3 +461,26 @@ infrastructure is owned by Cloud Admin (Crew), not by this repository. The
 repository variables `AWS_DEPLOY_ROLE_ARN` (role ARN, not a secret) and
 `CLOUDFRONT_DISTRIBUTION_ID` configure it. `main` is the default branch; the
 GitHub Pages workflow also runs on `main`.
+
+## Home below the fold, theme and language in the profile menu
+
+- Theme and language live in the avatar menu (`ProfileMenu` takes them as a
+  `settings` slot; `LanguageSelector.tsx` is the language dropdown that used
+  to sit in the logo menu). The theme dropdown is gone from the toolbars, and
+  the avatar now shows on every screen.
+- Home below the fold: Favorites as cards, Suggestions as rows, both with a
+  star (`favorites.ts`, `localStorage` key `static-site.favorites`, per
+  profile), then the library root as folder cards (`LibraryFolders.tsx`).
+
+## Desk and card (Home and library)
+
+Two layers, never mixed (`packages/static-site/lib/surfaces.less`):
+
+- **Desk**: only a background. `desk.less` defines the one desk (the theme's
+  own surround) through `--desk-color`, `--desk-image`, `--desk-size` and
+  `--desk-ink`; another desk is one more block that sets them. `useDesk()`
+  (`desk.tsx`) lets a screen stand on it. Text outside cards uses `--desk-ink`.
+- **Card material**: the theme's writing material, used by the typing card and
+  by every card you click (`.card-material()`, `.card-button()`).
+
+`control-plane.less` holds the type scale of the cards and labels.

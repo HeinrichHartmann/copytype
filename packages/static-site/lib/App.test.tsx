@@ -76,9 +76,25 @@ async function go(r: ReturnType<typeof render>, name: string) {
   await userEvent.click(r.getByRole("menuitem", { name }));
 }
 
-/** Opens the logo menu, where language and license live. */
+/** Opens the menu of the avatar: the people, the theme and the language. */
+async function openProfile(r: ReturnType<typeof render>) {
+  const avatar = await waitFor(() => {
+    const found = r.container.ownerDocument.querySelector(
+      "[data-profile-menu] button",
+    );
+    if (found == null) throw new Error("no avatar");
+    return found;
+  });
+  if (avatar.getAttribute("aria-expanded") !== "true") {
+    await userEvent.click(avatar);
+  }
+}
+
+/** Opens the logo menu, where the places and the license live. */
 async function openMenu(r: ReturnType<typeof render>) {
-  if (r.queryByRole("menu") == null) {
+  const open = () =>
+    r.container.ownerDocument.querySelector("[data-monk-menu] [role=menu]");
+  if (open() == null) {
     await userEvent.click(await r.findByRole("button", { name: /^Copytype/ }));
   }
 }
@@ -196,8 +212,8 @@ test("Home greets with a typeable text, favorites, suggestions and the library",
     r.getByText("Star a text, a folder or a random source to keep it here."),
   );
   isNotNull(r.getByRole("heading", { name: "Suggestions" }));
-  isNotNull(r.getByRole("button", { name: "A random Psalm" }));
-  isNotNull(await r.findByRole("heading", { name: "Library", level: 1 }));
+  isNotNull(r.getByRole("button", { name: /^A random Psalm/ }));
+  isNotNull(await r.findByRole("heading", { name: "Library", level: 2 }));
   // The avatar shows on Home even with a single profile.
   isNotNull(r.container.ownerDocument.querySelector("[data-profile-menu]"));
 });
@@ -303,6 +319,10 @@ test("sidebar modes, book selection and language-specific resume", async () => {
   await go(r, "Common words");
   await r.findByText("wordlist");
   await go(r, "Library");
+  // The library root shows folders; the text is one level down.
+  await userEvent.click(
+    await r.findByRole("link", { name: /Stories & novels/ }),
+  );
   const pick = await r.findByRole("button", { name: /The Call of the Wild/ });
   equal(r.queryByRole("button", { name: /Wunderland/ }), null);
   await userEvent.click(pick);
@@ -315,13 +335,16 @@ test("sidebar modes, book selection and language-specific resume", async () => {
   });
   await userEvent.click(resume);
   await r.findByText("books");
-  await openMenu(r);
+  await openProfile(r);
   await userEvent.selectOptions(r.getByLabelText("Language"), "de");
+  await userEvent.click(
+    await r.findByRole("link", { name: /Geschichten & Romane/ }),
+  );
   await userEvent.click(await r.findByRole("button", { name: /Wunderland/ }));
   await r.findByText(Book.DE_ALICE_WONDERLAND.title);
   // German Alice has an English translation: switching the language opens it
   // at the same place instead of the last English book.
-  await openMenu(r);
+  await openProfile(r);
   await userEvent.selectOptions(r.getByLabelText("Sprache"), "en");
   await r.findByText(Book.EN_ALICE_WONDERLAND.title);
   const location = within(
@@ -416,11 +439,11 @@ test("switching the language changes shell texts and applies the setup", async (
   const r = render(
     <App pages={pages} buildInfo={buildInfo} initial={() => "en"} />,
   );
-  await openMenu(r);
-  await waitFor(() => isNotNull(r.queryByText("Source code")));
+  await openProfile(r);
 
   await userEvent.selectOptions(r.getByLabelText("Language"), "de");
 
+  await openMenu(r);
   await waitFor(() => isNotNull(r.queryByText("Quellcode")));
   equal(localStorage.getItem(localeStorageKey), "de");
   await waitFor(() => {

@@ -1,10 +1,9 @@
+@import "./control-plane.less";
+
+/* The page stands on the desk (see desk.tsx): the typing card and the cards
+   below are made of the same material, and the background is only a desk. */
 .home {
   display: block;
-  /* The desk: the card of the first screen and the sheet below lie on it. */
-  background: var(
-    --paper-surround,
-    color-mix(in srgb, var(--background-color) 82%, #000)
-  );
 }
 
 /* The first screen: a desk with one card on it. The card is a small canvas to
@@ -12,6 +11,7 @@
 .first {
   display: flex;
   position: relative;
+  z-index: 1;
   flex-direction: column;
   align-items: center;
   justify-content: center;
@@ -30,11 +30,7 @@
   aspect-ratio: 3 / 2;
   padding: clamp(2.5rem, 7vi, 5rem) clamp(1.25rem, 6vi, 3.5rem)
     clamp(1.5rem, 5vi, 3rem);
-  background: var(--primary) var(--background-image, none) repeat 0 0 / 32rem
-    auto;
-  box-shadow:
-    0 0 0 1px var(--paper-edge, #0002),
-    0 0.25rem 1.5rem #0003;
+  .card-material(1.5rem);
 }
 
 /* The head of the card: the monk and the name, set on the paper. */
@@ -151,94 +147,101 @@
   cursor: pointer;
 }
 
-/* Below the fold continues the sheet of the design: the same width and
-   surface as the typing paper (plain page color in designs without paper). */
+/* The control plane below the typing card: only the desk, and cards. The
+   type scale is in control-plane.less (1rem = 10px in this app). */
 .below {
   display: grid;
-  gap: 2.5rem;
+  gap: 5rem;
   box-sizing: border-box;
-  inline-size: calc(100% - clamp(0.75rem, 3%, 3rem));
-  /* The width of the practice frame (ScreenFrame: frame + half a column). */
-  max-inline-size: calc(70rem + 0.5 * (70rem - 2 * clamp(1rem, 4vi, 4rem)));
+  inline-size: min(112rem, 100%);
   margin-inline: auto;
-  margin-block-end: 2rem;
-  padding-block: 3rem;
-  background: var(--primary) var(--background-image, none) repeat 0 0 / 32rem
-    auto;
-  box-shadow:
-    0 0 0 1px var(--paper-edge, transparent),
-    0 0 1.5rem var(--paper-shadow, transparent);
+  padding: 3rem clamp(2rem, 4vi, 4rem) 8rem;
 }
 
-:global(html:is([data-color="typewriter"], [data-color="typewriter-dark"]))
-  .below {
-  --paper-shadow: #0003;
-}
-
-.section {
-  box-sizing: border-box;
-  inline-size: min(60rem, 100%);
-  margin-inline: auto;
-  padding-inline: 2rem;
+.section,
+.library {
+  min-inline-size: 0;
 
   h2 {
-    margin-block: 0 0.75rem;
+    .cp-label();
   }
 }
 
-.hint {
-  margin: 0;
-  opacity: 0.65;
-}
-
-/* A quiet list of rows, like the library's text list. */
-.suggestions {
+.cards {
   display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr));
+  gap: 2rem;
   list-style: none;
   margin: 0;
   padding: 0;
-  border-block-start: var(--separator-border);
+}
 
-  li {
-    border-block-end: var(--separator-border);
+.cardItem {
+  position: relative;
+}
+
+.wayCard,
+.continueCard {
+  .cp-card();
+  display: flex;
+  gap: 1.4rem;
+  align-items: flex-start;
+  justify-content: flex-start;
+  inline-size: 100%;
+  block-size: 100%;
+  min-block-size: 9rem;
+  padding: 1.6rem 4.8rem 1.6rem 1.8rem;
+
+  img {
+    .cp-cover(5rem);
   }
 }
 
-.suggestion {
-  display: flex;
-  gap: 1rem;
-  align-items: baseline;
-  box-sizing: border-box;
-  inline-size: 100%;
-  padding: 0.8rem 0.6rem;
-  border: 0;
-  color: inherit;
-  background: none;
-  font: inherit;
-  text-align: start;
-  text-decoration: none;
-  cursor: pointer;
+.continueCard {
+  gap: 2.4rem;
+  padding: 2.2rem 2.8rem;
+
+  img {
+    .cp-cover(7rem);
+  }
 
   strong {
-    flex: 1;
+    font-size: 2.4rem;
     font-weight: 600;
+  }
+}
+
+.go {
+  align-self: center;
+  margin-inline-start: auto;
+  opacity: 0.5;
+  font-size: 2.8rem;
+}
+
+.cardText {
+  display: grid;
+  gap: 0.5rem;
+  min-inline-size: 0;
+
+  strong {
+    .cp-title();
   }
 
   small {
-    opacity: 0.6;
-  }
-
-  &::after {
-    content: "→";
-    opacity: 0.35;
-  }
-
-  &:hover,
-  &:focus-visible {
-    background: color-mix(in srgb, var(--text-color) 6%, transparent);
+    .cp-meta();
   }
 }
 
-.library {
-  display: block;
+.emptySlot {
+  .cp-slot();
+  .cp-body();
+  display: grid;
+  grid-column: 1 / -1;
+  align-items: center;
+  min-block-size: 8rem;
+  padding: 1.6rem 2.4rem;
+}
+
+.cardStar {
+  .cp-star();
 }

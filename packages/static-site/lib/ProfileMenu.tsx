@@ -1,5 +1,5 @@
 import { Pages, usePageData } from "@keybr/pages-shared";
-import { useEffect, useRef, useState } from "react";
+import { type ReactNode, useEffect, useRef, useState } from "react";
 import { Link } from "react-router";
 import * as styles from "./ProfileMenu.module.less";
 import {
@@ -22,10 +22,13 @@ import { getShellStrings } from "./strings.ts";
 export function ProfileMenu({
   reload = reloadHere,
   always = false,
+  settings,
 }: {
   readonly reload?: () => void;
   /** Shows the avatar even with a single untouched profile (on Home). */
   readonly always?: boolean;
+  /** The global settings of the person (theme, language), below the people. */
+  readonly settings?: ReactNode;
 }) {
   const strings = getShellStrings(usePageData().locale);
   const raw = rawStorage();
@@ -40,7 +43,7 @@ export function ProfileMenu({
     document.addEventListener("pointerdown", close);
     return () => document.removeEventListener("pointerdown", close);
   }, [open]);
-  if (!always && !isPersonalized(registry)) return null;
+  if (!always && settings == null && !isPersonalized(registry)) return null;
   const current = registry.profiles.find(({ id }) => id === registry.current);
   const others = registry.profiles.filter(({ id }) => id !== registry.current);
   return (
@@ -101,6 +104,9 @@ export function ProfileMenu({
               {profileName(profile, strings)}
             </button>
           ))}
+          {settings != null && (
+            <div className={styles.settings}>{settings}</div>
+          )}
         </div>
       )}
     </div>

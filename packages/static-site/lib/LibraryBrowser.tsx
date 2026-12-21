@@ -24,8 +24,10 @@ import {
   searchLibrary,
 } from "./collections.ts";
 import { CustomShelf } from "./CustomShelf.tsx";
+import { useDesk } from "./desk.tsx";
 import { selectBook, selectedBook } from "./library.ts";
 import * as styles from "./LibraryBrowser.module.less";
+import { FolderGrid } from "./LibraryFolders.tsx";
 import { getShellStrings } from "./strings.ts";
 
 export function LibraryBreadcrumbs({
@@ -49,6 +51,7 @@ export function LibraryBreadcrumbs({
 }
 
 export function LibraryBrowser() {
+  useDesk();
   const { locale } = useIntl();
   const strings = getShellStrings(locale);
   const { settings, updateSettings } = useSettings();
@@ -139,39 +142,16 @@ export function LibraryBrowser() {
             </span>
           </button>
         )}
-        {results.length > 0 && (
+        {(searching || all) && results.length > 0 && (
           <TextList texts={results} onOpen={open} showPath={searching || all} />
         )}
-        {!searching &&
-          !all &&
-          groups.map((id) => {
-            const members = texts.filter((text) => inCollection(text, id));
-            return (
-              <section className={styles.collection} key={id}>
-                <header className={styles.collectionHeading}>
-                  <h2>
-                    <Icon shape={mdiFolderOutline} />
-                    <Link to={collectionHref(id)}>
-                      {collectionTitle(id, locale)}
-                    </Link>
-                    <span className={styles.collectionCount}>
-                      {members.length}
-                    </span>
-                  </h2>
-                  {members.length > 4 && (
-                    <Link to={collectionHref(id)}>
-                      {strings.seeAll} <span aria-hidden="true">→</span>
-                    </Link>
-                  )}
-                </header>
-                <TextList
-                  texts={members.slice(0, 4)}
-                  onOpen={open}
-                  showPath={false}
-                />
-              </section>
-            );
-          })}
+        {!searching && !all && (
+          <FolderGrid
+            parent={collection}
+            onOpen={open}
+            withMine={!collection}
+          />
+        )}
         {(searching
           ? results.length === 0
           : all
