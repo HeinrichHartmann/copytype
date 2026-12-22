@@ -116,7 +116,23 @@ function Workshop() {
     <Desk palette={palette}>
       <header className="mast wu-inlay">
         <h1>
-          <span className="mark" aria-hidden="true" />
+          <svg
+            className="mark"
+            viewBox="0 0 28 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.4"
+          >
+            <path d="M6 5.5V3.5h18.5v14H22.5" opacity="0.5" />
+            <rect x="2.5" y="6.5" width="19" height="14" rx="0.8" />
+            <path d="M6.5 11.5h7.5" strokeLinecap="round" />
+            <path
+              d="M16.2 10v3.8"
+              stroke="var(--wu-desk-accent)"
+              strokeWidth="2"
+            />
+          </svg>
           Writing UI
         </h1>
         <nav aria-label="Specimens">

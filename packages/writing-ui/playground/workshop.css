@@ -19,17 +19,17 @@ body {
 
 h1 {
   display: flex;
-  gap: 14px;
+  gap: 12px;
   align-items: center;
   margin: 0;
-  font: 22px/1 var(--wu-face);
+  font: 600 11px/1 var(--wu-ui);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
 }
 
 .mark {
-  inline-size: 23px;
-  block-size: 15px;
-  margin-block-end: 6px;
-  background: var(--wu-desk-accent);
+  inline-size: 28px;
+  block-size: 24px;
 }
 
 button {

@@ -58,6 +58,9 @@
 .wu-desk[data-palette="Linen"] {
   --wu-desk: #d9d0be;
   --wu-seam: #4a3b2c38;
+  --wu-paper: #fbf4e4;
+  --wu-paper-edge: #d9ccb0;
+  --wu-texture: url("./assets/watercolor.svg");
 }
 
 .wu-desk[data-palette="Linen"] .wu-inlay {
@@ -119,6 +122,19 @@
 .wu-desk[data-palette="Walnut"] .wu-paper::after {
   background-size: 320px 64px;
   opacity: 1;
+}
+
+.wu-desk[data-palette="Linen"] .wu-paper::after {
+  background-size: 400px 400px;
+  opacity: 0.18;
+  mix-blend-mode: multiply;
+}
+
+.wu-desk[data-palette="Linen"] .wu-paper {
+  box-shadow:
+    0 0 0 0.5px #4a3b2c29,
+    0 1px 1.5px #3a2c1c33,
+    0 2px 4px -2px #3a2c1c26;
 }
 
 .wu-card {
