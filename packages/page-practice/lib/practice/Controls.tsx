@@ -82,18 +82,14 @@ export function Controls({
   focusBand,
   onToggleFocusBand,
   onResumeTyping,
-  onResetLesson,
   onPreviousLesson,
-  onSkipLesson,
 }: {
   view: View;
   onChangeView: (view: View) => void;
   focusBand: boolean;
   onToggleFocusBand: () => void;
   onResumeTyping: () => void;
-  onResetLesson: () => void;
   onPreviousLesson: (() => void) | null;
-  onSkipLesson: () => void;
 }) {
   const { locale, formatMessage } = useIntl();
   const s = locale.startsWith("de") ? labels.de : labels.en;
@@ -159,30 +155,6 @@ export function Controls({
   const available = (name: string) => list.some((c) => c.name === name);
   const random = list.find((c) => c.name === "random-verse");
   useCommands([
-    {
-      name: "restart-lesson",
-      leader: "lr",
-      description: de
-        ? "Aktuelle Lektion neu starten"
-        : "Restart the current lesson",
-      keys: ["Ctrl+R"],
-      run: onResetLesson,
-    },
-    {
-      name: "previous-passage",
-      leader: "np",
-      description: de ? "Vorheriger Abschnitt" : "Go to the previous passage",
-      keys: ["Ctrl+Comma"],
-      enabled: onPreviousLesson != null,
-      run: () => onPreviousLesson?.(),
-    },
-    {
-      name: "next-passage",
-      leader: "nn",
-      description: de ? "Nächster Abschnitt" : "Skip to the next passage",
-      keys: ["Ctrl+Period"],
-      run: onSkipLesson,
-    },
     // Modes are set to a value. The toggle and cycle commands only serve the
     // toolbar buttons and are not offered in Ctrl+P or the leader menu.
     {

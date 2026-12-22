@@ -10,7 +10,7 @@ import {
   useState,
 } from "react";
 import { Link, useLocation, useNavigate } from "react-router";
-import { useAppearance } from "./AppearanceWorkspace.tsx";
+import { useOptionalAppearance } from "./AppearanceWorkspace.tsx";
 import { bookmarks } from "./bookmarks.ts";
 import { applySetup, findSetup } from "./language-setups.ts";
 import { selectBook } from "./library.ts";
@@ -18,6 +18,7 @@ import { useLocaleControl } from "./LocaleContext.tsx";
 import { resolvePracticeLink } from "./practice-link.ts";
 
 export const BookSession = createContext<string | null>(null);
+export const readerPath = "/books/read";
 
 export function BookPracticeRoute({ children }: { children: ReactNode }) {
   const { search, state } = useLocation();
@@ -43,7 +44,7 @@ export function SharedPractice() {
 
 function Destination({ path, search }: { path: string; search: string }) {
   const { settings, updateSettings } = useSettings();
-  const { select } = useAppearance();
+  const select = useOptionalAppearance()?.select;
   const { setLocale } = useLocaleControl();
   const navigate = useNavigate();
   const applied = useRef(false);
@@ -52,7 +53,7 @@ function Destination({ path, search }: { path: string; search: string }) {
   const [error, setError] = useState<string>();
   useEffect(() => {
     let active = true;
-    resolvePracticeLink(path, search).then(
+    resolvePracticeLink(path === readerPath ? "/books" : path, search).then(
       (value) => {
         if (active) setLink(value);
       },
@@ -85,11 +86,14 @@ function Destination({ path, search }: { path: string; search: string }) {
       );
       bookmarks.reset(book, index);
     }
-    if (theme) select(theme, next);
+    if (theme && select) select(theme, next);
     else if (next !== settings) updateSettings(next);
     if (setup) setLocale(setup.locale ?? setup.id);
-    void navigate(book ? "/books" : "/guided", { replace: true });
-  }, [link, settings, updateSettings, select, setLocale, navigate]);
+    void navigate(
+      book ? (path === readerPath ? readerPath : "/books") : "/guided",
+      { replace: true },
+    );
+  }, [link, settings, updateSettings, select, setLocale, navigate, path]);
   if (error)
     return (
       <section>

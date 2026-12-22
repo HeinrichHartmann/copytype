@@ -1,7 +1,7 @@
 import { focusTyping, useCommands } from "@keybr/commands";
 import { KeyboardOptions } from "@keybr/keyboard";
 import { lessonProps, LessonType, type ReadingPosition } from "@keybr/lesson";
-import { type PracticeFrame } from "@keybr/page-practice";
+import { type PracticeFrame, View } from "@keybr/page-practice";
 import { SettingsContext, useSettings } from "@keybr/settings";
 import { useTheme } from "@keybr/themes";
 import {
@@ -13,7 +13,7 @@ import {
 } from "react";
 import { useIntl } from "react-intl";
 import { Link, Navigate, useLocation, useNavigate } from "react-router";
-import { useAppearance } from "./AppearanceWorkspace.tsx";
+import { useOptionalAppearance } from "./AppearanceWorkspace.tsx";
 import { bookmarks } from "./bookmarks.ts";
 import { finishCard } from "./card-transition.tsx";
 import { ChapterJump } from "./ChapterJump.tsx";
@@ -25,13 +25,14 @@ import {
 } from "./collections.ts";
 import { findSetup } from "./language-setups.ts";
 import { openBook, selectBook, selectedBook } from "./library.ts";
+import { WritingCard } from "./next/WritingCard.tsx";
 import * as styles from "./PracticeContent.module.less";
 import {
   passageCount,
   randomPassage,
   type RandomScope,
 } from "./random-passage.ts";
-import { BookSession } from "./SharedPractice.tsx";
+import { BookSession, readerPath } from "./SharedPractice.tsx";
 import { getShellStrings } from "./strings.ts";
 
 /** The free practice page; Home took over `#/`. */
@@ -50,6 +51,7 @@ export function PracticeContent({
   const { language } = KeyboardOptions.from(settings);
   const book = selectedBook(settings, language);
   const navigate = useNavigate();
+  const desk = useLocation().pathname === readerPath;
   const [chapterJump, setChapterJump] = useState(0);
   const active = mode ?? settings.get(lessonProps.type);
   const scoped = useMemo(() => {
@@ -184,6 +186,18 @@ export function PracticeContent({
         <Practice
           key={`${book.id}:${chapterJump}`}
           title={book.title}
+          view={desk ? View.Bare : undefined}
+          renderPassage={
+            desk
+              ? (regions) => (
+                  <WritingCard
+                    {...regions}
+                    title={book.title}
+                    random={() => draw("book")}
+                  />
+                )
+              : undefined
+          }
           {...readingFrame(book, locale, (paragraphIndex) => {
             bookmarks.reset(book, paragraphIndex);
             if (paragraphIndex === scoped.get(lessonProps.books.paragraphIndex))
@@ -260,25 +274,25 @@ function PassageAddress({
   position: ReadingPosition;
 }) {
   const { color } = useTheme();
-  const { workspace } = useAppearance();
+  const appearance = useOptionalAppearance();
   const session = useContext(BookSession);
-  const { search, state } = useLocation();
+  const { pathname, search, state } = useLocation();
   const navigate = useNavigate();
   const params = new URLSearchParams({ book });
   if (findSetup(language)) params.set("lang", language);
   if (chapter) params.set("chapter", chapter);
   params.set("verse", String(position.number).split("-")[0]);
-  if (!workspace.custom) params.set("theme", color);
+  if (appearance && !appearance.workspace.custom) params.set("theme", color);
   const passageSearch = `?${params}`;
   useEffect(() => {
     if (session && search !== passageSearch)
       void navigate(
-        { pathname: "/books", search: passageSearch },
+        { pathname, search: passageSearch },
         {
           replace: true,
           state: { ...state, bookSession: session },
         },
       );
-  }, [session, search, passageSearch, navigate, state]);
+  }, [session, pathname, search, passageSearch, navigate, state]);
   return null;
 }

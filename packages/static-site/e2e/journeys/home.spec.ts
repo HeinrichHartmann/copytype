@@ -1,163 +1,147 @@
 import { type Page } from "@playwright/test";
 import { expect, step, test } from "../support.ts";
 
-/** Answers the "Load the typewriter font?" modal, which holds the focus. */
-async function answerFontDialog(page: Page) {
-  await page.getByRole("button", { name: "Use the built-in font" }).click();
+const greeting =
+  "Welcome to Copytype. Get started by pasting a text or picking one from the library.";
+
+async function openHome(page: Page) {
+  const remoteFonts: string[] = [];
+  page.on("request", (request) => {
+    const url = new URL(request.url());
+    if (
+      url.hostname === "fonts.googleapis.com" ||
+      (request.resourceType() === "font" &&
+        url.origin !== new URL(page.url()).origin)
+    ) {
+      remoteFonts.push(url.href);
+    }
+  });
+  await page.goto("/");
+  const text = page.getByRole("article").getByText("Welcome").first();
+  await expect(text).toBeVisible();
+  await expect(text).toHaveCSS("font-family", /^"Special Elite"/);
+  expect(
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+      return [...document.fonts].some(
+        (face) =>
+          face.family.includes("Special Elite") && face.status === "loaded",
+      );
+    }),
+  ).toBe(true);
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  expect(remoteFonts).toEqual([]);
 }
 
-const greeting =
-  "Welcome to Copytype. You can get started right here by typing this sentence, or by pasting a text or picking one from the library.";
-
-test("the home page", async ({ page }) => {
-  await page.goto("/");
-  await expect(page.getByRole("button", { name: /^Copytype/ })).toBeVisible();
-  await step(
-    page,
-    "font-dialog",
-    "First visit: the modal asks whether to load the typewriter font.",
+async function showShelves(page: Page, name: string) {
+  await expect(page.getByRole("link", { name: /^Scroll down/ })).toHaveCount(1);
+  const cue = page.getByRole("link", { name });
+  await expect(cue).toBeInViewport({ ratio: 1 });
+  await cue.click();
+  await page.waitForFunction(
+    () =>
+      Math.ceil(window.scrollY + window.innerHeight) >=
+        document.documentElement.scrollHeight ||
+      document.getElementById("home-below")!.getBoundingClientRect().top <= 0,
   );
-  await answerFontDialog(page);
-  await page.emulateMedia({ colorScheme: "dark" });
-  await step(
-    page,
-    "first-visit-dark",
-    "First visit, fresh profile, with a dark system colour scheme.",
-  );
-  await page.emulateMedia({ colorScheme: "light" });
-  await step(
-    page,
-    "first-visit",
-    "First visit: the Home greeting is itself the first text to type.",
-  );
-
-  await page.keyboard.type("Welcome to Copy");
-  await step(
-    page,
-    "typing-greeting",
-    "Typing the first words of the greeting.",
-  );
-
-  await page.keyboard.type(greeting.slice("Welcome to Copy".length));
-  await page.waitForTimeout(800);
-  await step(
-    page,
-    "greeting-done",
-    "The whole greeting is typed: what Home shows next (today an empty statistics screen).",
-  );
-
-  await page.mouse.wheel(0, 700);
-  await page.waitForTimeout(400);
-  await step(
-    page,
-    "after-greeting-scrolled",
-    "Scrolled down after finishing the greeting.",
-  );
-
-  await page
+  for (const title of ["Favorites", "Suggestions", "Library"]) {
+    await expect(page.getByRole("heading", { name: title })).toBeInViewport();
+  }
+  const mast = await page.getByRole("banner").boundingBox();
+  const favorites = await page
     .getByRole("heading", { name: "Favorites" })
-    .evaluate((e) => window.scrollBy(0, e.getBoundingClientRect().top - 330));
+    .boundingBox();
+  expect(favorites!.y).toBeGreaterThanOrEqual(mast!.y + mast!.height);
+}
+
+for (const [colorScheme, palette] of [
+  ["light", "Linen"],
+  ["dark", "Walnut"],
+] as const) {
+  for (const viewport of [
+    { width: 1280, height: 800 },
+    { width: 2560, height: 1440 },
+  ]) {
+    const id = `${colorScheme}-${viewport.width}`;
+    test.describe(id, () => {
+      test.use({ colorScheme, viewport });
+      test("first visit and shelves", async ({ page }) => {
+        await openHome(page);
+        await expect(page.getByRole("combobox", { name: "Theme" })).toHaveValue(
+          palette,
+        );
+        if (palette === "Linen" && viewport.width === 1280) {
+          await step(page, "welcome", "Welcome to Copytype in Linen.");
+        }
+        await showShelves(page, "Scroll down for texts to type");
+      });
+    });
+  }
+}
+
+test("a chosen theme survives reload", async ({ page }) => {
+  await page.goto("/");
+  const theme = page.getByRole("combobox", { name: "Theme" });
+  await theme.selectOption("Midnight");
+  await page.reload();
+  await expect(theme).toHaveValue("Midnight");
+  await expect(page.locator("[data-palette]")).toHaveAttribute(
+    "data-palette",
+    "Midnight",
+  );
+});
+
+test("type the greeting, open a suggested text and return Home", async ({
+  page,
+}) => {
+  await openHome(page);
+  await page.keyboard.type(greeting);
+  await expect(page.getByText("Well done.")).toBeVisible();
   await expect(
-    page.getByRole("heading", { name: "Suggestions" }),
+    page.getByRole("button", { name: "Type it again" }),
   ).toBeVisible();
-  await step(
-    page,
-    "below-the-fold",
-    "Below the fold: Favorites (empty), Suggestions as rows with a star, and the library.",
-  );
-
-  await page
-    .getByRole("button", { name: /Add to favorites: A random Psalm/ })
-    .click();
-  await page
-    .getByRole("heading", { name: "Library", level: 2 })
-    .evaluate((e) => e.scrollIntoView({ block: "start" }));
-  await step(
-    page,
-    "favorite-and-library",
-    "A starred suggestion moves up to Favorites as a card; the library root is a few folder cards with cover previews.",
-  );
-
-  await page.evaluate(() => window.scrollTo(0, 0));
-  await page.locator("[data-profile-menu] button").first().click();
-  await step(
-    page,
-    "profile-menu",
-    "The avatar menu: who is typing, and the global theme and language.",
-  );
-  await page.keyboard.press("Escape");
-
+  await expect(page.getByText("Practice again")).toHaveCount(0);
+  await expect(page.getByText("View progress")).toHaveCount(0);
+  await showShelves(page, "Scroll down for the library");
   await page
     .getByRole("button", { name: /^A random verse of the Dhammapada/ })
     .click();
-  await expect(page).toHaveURL(/#\/books/);
-  await expect(page.getByText(/Verse \d+ \/ 423/)).toBeVisible();
-  await step(
-    page,
-    "random-starter",
-    "A random Dhammapada verse (seeded) opens on the library screen, where the getting-started guide still greets first-time users.",
+  await expect(page).toHaveURL(/#\/books\/read\?book=en-dhammapada/);
+  const imprint = page.getByRole("heading", { name: /The Dhammapada/ });
+  await expect(imprint).toContainText(/Verse \d+ \/ 423/);
+  const verse = page.locator("[data-poem-page] [dir]");
+  await expect(verse.first()).toHaveCSS("font-family", /^"Special Elite"/);
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect(page.getByRole("textbox")).toBeFocused();
+  const first = page.url();
+  const text = (await verse.allTextContents())
+    .join(" ")
+    .replace(/\s+/g, " ")
+    .trim();
+  await page.keyboard.type(text);
+  await expect(page).not.toHaveURL(first);
+  await page.getByRole("button", { name: "Previous" }).click();
+  await expect(page).toHaveURL(first);
+  await page.getByRole("button", { name: "Random passage" }).click();
+  await expect(page).not.toHaveURL(first);
+  await expect(page.getByRole("textbox")).toBeFocused();
+  await page.goBack();
+  await expect(page.getByRole("link", { name: "Home" })).toHaveAttribute(
+    "aria-current",
+    "page",
   );
-
-  await page.keyboard.type("Be not ");
-  await step(page, "typing-verse", "Typing the first words of that verse.");
+  await expect(page.getByText("Welcome").first()).toBeVisible();
 });
 
-// Product rules for the Home of a fresh profile. A rule the app does not meet
-// yet is marked `test.fail` with a note; the run turns red when the app
-// catches up, as a reminder to remove the marker.
-
-test.describe("Home rules (fresh profile)", () => {
-  test("types the greeting in Courier Prime", async ({ page }) => {
-    await page.goto("/");
-    await expect(page.getByRole("button", { name: /^Copytype/ })).toBeVisible();
-    const family = await page
-      .getByText("Welcome", { exact: false })
-      .first()
-      .evaluate((e) => getComputedStyle(e).fontFamily);
-    expect(family).toContain("Courier Prime");
-    // `fonts.check` is true for a family that was never declared, so look for
-    // the declared face itself and require that it really loads.
-    const status = await page.evaluate(async () => {
-      await Promise.allSettled(
-        [...document.fonts]
-          .filter((f) => f.family.includes("Courier Prime"))
-          .map((f) => f.load()),
-      );
-      return [...document.fonts]
-        .filter((f) => f.family.includes("Courier Prime"))
-        .map((f) => f.status);
-    });
-    expect(status.length).toBeGreaterThan(0);
-    expect(status).toContain("loaded");
-    expect(
-      await page.evaluate(() => document.fonts.check('16px "Courier Prime"')),
-    ).toBe(true);
-  });
-
-  test.describe("after the greeting", () => {
-    test.beforeEach(async ({ page }) => {
-      await page.goto("/");
-      await expect(
-        page.getByRole("button", { name: /^Copytype/ }),
-      ).toBeVisible();
-      await answerFontDialog(page);
-      await page.evaluate(() => document.fonts.ready);
-      await page.waitForLoadState("networkidle");
-      await page.keyboard.type(greeting);
-      // The greeting is finished: it is gone, replaced by what comes next.
-      await expect(page.getByText("Welcome")).toHaveCount(0);
-      await page.waitForTimeout(500);
-    });
-
-    test("shows no empty statistics screen", async ({ page }) => {
-      await expect(page.getByText("Practice again")).toHaveCount(0);
-      await expect(page.getByText("View progress")).toHaveCount(0);
-    });
-
-    test("shows a scroll-down cue", async ({ page }) => {
-      await expect(
-        page.getByText(/scroll down/i).filter({ visible: true }),
-      ).toBeVisible();
-    });
-  });
+test("a random Psalm reopens at the same verse", async ({ page }) => {
+  await openHome(page);
+  await page.getByRole("button", { name: /^A random Psalm/ }).click();
+  await expect(page).toHaveURL(/#\/books\/read\?book=en-psalms.*&verse=/);
+  const heading = page.getByRole("heading", { name: /The Psalms/ });
+  await expect(heading).toContainText(/Psalm \d+/);
+  const reference = await heading.innerText();
+  await page.reload();
+  await expect(heading).toHaveText(reference, { useInnerText: true });
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect(page.getByRole("textbox")).toBeFocused();
 });

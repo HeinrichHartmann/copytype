@@ -201,7 +201,7 @@ async function run({ mapData }) {
 
     stepsOk.push(
       await step("practice: load and type a lesson", async () => {
-        await send("Page.navigate", { url: baseUrl });
+        await send("Page.navigate", { url: `${baseUrl}#/guided` });
         await waitFor("practice lesson text", `${lessonExpr}.length >= 30`);
         await send("Emulation.setDeviceMetricsOverride", {
           width: 1440,

@@ -150,7 +150,7 @@ export function TypewriterFontDialog({
  * remote fonts from browser storage. Applies the selected remote font to the
  * typing text.
  */
-export function useTypingFont() {
+export function useTypingFont({ allowRemote = true } = {}) {
   const { settings, updateSettings } = useSettings();
   const { language } = KeyboardOptions.from(settings);
   const fonts = Font.select(language);
@@ -159,7 +159,7 @@ export function useTypingFont() {
   const [selection, setSelection] = useState(() =>
     readSelection(safeLocalStorage()),
   );
-  const remoteAvailable = language.script === "latin";
+  const remoteAvailable = allowRemote && language.script === "latin";
   // The built-in font supplies the glyphs of the whitespace markers.
   const builtinFamily = String(font.cssProperties.fontFamily);
   const remote = remoteAvailable

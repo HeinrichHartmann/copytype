@@ -3,6 +3,15 @@ import { type ReadingPosition } from "@keybr/lesson";
 import { createContext, type ReactNode } from "react";
 import { type View } from "./keyboard-visibility.tsx";
 
+export type PassageRegions = {
+  readonly input: ReactNode;
+  readonly reference: ReactNode;
+  readonly actions: ReactNode;
+  readonly previous: (() => void) | null;
+  readonly next: () => void;
+  readonly restart: () => void;
+};
+
 /**
  * Screen frame regions supplied by the host of the practice page. The title
  * identifies the active material, the context is shown with it (for example a
@@ -10,6 +19,8 @@ import { type View } from "./keyboard-visibility.tsx";
  * status precedes the practice indicators in the bottom bar.
  */
 export type PracticeFrame = {
+  /** A single, independently fitted passage instead of the training screen. */
+  readonly renderPassage?: (regions: PassageRegions) => ReactNode;
   readonly title?: ReactNode;
   readonly titleActions?: ReactNode;
   readonly passageAction?: (position: ReadingPosition) => ReactNode;

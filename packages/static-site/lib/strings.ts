@@ -95,6 +95,8 @@ export type ShellStrings = {
   readonly continueLabel: string;
   readonly library: string;
   readonly randomSource: string;
+  readonly previousPassage: string;
+  readonly nextPassage: string;
   readonly suggestions: string;
   readonly pasted: string;
   /** `{place}` is replaced by the reading position. */
@@ -194,7 +196,7 @@ const en: ShellStrings = {
   updateText: "Update",
   confirmDeleteText: "Delete {name} from the Custom shelf?",
   greeting:
-    "Welcome to Copytype. You can get started right here by typing this sentence, or by pasting a text or picking one from the library.",
+    "Welcome to Copytype. Get started by pasting a text or picking one from the library.",
   home: "Copytype",
   menu: "Menu",
   homePage: "Home",
@@ -210,6 +212,8 @@ const en: ShellStrings = {
   continueLabel: "Continue",
   library: "Library",
   randomSource: "Random passage",
+  previousPassage: "Previous",
+  nextPassage: "Next",
   suggestions: "Suggestions",
   pasted: "pasted",
   continueAt: "continue at {place}",
@@ -307,7 +311,7 @@ const de: ShellStrings = {
   updateText: "Aktualisieren",
   confirmDeleteText: "{name} aus „Eigene Texte“ löschen?",
   greeting:
-    "Willkommen bei Copytype. Du kannst gleich hier anfangen, diesen Satz abzutippen, oder einen Text einfügen oder aus der Bibliothek wählen.",
+    "Willkommen bei Copytype. Füge einen Text ein oder wähle einen aus der Bibliothek.",
   home: "Copytype",
   menu: "Menü",
   homePage: "Start",
@@ -324,6 +328,8 @@ const de: ShellStrings = {
   continueLabel: "Weiterlesen",
   library: "Bibliothek",
   randomSource: "Zufälliger Abschnitt",
+  previousPassage: "Zurück",
+  nextPassage: "Weiter",
   suggestions: "Vorschläge",
   pasted: "eingefügt",
   continueAt: "weiter bei {place}",

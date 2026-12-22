@@ -9,6 +9,7 @@ import { type CustomPracticeProps } from "../pages/custom-text.tsx";
 import { getShellStrings } from "../strings.ts";
 import { TextPractice } from "../TextPractice.tsx";
 import { type Folder as FolderData, useShelves, type Way } from "./ways.ts";
+import { WritingSettings } from "./WritingSettings.tsx";
 
 /**
  * The first screen of the new look: the greeting, already a text to type, on
@@ -29,21 +30,23 @@ export function NewHome({
             <Letterhead width={180} />
           </div>
           <div className="nx-greeting">
-            <TextPractice
-              key={`${strings.greeting}:${round}`}
-              source={strings.greeting}
-              title=""
-              context={null}
-              practice={practice}
-              view={View.Bare}
-              finish={(result) => (
-                <Finish
-                  strings={strings}
-                  result={result}
-                  again={() => setRound(round + 1)}
-                />
-              )}
-            />
+            <WritingSettings>
+              <TextPractice
+                key={`${strings.greeting}:${round}`}
+                source={strings.greeting}
+                title=""
+                context={null}
+                practice={practice}
+                view={View.Bare}
+                finish={(result) => (
+                  <Finish
+                    strings={strings}
+                    result={result}
+                    again={() => setRound(round + 1)}
+                  />
+                )}
+              />
+            </WritingSettings>
           </div>
         </Card>
         <a
@@ -67,7 +70,7 @@ export function NewHome({
 }
 
 function Shelves() {
-  const { strings, kept, suggestions, folders, has, toggle } = useShelves();
+  const { strings, kept, suggestions, folders } = useShelves();
   const navigate = useNavigate();
   const go = (way: Way) => () =>
     way.to != null ? navigate(way.to) : way.run?.();

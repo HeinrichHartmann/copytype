@@ -90,15 +90,6 @@ async function openProfile(r: ReturnType<typeof render>) {
   }
 }
 
-/** Opens the logo menu, where the places and the license live. */
-async function openMenu(r: ReturnType<typeof render>) {
-  const open = () =>
-    r.container.ownerDocument.querySelector("[data-monk-menu] [role=menu]");
-  if (open() == null) {
-    await userEvent.click(await r.findByRole("button", { name: /^Copytype/ }));
-  }
-}
-
 test.beforeEach(async () => {
   await new Promise((resolve) => {
     const request = indexedDB.deleteDatabase("static-site-custom");
@@ -206,7 +197,9 @@ test("Home greets with a typeable text, favorites, suggestions and the library",
     <App pages={pages} buildInfo={buildInfo} initial={() => "en"} />,
   );
   await r.findByText("custom-practice-page");
-  isNotNull(r.getByRole("button", { name: "Copytype · Menu" }));
+  isNotNull(r.getByRole("link", { name: "Home", current: "page" }));
+  isNotNull(r.getByRole("link", { name: "Library" }));
+  isNull(r.queryByRole("dialog"));
   isNotNull(r.getByRole("heading", { name: "Favorites" }));
   isNotNull(
     r.getByText("Star a text, a folder or a random source to keep it here."),
@@ -214,8 +207,7 @@ test("Home greets with a typeable text, favorites, suggestions and the library",
   isNotNull(r.getByRole("heading", { name: "Suggestions" }));
   isNotNull(r.getByRole("button", { name: /^A random Psalm/ }));
   isNotNull(await r.findByRole("heading", { name: "Library", level: 2 }));
-  // The avatar shows on Home even with a single profile.
-  isNotNull(r.container.ownerDocument.querySelector("[data-profile-menu]"));
+  isNotNull(r.getByRole("combobox", { name: "Theme" }));
 });
 
 test("pasting anywhere saves the text to My texts and types it", async () => {
@@ -439,12 +431,8 @@ test("switching the language changes shell texts and applies the setup", async (
   const r = render(
     <App pages={pages} buildInfo={buildInfo} initial={() => "en"} />,
   );
-  await openProfile(r);
-
-  await userEvent.selectOptions(r.getByLabelText("Language"), "de");
-
-  await openMenu(r);
-  await waitFor(() => isNotNull(r.queryByText("Quellcode")));
+  await userEvent.selectOptions(await r.findByLabelText("Language"), "de");
+  await r.findByRole("link", { name: "Bibliothek" });
   equal(localStorage.getItem(localeStorageKey), "de");
   await waitFor(() => {
     const settings = JSON.parse(localStorage.getItem("settings") ?? "{}");
@@ -588,8 +576,7 @@ test("a stored choice leaves the settings unchanged", async () => {
     <App pages={pages} buildInfo={buildInfo} initial={() => "de"} />,
   );
 
-  await openMenu(r);
-  await waitFor(() => isNotNull(r.queryByText("Quellcode")));
+  await r.findByRole("link", { name: "Bibliothek" });
   await new Promise((resolve) => setTimeout(resolve, 100));
   equal(localStorage.getItem("settings"), '{"marker":1}');
 
@@ -624,13 +611,13 @@ test("the shell stays mounted across routes and each screen has one title", asyn
   r.unmount();
 });
 
-test("a new profile gets the Typewriter design; a chosen one stays", async () => {
+test("the legacy shell offers the Typewriter font to a new profile and respects a chosen design", async () => {
   const clear = () => {
     for (const name of document.cookie.split(";").map((c) => c.split("=")[0]))
       document.cookie = `${name.trim()}=; max-age=0`;
   };
   clear();
-  window.location.hash = "#/";
+  window.location.hash = "#/help";
   let r = render(<App pages={pages} initial={() => "en"} />);
   await waitFor(() => equal(document.cookie.includes("typewriter"), true));
   // The real typewriter face is offered in a dialog with a sample, again on
@@ -654,7 +641,7 @@ test("a new profile gets the Typewriter design; a chosen one stays", async () =>
   equal(localStorage.getItem("static-site.remoteFonts.consent"), "yes");
   r.unmount();
   r = render(<App pages={pages} initial={() => "en"} />);
-  await r.findByText("Favorites");
+  await r.findByText("help-page");
   await new Promise((resolve) => setTimeout(resolve, 100));
   isNull(r.queryByRole("dialog", { name: "Load the typewriter font?" }));
   equal(
@@ -668,7 +655,7 @@ test("a new profile gets the Typewriter design; a chosen one stays", async () =>
   clear();
   localStorage.setItem("settings", '{"marker":1}');
   r = render(<App pages={pages} initial={() => "en"} />);
-  await r.findByText("Favorites");
+  await r.findByText("help-page");
   await new Promise((resolve) => setTimeout(resolve, 100));
   equal(document.cookie.includes("typewriter"), false);
   isNull(r.queryByRole("dialog", { name: "Load the typewriter font?" }));

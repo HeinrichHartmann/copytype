@@ -17,6 +17,7 @@ import { type CustomText, listTexts } from "../custom-library.ts";
 import { type Favorite, useFavorites } from "../favorites.ts";
 import { drawStarter, type Starter, starters } from "../Home.tsx";
 import { selectBook, selectedBook } from "../library.ts";
+import { readerPath } from "../SharedPractice.tsx";
 import { getShellStrings } from "../strings.ts";
 
 /** One way to a text: a place to go or an action, and what to star for it. */
@@ -76,7 +77,7 @@ export function useShelves() {
       next = next.set(lessonProps.books.paragraphIndex, index);
     }
     updateSettings(next);
-    navigate("/books");
+    navigate(readerPath);
   };
   const draw = async (starter: Starter) => {
     const target = await drawStarter(texts.filter(starter.matches));

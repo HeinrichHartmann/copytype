@@ -37,12 +37,17 @@ import {
 import { LocaleControlContext } from "./LocaleContext.tsx";
 import { NewHome } from "./next/NewHome.tsx";
 import { NewShell } from "./next/NewShell.tsx";
+import { WritingSettings } from "./next/WritingSettings.tsx";
 import { lazyPages, type PageComponents } from "./pages/index.ts";
 import { PracticeContent, practicePath } from "./PracticeContent.tsx";
 import { ProfileList } from "./ProfilesPage.tsx";
 import { CustomTextRoute, PasteAnywhere, ScratchPage } from "./ScratchPage.tsx";
 import { SessionMatching } from "./SessionMatching.tsx";
-import { BookPracticeRoute, SharedPractice } from "./SharedPractice.tsx";
+import {
+  BookPracticeRoute,
+  readerPath,
+  SharedPractice,
+} from "./SharedPractice.tsx";
 import { Title } from "./Title.tsx";
 import { IntlLoader } from "./upstream/IntlLoader.tsx";
 import { ThemeProvider } from "./upstream/ThemeProvider.tsx";
@@ -121,8 +126,7 @@ function safeLocalStorage(): Storage | null {
 }
 
 /**
- * Home stands on the new desk; every other screen still has the old shell
- * until it is rebuilt.
+ * Home and the reader opened from its shelves share the new desk.
  */
 function Frame({
   buildInfo,
@@ -134,7 +138,7 @@ function Frame({
   readonly children: ReactNode;
 }) {
   const { pathname } = useLocation();
-  return pathname === "/" ? (
+  return pathname === "/" || pathname === readerPath ? (
     <NewShell>{children}</NewShell>
   ) : (
     <AppShell buildInfo={buildInfo} newProfile={newProfile}>
@@ -223,6 +227,14 @@ function PageRoutes({
           <Route
             path="/custom"
             element={<Navigate to="/books/pick" replace={true} />}
+          />
+          <Route
+            path={readerPath}
+            element={
+              <BookPracticeRoute>
+                <WritingSettings>{practice(LessonType.BOOKS)}</WritingSettings>
+              </BookPracticeRoute>
+            }
           />
           <Route
             path="/books"

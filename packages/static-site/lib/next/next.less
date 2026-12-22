@@ -88,43 +88,129 @@ body {
 
 // The first screen is the whole view between the two strips: one card,
 // as large as it can be, and a cue to what lies below.
-.nx-first {
+.nx-first,
+.nx-reader {
   --copytype-logo-color: color-mix(in srgb, var(--wu-ink) 55%, transparent);
   display: flex;
-  position: relative;
   flex-direction: column;
+  gap: 20px;
   align-items: center;
   justify-content: center;
   box-sizing: border-box;
   block-size: calc(100dvb - 100px);
   min-block-size: 30rem;
-  padding: 28px 28px 64px;
+  padding: 28px;
 
   .wu-card {
-    inline-size: min(1200px, 100%, calc((100dvb - 100px - 92px) * 5 / 3));
-    max-block-size: 100%;
+    inline-size: min(
+      1200px,
+      100%,
+      calc((max(30rem, 100dvb - 100px) - 98px) * 5 / 3)
+    );
+    container-type: inline-size;
+  }
+}
+
+.nx-first .wu-card {
+  gap: clamp(32px, 8dvb, 80px);
+  justify-content: center;
+  padding-block: clamp(12px, 100dvb - 700px, var(--wu-inset));
+}
+
+.nx-reader {
+  --typing-underline-height: 2px;
+  --typing-underline-transform: translateY(-0.1em);
+  --typing-underline-clip: none;
+
+  .wu-card {
+    --reader-inset: clamp(20px, 4vi, 56px);
+    --imprint-inset: 32px;
+    --practice-size-unit: clamp(10px, 1.25cqi, 13px);
+    padding-inline: var(--reader-inset);
+    padding-block-end: var(--imprint-inset);
+  }
+
+  [data-practice-passage] {
+    --passage-offset: 0px !important;
+  }
+
+  [data-poem-page] {
+    align-content: center;
+  }
+}
+
+.nx-imprint {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin: 0;
+  margin-inline: calc(var(--imprint-inset) - var(--reader-inset));
+  color: var(--wu-muted);
+  font: 400 13px/1.4 var(--wu-ui);
+
+  strong {
+    color: var(--wu-ink);
+    font-weight: 600;
+  }
+}
+
+.nx-passage-actions {
+  display: flex;
+  gap: 16px;
+
+  button {
+    padding: 4px 8px;
+    border: none;
+    color: var(--wu-desk-ink);
+    background: transparent;
+    font: 500 14px/1 var(--wu-ui);
+    cursor: pointer;
+
+    &:disabled {
+      opacity: 0.45;
+      cursor: default;
+    }
+
+    &:enabled:hover {
+      color: var(--wu-desk-accent);
+      text-decoration: underline;
+    }
   }
 }
 
 .nx-letterhead {
   display: flex;
   justify-content: center;
-  margin-block-end: 8px;
   color: var(--copytype-logo-color);
   pointer-events: none;
 }
 
 .nx-cue {
-  position: absolute;
-  inset-block-end: 22px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
   color: var(--wu-desk-ink);
-  opacity: 0.6;
-  font: 14px/1 var(--wu-ui);
+  font: 500 15px/1 var(--wu-ui);
   text-decoration: none;
+
+  span {
+    color: var(--wu-desk-accent);
+    font-size: 22px;
+  }
 
   &:hover,
   &:focus-visible {
-    opacity: 1;
+    text-decoration: underline;
+  }
+}
+
+.nx-first:has(.nx-greeting a[href="#home-below"]) {
+  .wu-card {
+    gap: 12px;
+  }
+
+  .nx-cue {
+    display: none;
   }
 }
 
@@ -133,7 +219,8 @@ body {
   flex-direction: column;
   gap: 48px;
   align-items: center;
-  padding: 48px 28px 72px;
+  // Leave room for the sticky mast when a cue scrolls here.
+  padding: 80px 28px 72px;
 }
 
 .nx-shelf {
@@ -141,7 +228,6 @@ body {
 
   h2 {
     margin: 0 0 20px;
-    opacity: 0.8;
     font: 600 11px/1.25 var(--wu-ui);
     letter-spacing: 0.16em;
     text-transform: uppercase;
@@ -150,7 +236,6 @@ body {
 
 .nx-hint {
   margin: 0;
-  opacity: 0.7;
 }
 
 // The typing component brings its own toolbar, header and status; on the
@@ -158,13 +243,25 @@ body {
 .nx-greeting {
   // The divider the typing component draws above its statistics.
   --separator-border: 0 solid transparent;
+  // The greeting highlights the current letter itself, even after reflow.
+  --typing-underline-transform: scale(0);
 
   display: flex;
-  flex: 1;
   align-items: center;
+  align-self: center;
   inline-size: 100%;
   min-inline-size: 0;
-  block-size: 100%;
+
+  [data-auto-size] {
+    contain: layout style;
+  }
+
+  [data-practice-passage] [dir] {
+    font-size: clamp(22px, 3.5cqi, 36px);
+    line-height: 1.55;
+    text-align: center;
+    text-wrap: balance;
+  }
 
   > * {
     flex: 1;
@@ -195,7 +292,7 @@ body {
 // The ink of the typing text follows the palette of the desk.
 .wu-desk {
   --text-color: var(--wu-ink);
-  --textinput__color: color-mix(in srgb, var(--wu-ink) 52%, transparent);
+  --textinput__color: color-mix(in srgb, var(--wu-ink) 66%, transparent);
   --textinput--hit__color: var(--wu-ink);
   --textinput--miss__color: #b3261e;
   --textinput--special__color: var(--wu-muted);

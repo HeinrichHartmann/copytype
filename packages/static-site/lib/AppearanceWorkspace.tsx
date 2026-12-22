@@ -48,8 +48,11 @@ type Controls = {
   editPalette: (value: CustomTheme) => void;
 };
 const Context = createContext<Controls | null>(null);
+export function useOptionalAppearance() {
+  return useContext(Context);
+}
 export function useAppearance() {
-  const value = useContext(Context);
+  const value = useOptionalAppearance();
   if (!value) throw new Error("Missing appearance workspace");
   return value;
 }

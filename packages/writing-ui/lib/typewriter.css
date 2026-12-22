@@ -56,11 +56,14 @@
 }
 
 .wu-desk[data-palette="Linen"] {
-  --wu-desk: #d9d0be;
+  --wu-desk: #d0c6b3;
   --wu-seam: #4a3b2c38;
   --wu-paper: #fbf4e4;
   --wu-paper-edge: #d9ccb0;
   --wu-texture: url("./assets/watercolor.svg");
+  background-image: url("./assets/linen.svg");
+  background-size: 256px 256px;
+  background-blend-mode: soft-light;
 }
 
 .wu-desk[data-palette="Linen"] .wu-inlay {

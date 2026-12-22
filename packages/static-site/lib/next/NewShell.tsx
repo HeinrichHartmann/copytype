@@ -1,22 +1,27 @@
 import "writing-ui/typewriter.css";
 import "./next.less";
 import { Pages, usePageData } from "@keybr/pages-shared";
-import { useSettings } from "@keybr/settings";
+import * as charsStyles from "@keybr/textinput-ui/lib/chars.module.less";
 import * as textLinesStyles from "@keybr/textinput-ui/lib/TextLines.module.less";
-import { type ReactNode, useEffect } from "react";
+import { type ReactNode } from "react";
 import { useIntl } from "react-intl";
 import { NavLink } from "react-router";
 import { Desk, palettes } from "writing-ui";
 import { TypingFontContext, useTypingFont } from "../FontMenu.tsx";
 import { LanguageSelector } from "../LanguageSelector.tsx";
 import { getShellStrings } from "../strings.ts";
-import { preset, withTheme } from "../theme-presets.ts";
 import { usePalette } from "./palette.ts";
 
 const typingFace = `.${textLinesStyles.root}, [data-typing-band] {
   font-family: "Special Elite", "Courier New", monospace !important;
   font-style: normal !important;
   font-weight: 400 !important;
+}
+.nx-greeting .${charsStyles.cursor} {
+  padding-block: 0.12em 0;
+  color: var(--wu-paper) !important;
+  background: var(--wu-ribbon);
+  box-shadow: 0 0 0 0.06em var(--wu-ribbon);
 }`;
 
 /**
@@ -27,7 +32,7 @@ const typingFace = `.${textLinesStyles.root}, [data-typing-band] {
 export function NewShell({ children }: { readonly children: ReactNode }) {
   const [palette, choose] = usePalette();
   const strings = getShellStrings(usePageData().locale);
-  const fonts = useTypingFont();
+  const fonts = useTypingFont({ allowRemote: false });
   const { formatMessage } = useIntl();
   const link = (to: string, label: string) => (
     <NavLink to={to} end={true} className="nx-link">
@@ -36,7 +41,6 @@ export function NewShell({ children }: { readonly children: ReactNode }) {
   );
   return (
     <Desk palette={palette}>
-      <TypingDefaults />
       <header className="nx-mast wu-inlay">
         <span className="nx-name">Copytype</span>
         <nav className="nx-nav" aria-label={strings.menu}>
@@ -76,25 +80,4 @@ export function NewShell({ children }: { readonly children: ReactNode }) {
       </footer>
     </Desk>
   );
-}
-
-const defaultsKey = "copytype:typing-defaults";
-
-/**
- * The new look decides how the text is shown while typing: the typewriter
- * settings (spaces left blank, an underline caret, key sounds), once per
- * browser, so the old appearance choices no longer matter.
- */
-function TypingDefaults() {
-  const { settings, updateSettings } = useSettings();
-  useEffect(() => {
-    try {
-      if (localStorage.getItem(defaultsKey) != null) return;
-      localStorage.setItem(defaultsKey, "1");
-    } catch {
-      return;
-    }
-    updateSettings(withTheme(settings, preset("typewriter")));
-  }, []);
-  return null;
 }

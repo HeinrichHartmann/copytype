@@ -1,3 +1,4 @@
+import { useCommands } from "@keybr/commands";
 import { type KeyId } from "@keybr/keyboard";
 import {
   BooksLesson,
@@ -108,6 +109,9 @@ export class Presenter extends PureComponent<Props, State> {
       <PracticeLayout
         state={state}
         position={passage?.position}
+        previous={this.props.onPreviousLesson && this.handlePreviousLesson}
+        next={handleSkipLesson}
+        restart={handleResetLesson}
         view={view}
         focus={focus}
         depressedKeys={depressedKeys}
@@ -125,11 +129,9 @@ export class Presenter extends PureComponent<Props, State> {
             }
             onChangeView={handleChangeView}
             onResumeTyping={() => this.focusRef.current?.focus()}
-            onResetLesson={handleResetLesson}
             onPreviousLesson={
               this.props.onPreviousLesson && this.handlePreviousLesson
             }
-            onSkipLesson={handleSkipLesson}
           />
         }
         textInput={
@@ -166,7 +168,9 @@ export class Presenter extends PureComponent<Props, State> {
             poem={
               state.lesson instanceof BooksLesson && passage
                 ? {
-                    stanzas: state.lesson.paragraphs,
+                    stanzas: this.context.renderPassage
+                      ? [passage.text]
+                      : state.lesson.paragraphs,
                     current: passage.text,
                     wrap: !state.lesson.book.preserveLines,
                   }
@@ -319,6 +323,9 @@ function ContinueStrip({ onContinue }: { onContinue: () => void }) {
 function PracticeLayout({
   state,
   position,
+  previous,
+  next,
+  restart,
   view,
   focus,
   depressedKeys,
@@ -329,6 +336,9 @@ function PracticeLayout({
 }: {
   readonly state: LessonState;
   readonly position?: ReadingPosition;
+  readonly previous: (() => void) | null;
+  readonly next: () => void;
+  readonly restart: () => void;
   readonly view: View;
   readonly focus: boolean;
   readonly depressedKeys: readonly string[];
@@ -339,6 +349,43 @@ function PracticeLayout({
 }) {
   const frame = useContext(PracticeFrameContext);
   const readingPosition = position ?? frame.readingPosition;
+  const de = useIntl().locale.startsWith("de");
+  useCommands([
+    {
+      name: "restart-lesson",
+      leader: "lr",
+      description: de
+        ? "Aktuelle Lektion neu starten"
+        : "Restart the current lesson",
+      keys: ["Ctrl+R"],
+      run: restart,
+    },
+    {
+      name: "previous-passage",
+      leader: "np",
+      description: de ? "Vorheriger Abschnitt" : "Go to the previous passage",
+      keys: ["Ctrl+Comma"],
+      enabled: previous != null,
+      run: () => previous?.(),
+    },
+    {
+      name: "next-passage",
+      leader: "nn",
+      description: de ? "Nächster Abschnitt" : "Skip to the next passage",
+      keys: ["Ctrl+Period"],
+      run: next,
+    },
+  ]);
+  if (frame.renderPassage && readingPosition) {
+    return frame.renderPassage({
+      input: textInput,
+      reference: <PassageCaption {...readingPosition} />,
+      actions: frame.passageAction?.(readingPosition),
+      previous,
+      next,
+      restart,
+    });
+  }
   return (
     <ScreenFrame
       className={hasKeyboard(view) ? studio.keyboardFrame : undefined}
