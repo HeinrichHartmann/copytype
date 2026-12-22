@@ -164,7 +164,9 @@ nav button:hover,
 
 .shelf h2 {
   margin: 0;
-  font: 30px/1.25 var(--wu-face);
+  font: 600 11px/1.25 var(--wu-ui);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
 }
 
 .swatches {

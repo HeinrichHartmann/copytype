@@ -237,8 +237,8 @@
 }
 
 .wu-title {
-  font: 20px/1.35 var(--wu-face);
-  overflow-wrap: anywhere;
+  font: 600 16px/1.35 var(--wu-ui);
+  overflow-wrap: break-word;
 }
 
 .wu-detail {
