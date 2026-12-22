@@ -43,6 +43,10 @@ export function MonkMark({ size = 24 }: { readonly size?: number }) {
   return <Logo shape={mark} height={size} />;
 }
 
+export function HorizontalLogo() {
+  return <Logo shape={horizontal} height={30} />;
+}
+
 /** The monk above the wordmark: the head of the letter on Home. */
 export function Letterhead({ width = 240 }: { readonly width?: number }) {
   const [, , w, h] = stacked.viewBox.split(" ").map(Number);
@@ -77,7 +81,7 @@ export function MonkLogo({
       aria-expanded={open}
       onClick={onClick}
     >
-      <Logo shape={horizontal} height={30} />
+      <HorizontalLogo />
     </button>
   );
 }

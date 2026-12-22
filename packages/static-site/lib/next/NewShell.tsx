@@ -5,10 +5,11 @@ import * as charsStyles from "@keybr/textinput-ui/lib/chars.module.less";
 import * as textLinesStyles from "@keybr/textinput-ui/lib/TextLines.module.less";
 import { type ReactNode } from "react";
 import { useIntl } from "react-intl";
-import { NavLink } from "react-router";
+import { Link, NavLink } from "react-router";
 import { Desk, palettes } from "writing-ui";
 import { TypingFontContext, useTypingFont } from "../FontMenu.tsx";
 import { LanguageSelector } from "../LanguageSelector.tsx";
+import { HorizontalLogo } from "../MonkLogo.tsx";
 import { getShellStrings } from "../strings.ts";
 import { usePalette } from "./palette.ts";
 
@@ -42,7 +43,9 @@ export function NewShell({ children }: { readonly children: ReactNode }) {
   return (
     <Desk palette={palette}>
       <header className="nx-mast wu-inlay">
-        <span className="nx-name">Copytype</span>
+        <Link className="nx-logo" to="/" aria-label={strings.home}>
+          <HorizontalLogo />
+        </Link>
         <nav className="nx-nav" aria-label={strings.menu}>
           {link("/", strings.homePage)}
           {link("/books/pick", strings.books)}
