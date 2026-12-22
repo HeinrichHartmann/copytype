@@ -1,0 +1,210 @@
+@import "@fontsource/special-elite/400.css";
+
+.wu-desk {
+  --wu-desk: #e8e2d7;
+  --wu-desk-ink: #524b42;
+  --wu-desk-accent: #873d2e;
+  --wu-paper: #fffdf6;
+  --wu-texture: url("./assets/bg-typescript-paper.png");
+  --wu-edge: #a7a6a2;
+  --wu-ink: #28231f;
+  --wu-muted: #555653;
+  --wu-folder: #e1d7c4;
+  --wu-ribbon: #802d20;
+  --wu-face: "Special Elite", "Courier New", monospace;
+  --wu-writing: 20px/34px var(--wu-face);
+  --wu-inset: 50px;
+  --wu-ui: system-ui, sans-serif;
+  --wu-paper-edge: color-mix(in srgb, var(--wu-paper) 80%, #473623);
+  --wu-contact: #39281838;
+  --wu-shadow: 0 1px 0 var(--wu-paper-edge), 0 2px 3px -1px var(--wu-contact);
+  min-block-size: 100dvb;
+  color: var(--wu-desk-ink);
+  background: var(--wu-desk);
+  font: 15px/1.45 var(--wu-ui);
+}
+
+.wu-desk:not([data-palette="Linen"]) {
+  --wu-desk-ink: #eee7d9;
+  --wu-desk-accent: #f0be8c;
+  --wu-contact: #0d090570;
+}
+
+.wu-desk[data-palette="Walnut"] {
+  --wu-desk: #422e24;
+  --wu-seam: #d9bb8a18;
+  background-image: url("./assets/walnut.webp");
+  background-position: center;
+  background-size: cover;
+}
+
+.wu-desk[data-palette="Walnut"] .wu-inlay {
+  --wu-desk-accent: #dfc49e;
+  color: #b3ada3;
+  background:
+    url("./assets/brushed-metal.svg") repeat 0 0 / 320px 64px,
+    #181716;
+}
+
+.wu-desk[data-palette="Linen"] {
+  --wu-desk: #d9d0be;
+  --wu-seam: #4a3b2c38;
+}
+
+.wu-desk[data-palette="Linen"] .wu-inlay {
+  background: color-mix(in srgb, var(--wu-desk) 93%, #3a2c1c);
+}
+
+.wu-desk[data-palette="Graphite"] {
+  --wu-desk: #272628;
+  --wu-paper: #f8f7f3;
+  --wu-ink: #222125;
+}
+
+.wu-desk[data-palette="Midnight"] {
+  --wu-desk: #14191e;
+  --wu-paper: #252d34;
+  --wu-paper-edge: #1d242a;
+  --wu-folder: #363d43;
+  --wu-ink: #f2f1e7;
+  --wu-muted: #c4bfba;
+  --wu-ribbon: #efab83;
+  --wu-texture-filter: invert(1);
+}
+
+.wu-paper {
+  position: relative;
+  box-sizing: border-box;
+  border: 0;
+  color: var(--wu-ink);
+  background: var(--wu-paper);
+  box-shadow: var(--wu-shadow);
+  isolation: isolate;
+}
+
+.wu-paper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--wu-texture) repeat 0 0 / 384px auto;
+  opacity: 0.3;
+  filter: var(--wu-texture-filter, none);
+  pointer-events: none;
+}
+
+.wu-card {
+  display: flex;
+  flex-direction: column;
+  inline-size: min(896px, 100%);
+  aspect-ratio: 5 / 3;
+  padding: var(--wu-inset);
+  padding-block-end: 24px;
+  font: var(--wu-writing);
+}
+
+.wu-heading {
+  margin: 0 0 24px;
+  font: 30px/1.25 var(--wu-face);
+}
+
+.wu-body {
+  flex: 1 0 auto;
+  overflow-wrap: anywhere;
+}
+
+.wu-body[data-centered="true"] {
+  align-content: center;
+}
+
+.wu-imprint {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-block-start: auto;
+  padding-block-start: 10px;
+  color: var(--wu-muted);
+  font: 600 11px/1.4 var(--wu-ui);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.wu-imprint::before {
+  content: "";
+  inline-size: 26px;
+  border-block-start: 2px solid var(--wu-ribbon);
+}
+
+.wu-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 24px;
+}
+
+.wu-gallery[data-folders="true"] {
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+}
+
+.wu-cover,
+.wu-folder {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  gap: 18px;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  border-radius: 3px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.wu-cover {
+  aspect-ratio: 4 / 5;
+}
+
+.wu-cover::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 1px solid #41342535;
+}
+
+.wu-folder {
+  aspect-ratio: 5 / 3;
+  margin-block-start: 12px;
+  border: 1px solid #8e8d88;
+  color: var(--wu-ink);
+  background: var(--wu-folder);
+  box-shadow: 0 2px 3px -1px var(--wu-contact);
+}
+
+.wu-folder::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: -1px;
+  inset-block-start: -13px;
+  inline-size: 42%;
+  block-size: 12px;
+  border: inherit;
+  border-block-end: none;
+  border-radius: 4px 10px 0 0;
+  background: inherit;
+}
+
+.wu-title {
+  font: 20px/1.35 var(--wu-face);
+  overflow-wrap: anywhere;
+}
+
+.wu-detail {
+  color: var(--wu-muted);
+  font-size: 13px;
+}
+
+.wu-cover:is(:hover, :focus-visible),
+.wu-folder:is(:hover, :focus-visible) {
+  outline: 2px solid var(--wu-desk-accent);
+  outline-offset: 4px;
+}

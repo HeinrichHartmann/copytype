@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Writing UI · Typewriter gallery</title>
+    <style>
+      body {
+        max-width: 1560px;
+        margin: 3rem auto;
+        padding: 0 4%;
+        background: #f8f7f3;
+        color: #282522;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      h1 {
+        font:
+          40px Georgia,
+          serif;
+        margin-bottom: 0;
+      }
+      h2 {
+        margin: 3rem 0 1rem;
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+      }
+      section {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(500px, 100%), 1fr));
+        gap: 2rem;
+      }
+      button {
+        border: 0;
+        background: none;
+        color: inherit;
+        font: inherit;
+        cursor: pointer;
+      }
+      .shot {
+        padding: 0;
+        cursor: zoom-in;
+        text-align: start;
+      }
+      .shot img {
+        display: block;
+        width: 100%;
+        margin-bottom: 0.6rem;
+      }
+      .shot:hover img {
+        outline: 2px solid #873d2e;
+        outline-offset: 3px;
+      }
+      body:has(dialog[open]) {
+        overflow: hidden;
+      }
+      dialog {
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        max-height: none;
+        padding: 0;
+        border: 0;
+        background: #181715;
+        color: #fffdf6;
+      }
+      dialog[open] {
+        display: grid;
+        grid-template-rows: auto minmax(0, 1fr);
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 0.75rem 1rem;
+      }
+      header strong {
+        margin-right: auto;
+      }
+      header button:hover {
+        text-decoration: underline;
+      }
+      .canvas {
+        overflow: auto;
+        cursor: zoom-out;
+      }
+      .canvas img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+      .canvas.actual img {
+        width: auto;
+        height: auto;
+        margin: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Writing UI · Typewriter</h1>
+    <p>
+      Click to enlarge, click again to return. Use ← → to compare, or Actual
+      pixels to inspect the paper.
+    </p>
+    <h2 id="layouts">Card layouts · {{palette}}</h2>
+    <section><!-- layouts --></section>
+    <h2>Desk studies · 2560 × 1600 PNG</h2>
+    <section><!-- palettes --></section>
+    <h2>Workshop · {{palette}}</h2>
+    <section><!-- specimens --></section>
+    <dialog aria-labelledby="caption">
+      <header>
+        <strong id="caption"></strong>
+        <button id="prev" aria-label="Previous">←</button>
+        <button id="next" aria-label="Next">→</button>
+        <button id="scale">Actual pixels</button>
+        <button id="close">Close ×</button>
+      </header>
+      <div class="canvas"><img alt="" /></div>
+    </dialog>
+    <script>
+      const shots = Array.from(document.querySelectorAll(".shot"));
+      const viewer = document.querySelector("dialog");
+      const canvas = viewer.querySelector(".canvas");
+      const image = canvas.querySelector("img");
+      const scale = document.querySelector("#scale");
+      let current = 0;
+      function show(index) {
+        current = (index + shots.length) % shots.length;
+        const shot = shots[current];
+        document.querySelector("#caption").textContent = shot.textContent;
+        image.src = shot.querySelector("img").src;
+        if (!viewer.open) viewer.showModal();
+      }
+      function zoom(actual) {
+        canvas.classList.toggle("actual", actual);
+        scale.textContent = actual ? "Fit to window" : "Actual pixels";
+        if (actual) {
+          canvas.scrollLeft = (canvas.scrollWidth - canvas.clientWidth) / 2;
+          canvas.scrollTop = (canvas.scrollHeight - canvas.clientHeight) / 2;
+        }
+      }
+      shots.forEach((shot, index) => (shot.onclick = () => show(index)));
+      scale.onclick = () => zoom(!canvas.classList.contains("actual"));
+      canvas.onclick = document.querySelector("#close").onclick = () =>
+        viewer.close();
+      viewer.onclose = () => zoom(false);
+      document.querySelector("#prev").onclick = () => show(current - 1);
+      document.querySelector("#next").onclick = () => show(current + 1);
+      viewer.onkeydown = (event) => {
+        if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+        event.preventDefault();
+        show(current + (event.key === "ArrowLeft" ? -1 : 1));
+      };
+    </script>
+  </body>
+</html>
