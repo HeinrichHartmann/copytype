@@ -3,11 +3,11 @@
 A desktop Typewriter workshop for Copytype and Deckr. Run it on its own,
 without either application's router, storage or typing engine.
 
-Walnut is the default. Use `wu-inlay` on controls and labels outside the
-paper for a brushed metal strip set into the wood. Midnight is the dark
-variant, with chalk-white type on the same paper texture inverted.
-Linen and Graphite are alternate palettes. Use
-`<Desk palette={paletteByMode.dark}>` to request Midnight explicitly.
+Linen is the light default: plain cloth color, paper cards, and strips a shade
+darker than the desk. Walnut is the dark theme: wood desk, dark brushed-metal
+cards with bright type, and metal strips. Use `wu-inlay` on controls and labels
+outside the card. Midnight and Graphite are alternate palettes. Use
+`<Desk palette={paletteByMode.dark}>` to request the dark theme explicitly.
 
 From the repository root after `npm install`:
 

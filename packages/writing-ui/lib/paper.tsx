@@ -1,10 +1,10 @@
 import { type ReactNode } from "react";
 
-export const paletteByMode = { light: "Walnut", dark: "Midnight" } as const;
+export const paletteByMode = { light: "Linen", dark: "Walnut" } as const;
 export const palettes = [
   paletteByMode.light,
   paletteByMode.dark,
-  "Linen",
+  "Midnight",
   "Graphite",
 ] as const;
 

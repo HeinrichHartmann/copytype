@@ -33,6 +33,15 @@
 .wu-desk[data-palette="Walnut"] {
   --wu-desk: #422e24;
   --wu-seam: #d9bb8a18;
+  --wu-paper: #2c2a28;
+  --wu-paper-edge: #3b3835;
+  --wu-folder: #3a3734;
+  --wu-edge: #4a4641;
+  --wu-ink: #f3efe6;
+  --wu-muted: #b8b2a7;
+  --wu-ribbon: #e3b98c;
+  --wu-texture: url("./assets/brushed-metal.svg");
+  --wu-texture-filter: invert(1);
   background-image: url("./assets/walnut.webp");
   background-position: center;
   background-size: cover;
@@ -92,6 +101,24 @@
   opacity: 0.3;
   filter: var(--wu-texture-filter, none);
   pointer-events: none;
+}
+
+.wu-desk[data-palette="Walnut"] .wu-paper {
+  background:
+    linear-gradient(155deg, #ffffff0d, #ffffff00 45%), var(--wu-paper);
+  box-shadow:
+    inset 0 1px 0 #ffffff0f,
+    0 1px 0 #070504,
+    0 2px 2px #000000a6,
+    0 6px 10px -2px #0000008c,
+    0 22px 34px -10px #000000b3;
+  text-shadow: none;
+  -webkit-text-stroke: 0.45px currentColor;
+}
+
+.wu-desk[data-palette="Walnut"] .wu-paper::after {
+  background-size: 320px 64px;
+  opacity: 1;
 }
 
 .wu-card {
