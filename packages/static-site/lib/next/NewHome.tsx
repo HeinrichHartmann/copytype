@@ -4,6 +4,7 @@ import { useIntl } from "react-intl";
 import { useNavigate } from "react-router";
 import { Card, DeckCover, Folder, Gallery } from "writing-ui";
 import { Finish } from "../Home.tsx";
+import { Letterhead } from "../MonkLogo.tsx";
 import { type CustomPracticeProps } from "../pages/custom-text.tsx";
 import { getShellStrings } from "../strings.ts";
 import { TextPractice } from "../TextPractice.tsx";
@@ -22,26 +23,45 @@ export function NewHome({
   const [round, setRound] = useState(0);
   return (
     <div className="nx-home">
-      <Card>
-        <div className="nx-greeting">
-          <TextPractice
-            key={`${strings.greeting}:${round}`}
-            source={strings.greeting}
-            title=""
-            context={null}
-            practice={practice}
-            view={View.Bare}
-            finish={(result) => (
-              <Finish
-                strings={strings}
-                result={result}
-                again={() => setRound(round + 1)}
-              />
-            )}
-          />
-        </div>
-      </Card>
-      <Shelves />
+      <section className="nx-first">
+        <Card>
+          <div className="nx-letterhead" aria-hidden="true">
+            <Letterhead width={180} />
+          </div>
+          <div className="nx-greeting">
+            <TextPractice
+              key={`${strings.greeting}:${round}`}
+              source={strings.greeting}
+              title=""
+              context={null}
+              practice={practice}
+              view={View.Bare}
+              finish={(result) => (
+                <Finish
+                  strings={strings}
+                  result={result}
+                  again={() => setRound(round + 1)}
+                />
+              )}
+            />
+          </div>
+        </Card>
+        <a
+          className="nx-cue"
+          href="#home-below"
+          onClick={(event) => {
+            event.preventDefault();
+            document
+              .getElementById("home-below")
+              ?.scrollIntoView({ behavior: "smooth" });
+          }}
+        >
+          {strings.scrollCue} <span aria-hidden="true">↓</span>
+        </a>
+      </section>
+      <div id="home-below" className="nx-below">
+        <Shelves />
+      </div>
     </div>
   );
 }
