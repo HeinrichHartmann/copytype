@@ -21,11 +21,10 @@ import {
   useState,
 } from "react";
 import { createRoot } from "react-dom/client";
-import { HashRouter, Navigate, Route, Routes } from "react-router";
+import { HashRouter, Navigate, Route, Routes, useLocation } from "react-router";
 import { AppShell, isNewProfile } from "./AppShell.tsx";
 import { type BuildInfo } from "./build-info.ts";
 import { CardTransition } from "./card-transition.tsx";
-import { Home } from "./Home.tsx";
 import { FirstVisitLanguage } from "./LanguageSwitch.tsx";
 import { LibraryBrowser } from "./LibraryBrowser.tsx";
 import {
@@ -36,6 +35,8 @@ import {
   storeLocale,
 } from "./locale.ts";
 import { LocaleControlContext } from "./LocaleContext.tsx";
+import { NewHome } from "./next/NewHome.tsx";
+import { NewShell } from "./next/NewShell.tsx";
 import { lazyPages, type PageComponents } from "./pages/index.ts";
 import { PracticeContent, practicePath } from "./PracticeContent.tsx";
 import { ProfileList } from "./ProfilesPage.tsx";
@@ -119,6 +120,29 @@ function safeLocalStorage(): Storage | null {
   }
 }
 
+/**
+ * Home stands on the new desk; every other screen still has the old shell
+ * until it is rebuilt.
+ */
+function Frame({
+  buildInfo,
+  newProfile,
+  children,
+}: {
+  readonly buildInfo?: BuildInfo;
+  readonly newProfile: boolean;
+  readonly children: ReactNode;
+}) {
+  const { pathname } = useLocation();
+  return pathname === "/" ? (
+    <NewShell>{children}</NewShell>
+  ) : (
+    <AppShell buildInfo={buildInfo} newProfile={newProfile}>
+      {children}
+    </AppShell>
+  );
+}
+
 function PageRoutes({
   pages,
   buildInfo,
@@ -145,7 +169,7 @@ function PageRoutes({
     );
   return (
     <HashRouter>
-      <AppShell buildInfo={buildInfo} newProfile={newProfile}>
+      <Frame buildInfo={buildInfo} newProfile={newProfile}>
         <PasteAnywhere />
         <Routes>
           {["share", ...setupIds].map((slug) => (
@@ -170,7 +194,7 @@ function PageRoutes({
                 ...Pages.practice,
                 title: { id: "t_Home", defaultMessage: "Copytype" },
               },
-              <Home practice={pages.customPractice} />,
+              <NewHome practice={pages.customPractice} />,
             )}
           />
           <Route path={practicePath} element={practice()} />
@@ -239,7 +263,7 @@ function PageRoutes({
           />
           <Route path="*" element={<Navigate to="/" replace={true} />} />
         </Routes>
-      </AppShell>
+      </Frame>
     </HashRouter>
   );
 }
