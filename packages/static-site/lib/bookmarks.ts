@@ -24,7 +24,7 @@ export const bookmarks = {
       ? index
       : 0;
   },
-  save(lesson: Position) {
-    localStorage.setItem(key(lesson), String(lesson.wordIndex));
+  save(lesson: Position, wordIndex = lesson.wordIndex) {
+    localStorage.setItem(key(lesson), String(wordIndex));
   },
 };

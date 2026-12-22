@@ -1,203 +1,110 @@
-import { type Book } from "@keybr/content";
-import { KeyboardOptions } from "@keybr/keyboard";
-import { ScreenFrame } from "@keybr/pages-shared";
-import { useSettings } from "@keybr/settings";
-import { Icon } from "@keybr/widget";
-import { mdiArrowRight, mdiFolderOutline, mdiMagnify } from "@mdi/js";
 import { useEffect } from "react";
-import { useIntl } from "react-intl";
-import {
-  Link,
-  useLocation,
-  useNavigate,
-  useParams,
-  useSearchParams,
-} from "react-router";
+import { Link, useLocation, useParams, useSearchParams } from "react-router";
 import {
   childCollections,
   collectionHref,
   collectionPath,
   collectionTitle,
-  inCollection,
-  type LibraryText,
-  libraryTexts,
   searchLibrary,
 } from "./collections.ts";
 import { CustomShelf } from "./CustomShelf.tsx";
-import { useDesk } from "./desk.tsx";
-import { selectBook, selectedBook } from "./library.ts";
-import * as styles from "./LibraryBrowser.module.less";
-import { FolderGrid } from "./LibraryFolders.tsx";
-import { getShellStrings } from "./strings.ts";
-
-export function LibraryBreadcrumbs({
-  collection = "",
-}: {
-  readonly collection?: string;
-}) {
-  const { locale } = useIntl();
-  const strings = getShellStrings(locale);
-  return (
-    <nav className={styles.breadcrumbs} aria-label={strings.libraryLocation}>
-      <Link to={collectionHref()}>{strings.books}</Link>
-      {collectionPath(collection, locale).map(({ id, title }) => (
-        <span key={id}>
-          <span aria-hidden="true">/</span>
-          <Link to={collectionHref(id)}>{title}</Link>
-        </span>
-      ))}
-    </nav>
-  );
-}
+import { KeyboardHelp } from "./KeyboardHelp.tsx";
+import { Volumes } from "./next/Volumes.tsx";
+import { useCatalog } from "./next/ways.ts";
 
 export function LibraryBrowser() {
-  useDesk();
-  const { locale } = useIntl();
-  const strings = getShellStrings(locale);
-  const { settings, updateSettings } = useSettings();
-  const { language } = KeyboardOptions.from(settings);
-  const texts = libraryTexts(language);
+  const { locale, strings, texts, resume, open, bookWay, folderWay } =
+    useCatalog();
   const collection = (useParams()["*"] ?? "").replace(/\/$/, "");
   const [params, setParams] = useSearchParams();
   const query = params.get("q") ?? "";
   const searching = query.trim().length > 0;
   const all = collection === "all";
-  const navigate = useNavigate();
-  // "My texts" in the menu opens the library at the Custom shelf.
-  const shelf = (useLocation().state as { shelf?: boolean } | null)?.shelf;
+  const root = !collection && !searching;
+  const { state } = useLocation();
+  const custom = root && (state?.shelf || state?.saved != null);
   useEffect(() => {
-    if (shelf) {
+    if (custom) {
       document
         .getElementById("custom-shelf")
-        ?.scrollIntoView({ block: "start" });
+        ?.scrollIntoView?.({ block: "start" });
+    } else {
+      document.documentElement.scrollTop = 0;
     }
-  }, [shelf]);
-  const resume = selectedBook(settings, language);
-  const open = (book: Book) => {
-    updateSettings(selectBook(settings, book));
-    navigate("/books");
-  };
-  const groups = childCollections(texts, collection);
-  const direct = texts.filter((text) => text.entry.collection === collection);
-  const results = searching
+  }, [collection, custom, state]);
+  const path = all ? [] : collectionPath(collection, locale);
+  const works = searching
     ? searchLibrary(texts, query, locale)
     : all
       ? texts
-      : direct;
+      : texts.filter(({ entry }) => entry.collection === collection);
+  const items = [
+    ...(!searching && !all
+      ? childCollections(texts, collection).map(folderWay)
+      : []),
+    ...works.map(bookWay),
+  ];
   return (
-    <ScreenFrame
-      title={
-        searching
-          ? strings.searchResults
-          : all
-            ? strings.allTexts
-            : collection
-              ? collectionTitle(collection, locale)
-              : strings.books
-      }
-      context={
-        collection && <LibraryBreadcrumbs collection={all ? "" : collection} />
-      }
-      toolbar={
-        <>
-          <label className={styles.search}>
-            <Icon shape={mdiMagnify} />
-            <input
-              type="search"
-              aria-label={strings.searchLibrary}
-              title={strings.searchLibrary}
-              placeholder={strings.searchLibrary}
-              value={query}
-              onChange={(event) => {
-                const value = event.currentTarget.value;
-                setParams(value ? { q: value } : {}, { replace: true });
-              }}
-            />
-          </label>
-          {!all && (
-            <Link
-              className={styles.link}
-              title={strings.allTexts}
-              to={collectionHref("all")}
-            >
-              {strings.allTexts} <span aria-hidden="true">↗</span>
-            </Link>
+    <div className="nx-catalog">
+      <header>
+        <div>
+          {!root && (
+            <nav aria-label={strings.libraryLocation}>
+              <Link to={collectionHref()}>{strings.library}</Link>
+              {(searching ? path : path.slice(0, -1)).map(({ id, title }) => (
+                <span key={id}>
+                  {" "}
+                  / <Link to={collectionHref(id)}>{title}</Link>
+                </span>
+              ))}
+            </nav>
           )}
-        </>
-      }
-    >
-      <div className={styles.library}>
-        <p className={styles.intro}>{strings.libraryIntro}</p>
-        {!collection && !searching && resume && (
-          <button className={styles.resume} onClick={() => open(resume)}>
-            <img src={resume.coverImage} alt="" />
-            <span className={styles.resumeDescription}>
-              <small>{strings.continueReading}</small>
-              <strong>{resume.title}</strong>
-              <span>{resume.author}</span>
-            </span>
-            <span className={styles.resumeAction}>
-              {strings.resume}
-              <Icon shape={mdiArrowRight} />
-            </span>
-          </button>
+          <h1>
+            {searching
+              ? strings.searchResults
+              : all
+                ? strings.allTexts
+                : collection
+                  ? collectionTitle(collection, locale)
+                  : strings.library}
+          </h1>
+        </div>
+        <input
+          type="search"
+          aria-label={strings.searchLibrary}
+          placeholder={strings.searchHint}
+          title={strings.searchLibrary}
+          value={query}
+          onChange={(event) => {
+            const value = event.currentTarget.value;
+            setParams(value ? { q: value } : {}, { replace: true });
+          }}
+        />
+        {!all && (
+          <Link to={collectionHref("all")}>
+            {strings.allTexts} ({texts.length}) ↗
+          </Link>
         )}
-        {(searching || all) && results.length > 0 && (
-          <TextList texts={results} onOpen={open} showPath={searching || all} />
+        {root && (
+          <Link to={collectionHref()} state={{ shelf: true }}>
+            {strings.myTexts} ↓
+          </Link>
         )}
-        {!searching && !all && (
-          <FolderGrid
-            parent={collection}
-            onOpen={open}
-            withMine={!collection}
-          />
-        )}
-        {(searching
-          ? results.length === 0
-          : all
-            ? texts.length === 0
-            : results.length === 0 && groups.length === 0) && (
-          <p className={styles.empty}>
-            {searching ? strings.noSearchResults : strings.emptyLibrary}
-          </p>
-        )}
-        {!collection && !searching && <CustomShelf />}
+      </header>
+      {root && resume && (
+        <button className="nx-resume" onClick={() => open(resume)}>
+          {strings.continueReading}: {resume.title} →
+        </button>
+      )}
+      {items.length ? (
+        <Volumes items={items} />
+      ) : (
+        <p>{searching ? strings.noSearchResults : strings.emptyLibrary}</p>
+      )}
+      {root && <CustomShelf />}
+      <div className="nx-library-help">
+        <KeyboardHelp />
       </div>
-    </ScreenFrame>
-  );
-}
-
-function TextList({
-  texts,
-  onOpen,
-  showPath,
-}: {
-  readonly texts: readonly LibraryText[];
-  readonly onOpen: (book: Book) => void;
-  readonly showPath: boolean;
-}) {
-  const { locale } = useIntl();
-  return (
-    <ul className={styles.list}>
-      {texts.map(({ book, entry }) => (
-        <li key={book.id}>
-          <button className={styles.text} onClick={() => onOpen(book)}>
-            <img src={book.coverImage} alt="" loading="lazy" />
-            <span className={styles.description}>
-              <strong>{entry.title}</strong>
-              <span>{entry.edition ?? entry.author}</span>
-              {showPath && (
-                <small>
-                  {collectionPath(entry.collection, locale)
-                    .map(({ title }) => title)
-                    .join(" › ")}
-                </small>
-              )}
-            </span>
-            <Icon shape={mdiArrowRight} />
-          </button>
-        </li>
-      ))}
-    </ul>
+    </div>
   );
 }

@@ -138,7 +138,10 @@ function Frame({
   readonly children: ReactNode;
 }) {
   const { pathname } = useLocation();
-  return pathname === "/" || pathname === readerPath ? (
+  return pathname === "/" ||
+    pathname === readerPath ||
+    pathname === "/books/pick" ||
+    pathname.startsWith("/books/pick/") ? (
     <NewShell>{children}</NewShell>
   ) : (
     <AppShell buildInfo={buildInfo} newProfile={newProfile}>

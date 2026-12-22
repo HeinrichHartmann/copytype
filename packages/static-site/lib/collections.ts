@@ -18,6 +18,23 @@ export type LibraryText = {
   readonly entry: LibraryEntry;
 };
 
+/** Group repeated poets only when a shelf would otherwise mix authors. */
+export function catalogTexts(language: Language): LibraryText[] {
+  const texts = libraryTexts(language);
+  const counts = new Map<string, number>();
+  for (const { entry } of texts) {
+    if (entry.collection === "poetry" && entry.author) {
+      counts.set(entry.author, (counts.get(entry.author) ?? 0) + 1);
+    }
+  }
+  if (counts.size < 2) return texts;
+  return texts.map(({ book, entry }) =>
+    entry.collection === "poetry" && (counts.get(entry.author) ?? 0) > 1
+      ? { book, entry: { ...entry, collection: `poetry/${entry.author}` } }
+      : { book, entry },
+  );
+}
+
 export function libraryTexts(language: Language): LibraryText[] {
   return [...Book.ALL]
     .filter((book) => book.language === language)

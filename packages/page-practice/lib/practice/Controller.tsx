@@ -19,6 +19,7 @@ import {
   useRef,
   useState,
 } from "react";
+import { BookmarksContext } from "./bookmarks.ts";
 import { LessonSkippedContext } from "./completed.ts";
 import { PracticeFrameContext } from "./frame.ts";
 import { Presenter } from "./Presenter.tsx";
@@ -49,9 +50,20 @@ export const Controller = memo(function Controller({
     handleInput,
   } = useLessonState(progress, onResult);
   const onSkipped = useContext(LessonSkippedContext);
+  const bookmarks = useContext(BookmarksContext);
+  const rememberPassage = () => {
+    const { lesson } = progress;
+    if (lesson instanceof BooksLesson)
+      bookmarks?.save(lesson, lesson.passageStart);
+  };
+  const previousLesson = () => {
+    handlePreviousLesson();
+    rememberPassage();
+  };
   const { previousPassage } = useContext(PracticeFrameContext);
   const skipLesson = () => {
     handleSkipLesson();
+    rememberPassage();
     onSkipped?.();
   };
   useWindowEvent("focus", handleResetLesson);
@@ -67,7 +79,7 @@ export const Controller = memo(function Controller({
       onPreviousLesson={
         previousPassage === undefined
           ? progress.hasPrevious
-            ? handlePreviousLesson
+            ? previousLesson
             : null
           : previousPassage
       }

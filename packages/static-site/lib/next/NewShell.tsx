@@ -36,7 +36,7 @@ export function NewShell({ children }: { readonly children: ReactNode }) {
   const fonts = useTypingFont({ allowRemote: false });
   const { formatMessage } = useIntl();
   const link = (to: string, label: string) => (
-    <NavLink to={to} end={true} className="nx-link">
+    <NavLink to={to} end={to !== "/books/pick"} className="nx-link">
       {label}
     </NavLink>
   );

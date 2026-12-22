@@ -130,6 +130,12 @@ export class BooksLesson extends Lesson {
     };
   }
 
+  get passageStart() {
+    return this.#passageIndex == null || this.#passageIndex === 0
+      ? 0
+      : this.#passages[this.#passageIndex - 1].end;
+  }
+
   get hasPreviousPassage() {
     return this.#passageIndex != null && this.#passageIndex > 0;
   }

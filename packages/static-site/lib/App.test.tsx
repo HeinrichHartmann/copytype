@@ -76,20 +76,6 @@ async function go(r: ReturnType<typeof render>, name: string) {
   await userEvent.click(r.getByRole("menuitem", { name }));
 }
 
-/** Opens the menu of the avatar: the people, the theme and the language. */
-async function openProfile(r: ReturnType<typeof render>) {
-  const avatar = await waitFor(() => {
-    const found = r.container.ownerDocument.querySelector(
-      "[data-profile-menu] button",
-    );
-    if (found == null) throw new Error("no avatar");
-    return found;
-  });
-  if (avatar.getAttribute("aria-expanded") !== "true") {
-    await userEvent.click(avatar);
-  }
-}
-
 test.beforeEach(async () => {
   await new Promise((resolve) => {
     const request = indexedDB.deleteDatabase("static-site-custom");
@@ -315,28 +301,30 @@ test("sidebar modes, book selection and language-specific resume", async () => {
   await userEvent.click(
     await r.findByRole("link", { name: /Stories & novels/ }),
   );
-  const pick = await r.findByRole("button", { name: /The Call of the Wild/ });
+  const pick = await r.findByRole("button", { name: /^The Call of the Wild/ });
   equal(r.queryByRole("button", { name: /Wunderland/ }), null);
   await userEvent.click(pick);
   await r.findByText("books");
-  await go(r, "Guided lessons");
-  await r.findByText("guided");
-  await go(r, "Library");
+  await userEvent.click(
+    within(r.getByRole("navigation", { name: "Menu" })).getByRole("link", {
+      name: "Library",
+    }),
+  );
   const resume = await r.findByRole("button", {
     name: /Continue reading.*The Call of the Wild/,
   });
   await userEvent.click(resume);
   await r.findByText("books");
-  await openProfile(r);
   await userEvent.selectOptions(r.getByLabelText("Language"), "de");
   await userEvent.click(
     await r.findByRole("link", { name: /Geschichten & Romane/ }),
   );
-  await userEvent.click(await r.findByRole("button", { name: /Wunderland/ }));
+  await userEvent.click(
+    await r.findByRole("button", { name: /^Alice.*Wunderland/ }),
+  );
   await r.findByText(Book.DE_ALICE_WONDERLAND.title);
   // German Alice has an English translation: switching the language opens it
   // at the same place instead of the last English book.
-  await openProfile(r);
   await userEvent.selectOptions(r.getByLabelText("Sprache"), "en");
   await r.findByText(Book.EN_ALICE_WONDERLAND.title);
   const location = within(
@@ -345,7 +333,7 @@ test("sidebar modes, book selection and language-specific resume", async () => {
   await userEvent.click(
     location.getByRole("link", { name: "Stories & novels" }),
   );
-  await r.findByRole("button", { name: /Wonderland/ });
+  await r.findByRole("button", { name: /^Alice.*Wonderland/ });
   r.unmount();
 });
 
@@ -358,13 +346,13 @@ test("the old Goethe folder opens Poetry and search uses the typing language", a
   const main = within(r.getByRole("main"));
   // The typing language is applied on the first visit, shortly after the
   // first render.
-  await main.findByRole("button", { name: /Meeresstille/ });
+  await main.findByRole("button", { name: /^Meeresstille/ });
   equal(window.location.hash, "#/books/pick/poetry");
   const search = main.getByRole("searchbox");
   await userEvent.type(search, "erlkonig");
   await main.findByRole("heading", { name: "Suchergebnisse" });
   equal(main.getAllByRole("listitem").length, 1);
-  isNotNull(main.queryByRole("button", { name: /Erlkönig/ }));
+  isNotNull(main.queryByRole("button", { name: /^Erlkönig/ }));
   await userEvent.clear(search);
   await userEvent.type(search, "weihnachtslieder");
   equal(main.getAllByRole("listitem").length, 5);
@@ -373,7 +361,7 @@ test("the old Goethe folder opens Poetry and search uses the typing language", a
   await main.findByText(/Keine passenden Texte/);
   equal(main.queryAllByRole("listitem").length, 0);
   await userEvent.clear(search);
-  isNotNull(main.queryByRole("button", { name: /Meeresstille/ }));
+  isNotNull(main.queryByRole("button", { name: /^Meeresstille/ }));
 });
 
 test("chapter jumps reach late chapters and restart previously read chapters", async () => {
@@ -389,7 +377,7 @@ test("chapter jumps reach late chapters and restart previously read chapters", a
       initial={() => "en"}
     />,
   );
-  await userEvent.click(await r.findByRole("button", { name: /Peter Pan/ }));
+  await userEvent.click(await r.findByRole("button", { name: /^Peter Pan/ }));
   const chapter = libraryEntries
     .find(({ id }) => id === Book.EN_PETER_PAN.id)!
     .chapters.at(-1)!;
@@ -583,9 +571,9 @@ test("a stored choice leaves the settings unchanged", async () => {
   r.unmount();
 });
 
-test("the shell stays mounted across routes and each screen has one title", async (t) => {
+test("the legacy shell stays mounted across training routes and each screen has one title", async (t) => {
   t.mock.method(PhoneticModelLoader, "loader", FakePhoneticModel.loader);
-  window.location.hash = "#/books/pick";
+  window.location.hash = "#/guided";
   const r = render(
     <App
       pages={{ ...pages, help: lazyPages.help, layouts: lazyPages.layouts }}
@@ -593,7 +581,7 @@ test("the shell stays mounted across routes and each screen has one title", asyn
       initial={() => "en"}
     />,
   );
-  await r.findByRole("heading", { name: "Library", level: 1 });
+  await r.findByRole("heading", { name: "Guided lessons", level: 1 });
   const main = r.getByRole("main");
   const logo = r.getByRole("button", { name: /^Copytype/ });
   for (const [link, title] of [

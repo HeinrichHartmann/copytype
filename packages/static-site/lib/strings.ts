@@ -22,6 +22,7 @@ export type ShellStrings = {
   readonly libraryLocation: string;
   readonly allTexts: string;
   readonly searchLibrary: string;
+  readonly searchHint: string;
   readonly searchResults: string;
   readonly noSearchResults: string;
   readonly continueReading: string;
@@ -94,6 +95,7 @@ export type ShellStrings = {
   readonly pasteOrImport: string;
   readonly continueLabel: string;
   readonly library: string;
+  readonly browseLibrary: string;
   readonly randomSource: string;
   readonly previousPassage: string;
   readonly nextPassage: string;
@@ -137,6 +139,7 @@ const en: ShellStrings = {
   libraryLocation: "Library location",
   allTexts: "All texts",
   searchLibrary: "Search the library by title, author or collection…",
+  searchHint: "Title, author or collection…",
   searchResults: "Search results",
   noSearchResults:
     "No matching texts. Try another title, author or collection.",
@@ -211,6 +214,7 @@ const en: ShellStrings = {
   pasteOrImport: "Paste a text anywhere, or import a file",
   continueLabel: "Continue",
   library: "Library",
+  browseLibrary: "Browse the library",
   randomSource: "Random passage",
   previousPassage: "Previous",
   nextPassage: "Next",
@@ -251,6 +255,7 @@ const de: ShellStrings = {
   libraryLocation: "Bibliothekspfad",
   allTexts: "Alle Texte",
   searchLibrary: "Bibliothek nach Titel, Autor oder Sammlung durchsuchen…",
+  searchHint: "Titel, Autor oder Sammlung…",
   searchResults: "Suchergebnisse",
   noSearchResults:
     "Keine passenden Texte. Versuche einen anderen Titel, Autor oder eine Sammlung.",
@@ -327,6 +332,7 @@ const de: ShellStrings = {
   pasteOrImport: "Füge irgendwo einen Text ein oder importiere eine Datei",
   continueLabel: "Weiterlesen",
   library: "Bibliothek",
+  browseLibrary: "Bibliothek öffnen",
   randomSource: "Zufälliger Abschnitt",
   previousPassage: "Zurück",
   nextPassage: "Weiter",

@@ -7,11 +7,12 @@ import { useIntl } from "react-intl";
 import { useNavigate } from "react-router";
 import { bookmarks } from "../bookmarks.ts";
 import {
+  catalogTexts,
   childCollections,
   collectionHref,
   collectionTitle,
   inCollection,
-  libraryTexts,
+  type LibraryText,
 } from "../collections.ts";
 import { type CustomText, listTexts } from "../custom-library.ts";
 import { type Favorite, useFavorites } from "../favorites.ts";
@@ -24,51 +25,21 @@ import { getShellStrings } from "../strings.ts";
 export type Way = {
   readonly favorite: Favorite;
   readonly title: string;
-  readonly note?: string;
-  readonly to?: string;
-  readonly run?: () => void;
-};
-
-export type Folder = {
-  readonly id: string;
-  readonly title: string;
-  readonly count: number;
-  readonly to: string;
-};
+  readonly note: string;
+  readonly form: "shelf" | "book" | "page";
+  readonly category?: string;
+} & ({ readonly to: string } | { readonly run: () => void });
 
 /** How many recent pastes the suggestions show. */
 const recentCount = 3;
 
-/**
- * What Home offers besides the greeting: the way to continue, the favorites,
- * a few suggestions and the library's folders. The same choices the app
- * always had, as plain data for any view to lay out.
- */
-export function useShelves() {
+export function useCatalog() {
   const { locale } = useIntl();
   const strings = getShellStrings(locale);
   const { settings, updateSettings } = useSettings();
   const { language } = KeyboardOptions.from(settings);
   const navigate = useNavigate();
-  const { favorites, has, toggle } = useFavorites();
-  const [recent, setRecent] = useState<readonly CustomText[]>([]);
-  useEffect(() => {
-    let active = true;
-    listTexts().then(
-      (texts) => {
-        if (active) {
-          setRecent(
-            texts.filter(({ origin }) => origin == null).slice(0, recentCount),
-          );
-        }
-      },
-      () => {},
-    );
-    return () => {
-      active = false;
-    };
-  }, []);
-  const texts = libraryTexts(language);
+  const texts = catalogTexts(language);
   const resume = selectedBook(settings, language);
   const open = (book: Book, index?: number) => {
     let next = selectBook(settings, book);
@@ -79,6 +50,48 @@ export function useShelves() {
     updateSettings(next);
     navigate(readerPath);
   };
+  const bookWay = ({ book, entry }: LibraryText): Way => {
+    const category = entry.collection.split("/")[0];
+    return {
+      favorite: { kind: "book", id: book.id },
+      title: book.title,
+      note: entry.edition ?? entry.author,
+      category,
+      form:
+        (category === "poetry" || category === "songs") &&
+        entry.chapters.length <= 1
+          ? "page"
+          : "book",
+      run: () => open(book),
+    };
+  };
+  const folderWay = (id: string): Way => ({
+    favorite: { kind: "folder", id },
+    form: "shelf",
+    title: collectionTitle(id, locale),
+    note: String(texts.filter((text) => inCollection(text, id)).length),
+    to: collectionHref(id),
+  });
+  return { locale, strings, texts, resume, open, bookWay, folderWay };
+}
+
+export function useShelves() {
+  const { locale, strings, texts, resume, open, bookWay, folderWay } =
+    useCatalog();
+  const { favorites } = useFavorites();
+  const [saved, setSaved] = useState<readonly CustomText[]>([]);
+  useEffect(() => {
+    let active = true;
+    listTexts().then(
+      (texts) => {
+        if (active) setSaved(texts);
+      },
+      (error: unknown) => console.error(error),
+    );
+    return () => {
+      active = false;
+    };
+  }, []);
   const draw = async (starter: Starter) => {
     const target = await drawStarter(texts.filter(starter.matches));
     if (target != null) open(target.book, target.index);
@@ -89,29 +102,31 @@ export function useShelves() {
       month: "short",
     });
   const starterWay = (starter: Starter): Way => ({
+    form: "page",
     favorite: { kind: "starter", id: starter.label },
     title: strings[starter.label],
     note: strings.randomSource,
     run: () => void draw(starter),
   });
-  const bookWay = (book: Book, note: string): Way => ({
-    favorite: { kind: "book", id: book.id },
-    title: book.title,
-    note,
-    run: () => open(book),
-  });
   const customWay = (text: CustomText): Way => ({
+    form: "page",
     favorite: { kind: "custom", id: text.id },
     title: text.title,
     note: `${strings.pasted} ${date(text.addedAt)}`,
     to: `/custom/${text.id}`,
   });
+  const current = texts.find(({ book }) => book === resume);
   const suggestions: Way[] = [
-    ...recent.map(customWay),
-    ...(resume ? [bookWay(resume, strings.continueReading)] : []),
+    ...(current
+      ? [{ ...bookWay(current), note: strings.continueReading }]
+      : []),
     ...starters
       .filter((starter) => texts.some(starter.matches))
       .map(starterWay),
+    ...saved
+      .filter(({ origin }) => origin == null)
+      .slice(0, recentCount)
+      .map(customWay),
   ];
   // A favorite that no longer resolves (another language, a deleted text)
   // is kept quietly and just not shown.
@@ -119,15 +134,12 @@ export function useShelves() {
     switch (kind) {
       case "book": {
         const found = texts.find(({ book }) => book.id === id);
-        return found ? bookWay(found.book, found.entry.author) : null;
+        return found ? bookWay(found) : null;
       }
       case "folder":
-        return {
-          favorite: { kind, id },
-          title: collectionTitle(id, locale),
-          note: strings.folder,
-          to: collectionHref(id),
-        };
+        return texts.some((text) => inCollection(text, id))
+          ? folderWay(id)
+          : null;
       case "starter": {
         const starter = starters.find(({ label }) => label === id);
         return starter && texts.some(starter.matches)
@@ -135,17 +147,22 @@ export function useShelves() {
           : null;
       }
       case "custom": {
-        const found = recent.find((text) => text.id === id);
+        const found = saved.find((text) => text.id === id);
         return found ? customWay(found) : null;
       }
     }
   };
   const kept = favorites.flatMap((favorite) => resolve(favorite) ?? []);
-  const folders: Folder[] = childCollections(texts, "").map((id) => ({
-    id,
-    title: collectionTitle(id, locale),
-    count: texts.filter((text) => inCollection(text, id)).length,
-    to: collectionHref(id),
-  }));
-  return { strings, resume, kept, suggestions, folders, has, toggle };
+  const works = texts.map(bookWay);
+  const highlights = [
+    works.find(({ favorite }) => favorite.id === "en-dhammapada") ??
+      works.find(({ form }) => form === "book"),
+    works.find(({ favorite }) => favorite.id === "en-shakespeare-sonnet-18") ??
+      works.find(({ form }) => form === "page"),
+  ];
+  const samples = [
+    ...childCollections(texts, "").slice(0, 4).map(folderWay),
+    ...highlights.filter((way) => way != null),
+  ];
+  return { strings, kept, suggestions, samples };
 }

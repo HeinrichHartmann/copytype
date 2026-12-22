@@ -1,0 +1,334 @@
+.nx-library-help > button {
+  inset-block-end: 60px;
+  color: var(--wu-ink);
+}
+
+.nx-catalog {
+  --separator-border: 1px solid
+    color-mix(in srgb, currentColor 25%, transparent);
+  --studio-surface: var(--wu-paper);
+  inline-size: min(1180px, 90%);
+  margin: auto;
+  padding-block: clamp(32px, 7vb, 90px);
+
+  > header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    align-items: center;
+    justify-content: space-between;
+    margin-block-end: 36px;
+    padding-block-end: 14px;
+    border-block-end: var(--separator-border);
+
+    > div {
+      margin-inline-end: auto;
+    }
+
+    input {
+      inline-size: min(100%, 22rem);
+      padding: 8px;
+      border: none;
+      border-block-end: var(--separator-border);
+      color: inherit;
+      background: transparent;
+      font: 14px var(--wu-ui);
+
+      &::placeholder {
+        color: inherit;
+        opacity: 0.8;
+      }
+    }
+  }
+
+  h1 {
+    margin: 0;
+    font: 40px/1.2 var(--wu-face);
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  header a {
+    color: var(--wu-desk-accent);
+    font: 600 13px var(--wu-ui);
+  }
+
+  nav {
+    margin-block-end: 16px;
+  }
+
+  #custom-shelf {
+    font: 24px/1.2 var(--wu-face);
+    scroll-margin-block-start: 72px;
+  }
+
+  > section {
+    font: 14px/1.5 var(--wu-ui);
+
+    button:not(:has(svg)) {
+      padding: 6px 0;
+      border: none;
+      color: var(--wu-desk-accent);
+      background: transparent;
+      font: 600 13px var(--wu-ui);
+      cursor: pointer;
+    }
+  }
+}
+
+.nx-resume {
+  margin-block-end: 32px;
+  padding: 0;
+  border: none;
+  color: var(--wu-desk-accent);
+  background: transparent;
+  font: 18px/1.4 var(--wu-face);
+  cursor: pointer;
+}
+
+.nx-shelf .nx-shelf-title {
+  display: flex;
+  justify-content: space-between;
+
+  a {
+    color: var(--wu-desk-accent);
+    font: 600 13px var(--wu-ui);
+    text-decoration: none;
+  }
+}
+
+.nx-shelf-title a:hover,
+.nx-catalog header a:hover,
+.nx-resume:hover {
+  text-decoration: underline;
+}
+
+.nx-volumes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(42%, 155px), 1fr));
+  gap: 46px 32px;
+  align-items: start;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    position: relative;
+  }
+}
+
+.nx-star {
+  position: absolute;
+  inset-inline-end: -12px;
+  inset-block-start: -15px;
+  inline-size: 32px;
+  block-size: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  color: var(--wu-ribbon);
+  background: var(--wu-paper);
+  box-shadow: var(--wu-shadow);
+  font: 20px/1 var(--wu-ui);
+  cursor: pointer;
+
+  @media (hover: hover) {
+    li:not(:hover, :focus-within) &[aria-pressed="false"] {
+      opacity: 0;
+    }
+  }
+}
+
+.nx-object {
+  --cloth: #365a52;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  inline-size: 100%;
+  padding: 0;
+  border: none;
+  color: inherit;
+  background: none;
+  font:
+    20px/1.2 Georgia,
+    serif;
+  text-align: center;
+  text-decoration: none;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  container-type: inline-size;
+
+  li:nth-child(4n + 2) & {
+    --cloth: #803e39;
+  }
+  li:nth-child(4n + 3) & {
+    --cloth: #344662;
+  }
+  li:nth-child(4n) & {
+    --cloth: #805529;
+  }
+
+  > span:first-child {
+    inline-size: 86%;
+    min-block-size: 0;
+    aspect-ratio: 5 / 7;
+    margin-block-end: 24px;
+    transition: filter 160ms ease;
+  }
+
+  strong {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 7;
+  }
+
+  &:is(:hover, :focus-visible) > span:first-child {
+    filter: brightness(1.08);
+  }
+
+  small {
+    margin-block-start: 7px;
+    opacity: 0.8;
+    font: 13px/1.4 var(--wu-ui);
+  }
+}
+
+.nx-spines {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  color: #ead19b;
+
+  i {
+    display: grid;
+    position: relative;
+    place-items: center;
+    inline-size: 33.333%;
+    border-radius: 12% / 2%;
+    background:
+      linear-gradient(
+        90deg,
+        #0006,
+        #fff1 19%,
+        #fff2 35%,
+        transparent 66%,
+        #0007
+      ),
+      url("../../../writing-ui/lib/assets/linen.svg"), var(--cloth);
+    box-shadow:
+      inset 0 2px #fff3,
+      inset 0 -3px #0003,
+      2px 6px 6px #39281835;
+    background-blend-mode: normal, soft-light, normal;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 7% 0;
+      border-block: 4px double #eaca84b3;
+    }
+
+    &::after {
+      content: "✧";
+      inline-size: 100%;
+      padding-block: 55%;
+      border-block: 1px solid #eaca8499;
+      font:
+        11cqi Georgia,
+        serif;
+    }
+
+    &:nth-child(2) {
+      background-color: #87572b;
+    }
+
+    &:last-child {
+      background-color: #413747;
+    }
+  }
+}
+
+.nx-volumes li:nth-child(even) .nx-spines {
+  flex-direction: row-reverse;
+  i:nth-child(2) {
+    background-color: #3d575b;
+  }
+  i:last-child {
+    background-color: #653b32;
+  }
+}
+
+.nx-object .nx-sheet {
+  align-items: center;
+  justify-content: center;
+  padding: 9%;
+
+  strong {
+    font: 8cqi/1.35 var(--wu-face);
+  }
+  svg {
+    inline-size: 14cqi;
+    margin-block-start: 12%;
+    color: var(--wu-ribbon);
+  }
+}
+
+.nx-object .nx-binding {
+  display: grid;
+  position: relative;
+  grid-template-rows: 3fr 1fr;
+  place-items: center;
+  box-sizing: border-box;
+  padding: 9% 11% 10% 15%;
+  border-radius: 5px 2px 2px 5px;
+  color: #f4dda9;
+  background:
+    linear-gradient(
+      90deg,
+      #0003,
+      #fff2 2%,
+      transparent 5%,
+      #0004 6%,
+      #fff1 7%,
+      transparent 9%
+    ),
+    url("../../../writing-ui/lib/assets/linen.svg"), var(--cloth);
+  box-shadow:
+    inset 0 0 0 1px #0002,
+    inset 0 2px #fff3,
+    inset 0 -1px #433122,
+    inset 0 -3px #f9efdb,
+    inset 0 -4px #bba985,
+    inset 0 -6px #ece1cb,
+    0 8px 6px #27190140,
+    2px 15px 22px -8px #27190152;
+  text-align: center;
+  text-shadow: 0 1px 1px #0006;
+  background-blend-mode: normal, soft-light, normal;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 5% 6% 5% 11%;
+    border: 1px solid #eed29994;
+    outline: 1px solid #eed29960;
+    outline-offset: -5px;
+  }
+
+  strong {
+    font:
+      8.5cqi/1.15 Georgia,
+      serif;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+
+  svg {
+    inline-size: 18cqi;
+  }
+}

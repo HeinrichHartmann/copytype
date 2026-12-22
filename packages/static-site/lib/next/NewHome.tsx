@@ -1,14 +1,16 @@
 import { View } from "@keybr/page-practice";
 import { type ComponentType, useState } from "react";
 import { useIntl } from "react-intl";
-import { useNavigate } from "react-router";
-import { Card, DeckCover, Folder, Gallery } from "writing-ui";
+import { Link } from "react-router";
+import { Card } from "writing-ui";
+import { collectionHref } from "../collections.ts";
 import { Finish } from "../Home.tsx";
 import { Letterhead } from "../MonkLogo.tsx";
 import { type CustomPracticeProps } from "../pages/custom-text.tsx";
 import { getShellStrings } from "../strings.ts";
 import { TextPractice } from "../TextPractice.tsx";
-import { type Folder as FolderData, useShelves, type Way } from "./ways.ts";
+import { Volumes } from "./Volumes.tsx";
+import { useShelves } from "./ways.ts";
 import { WritingSettings } from "./WritingSettings.tsx";
 
 /**
@@ -70,54 +72,29 @@ export function NewHome({
 }
 
 function Shelves() {
-  const { strings, kept, suggestions, folders } = useShelves();
-  const navigate = useNavigate();
-  const go = (way: Way) => () =>
-    way.to != null ? navigate(way.to) : way.run?.();
+  const { strings, kept, suggestions, samples } = useShelves();
   return (
     <>
       <section className="nx-shelf" aria-labelledby="nx-favorites">
         <h2 id="nx-favorites">{strings.favorites}</h2>
         {kept.length > 0 ? (
-          <Gallery>
-            {kept.map((way) => (
-              <DeckCover
-                key={`${way.favorite.kind}:${way.favorite.id}`}
-                title={way.title}
-                detail={way.note ?? ""}
-                onOpen={go(way)}
-              />
-            ))}
-          </Gallery>
+          <Volumes items={kept} />
         ) : (
           <p className="nx-hint">{strings.favoritesHint}</p>
         )}
       </section>
-      <section className="nx-shelf" aria-labelledby="nx-suggestions">
-        <h2 id="nx-suggestions">{strings.suggestions}</h2>
-        <Gallery>
-          {suggestions.map((way) => (
-            <DeckCover
-              key={`${way.favorite.kind}:${way.favorite.id}`}
-              title={way.title}
-              detail={way.note ?? ""}
-              onOpen={go(way)}
-            />
-          ))}
-        </Gallery>
-      </section>
+      {suggestions.length > 0 && (
+        <section className="nx-shelf" aria-labelledby="nx-suggestions">
+          <h2 id="nx-suggestions">{strings.suggestions}</h2>
+          <Volumes items={suggestions} />
+        </section>
+      )}
       <section className="nx-shelf" aria-labelledby="nx-library">
-        <h2 id="nx-library">{strings.library}</h2>
-        <Gallery folders={true}>
-          {folders.map((folder: FolderData) => (
-            <Folder
-              key={folder.id}
-              title={folder.title}
-              detail={String(folder.count)}
-              onOpen={() => navigate(folder.to)}
-            />
-          ))}
-        </Gallery>
+        <div className="nx-shelf-title">
+          <h2 id="nx-library">{strings.library}</h2>
+          <Link to={collectionHref()}>{strings.browseLibrary} →</Link>
+        </div>
+        <Volumes items={samples} />
       </section>
     </>
   );
