@@ -118,9 +118,14 @@ body {
 }
 
 .nx-reader {
-  --typing-underline-height: 2px;
-  --typing-underline-transform: translateY(-0.1em);
+  --typing-underline-width: 0.62em;
+  --typing-underline-height: 4px;
+  --typing-underline-transform: translate(-50%, 4px);
   --typing-underline-clip: none;
+
+  @media (prefers-reduced-motion: no-preference) {
+    --typing-underline-duration: 55ms;
+  }
 
   .wu-card {
     --reader-inset: clamp(20px, 4vi, 56px);

@@ -1,5 +1,6 @@
 import {
   Attr,
+  CaretShapeStyle,
   type Char,
   charArraysAreEqual,
   Impression,
@@ -219,7 +220,11 @@ const TextItem = memo(
           data-retry-word={chars.some((c) => c.attrs & Attr.Retry) || undefined}
           className={initial ? styles.initial : undefined}
         >
-          {music && <span className={styles.baseline} aria-hidden="true" />}
+          {(music ||
+            (settings.caretShapeStyle === CaretShapeStyle.Underline &&
+              chars.some((c) => (c.attrs & ~Attr.Retry) === Attr.Cursor))) && (
+            <span className={styles.baseline} aria-hidden="true" />
+          )}
           {renderChars(settings, chars, music)}
         </span>
         {chars.at(-1)?.cls === verseBreak.cls && <br />}

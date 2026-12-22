@@ -11,6 +11,7 @@ import {
 } from "react";
 import { findCursor } from "./chars.tsx";
 import { getCursorStyle } from "./styles.ts";
+import * as lines from "./TextLines.module.less";
 
 export class Cursor extends Component<{
   readonly settings: TextDisplaySettings;
@@ -20,6 +21,12 @@ export class Cursor extends Component<{
   readonly #cursorRef = createRef<HTMLSpanElement>();
   #initial = true;
   #animation: Animation | null = null;
+  #resize: ResizeObserver | null = null;
+
+  #realign = () => {
+    this.#initial = true;
+    this.#position();
+  };
 
   override componentDidMount() {
     this.#position();
@@ -30,6 +37,8 @@ export class Cursor extends Component<{
   }
 
   override componentWillUnmount() {
+    this.#resize?.disconnect();
+    document.fonts?.removeEventListener("loadingdone", this.#realign);
     if (this.#animation != null) {
       this.#animation.cancel();
     }
@@ -116,8 +125,32 @@ export class Cursor extends Component<{
         cursor.textContent = "";
         style.display = "block";
         style.borderWidth = "";
-        style.width = `${w}px`;
         style.height = "var(--typing-underline-height, 2px)";
+        if (from.getPropertyValue("--typing-underline-width")) {
+          const container = this.#containerRef.current!;
+          if (!this.#resize) {
+            this.#resize = new ResizeObserver(this.#realign);
+            this.#resize.observe(container);
+            document.fonts.addEventListener("loadingdone", this.#realign);
+          }
+          const baseline = char.parentElement!.querySelector<HTMLElement>(
+            `.${lines.baseline}`,
+          )!;
+          // Let CSS retarget an in-flight move, but never glide across rows.
+          top = baseline.offsetTop;
+          style.transition =
+            !this.#initial &&
+            caretMovementStyle === CaretMovementStyle.Smooth &&
+            style.top === `${top}px`
+              ? "left var(--typing-underline-duration, 0ms) linear"
+              : "none";
+          style.width = "var(--typing-underline-width)";
+          style.left = `${x + w / 2}px`;
+          style.top = `${top}px`;
+          this.#initial = false;
+          return;
+        }
+        style.width = `${w}px`;
         left = x;
         top = y + h - cursor.offsetHeight;
         break;
