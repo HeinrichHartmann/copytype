@@ -22,7 +22,7 @@ export function useSwitchLanguage(): (id: string) => void {
       if (setup != null) {
         updateSettings(applySetup(settings, setup));
       }
-      setLocale(setup?.locale ?? id);
+      setLocale(id);
     },
     [settings, updateSettings, setLocale],
   );
@@ -39,9 +39,17 @@ export function FirstVisitLanguage({
 }) {
   const { locale } = usePageData();
   const switchLanguage = useSwitchLanguage();
+  const { settings } = useSettings();
+  const { setLocale } = useLocaleControl();
   useEffect(() => {
     if (readStoredLocale(storage) == null) {
       switchLanguage(locale);
+    } else if (
+      locale === "en" &&
+      KeyboardOptions.from(settings).language.id === "la"
+    ) {
+      // Older Latin profiles saved English as their interface language.
+      setLocale("la");
     }
     // Runs once on mount.
     // eslint-disable-next-line react-hooks/exhaustive-deps

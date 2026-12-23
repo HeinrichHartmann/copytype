@@ -58,11 +58,10 @@ export function useCatalog() {
       note: entry.edition ?? entry.author,
       category,
       form:
-        (category === "poetry" || category === "songs") &&
-        entry.chapters.length <= 1
+        book.isPoem || (category === "songs" && entry.chapters.length <= 1)
           ? "page"
           : "book",
-      run: () => open(book),
+      run: () => open(book, book.isPoem ? 0 : undefined),
     };
   };
   const folderWay = (id: string): Way => ({
@@ -99,7 +98,7 @@ export function useShelves() {
   const date = (time: number) =>
     new Date(time).toLocaleDateString(locale, {
       day: "numeric",
-      month: "short",
+      month: locale === "la" ? "numeric" : "short",
     });
   const starterWay = (starter: Starter): Way => ({
     form: "page",
@@ -118,7 +117,13 @@ export function useShelves() {
   const current = texts.find(({ book }) => book === resume);
   const suggestions: Way[] = [
     ...(current
-      ? [{ ...bookWay(current), note: strings.continueReading }]
+      ? [
+          {
+            ...bookWay(current),
+            note: strings.continueReading,
+            run: () => open(current.book),
+          },
+        ]
       : []),
     ...starters
       .filter((starter) => texts.some(starter.matches))

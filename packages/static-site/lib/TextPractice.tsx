@@ -8,17 +8,17 @@ import { SettingsContext, useSettings } from "@keybr/settings";
 import {
   type ComponentType,
   type ReactNode,
-  useCallback,
   useEffect,
   useMemo,
   useRef,
   useState,
 } from "react";
 import { useIntl } from "react-intl";
-import { useNavigate } from "react-router";
+import { Link, useNavigate } from "react-router";
 import { finishCard } from "./card-transition.tsx";
 import { ChapterJump } from "./ChapterJump.tsx";
 import { buildPassages, titleOf } from "./custom-text.ts";
+import { BatchSummary, useBatch } from "./next/Lesson.tsx";
 import {
   type CustomPracticeProps,
   type PracticeResult,
@@ -48,6 +48,7 @@ export type TextPracticeProps = {
    * gets the numbers of the last passage, or null if it was skipped.
    */
   readonly finish?: (result: PracticeResult | null) => ReactNode;
+  readonly onFinish?: (result: PracticeResult | null) => void;
 };
 
 /**
@@ -73,6 +74,7 @@ function Content({
   positionKey,
   view,
   finish,
+  onFinish,
 }: TextPracticeProps) {
   const strings = getShellStrings(useIntl().locale);
   const navigate = useNavigate();
@@ -80,17 +82,21 @@ function Content({
   const keyboard = useKeyboard();
   const [index, setIndex] = useState(() => readPosition(positionKey));
   const [restart, setRestart] = useState(0);
+  const { batch, complete, paused, progress, resume } = useBatch();
   const trainer = useRef<HTMLDivElement>(null);
   useEffect(() => {
     writePosition(positionKey, index);
   }, [positionKey, index]);
   // Focus the asynchronously loaded passage once, not while a toolbar is open.
   useEffect(() => {
+    if (paused) return;
     let attempts = 0;
     const timer = setInterval(() => {
       const target = trainer.current?.querySelector("textarea");
       if (target != null) {
-        if (document.activeElement !== target) target.focus();
+        const active = document.activeElement;
+        if (active !== target && !active?.closest(".nx-dropdown"))
+          target.focus();
         clearInterval(timer);
       }
       if (++attempts >= 30) {
@@ -100,7 +106,7 @@ function Content({
     return () => {
       clearInterval(timer);
     };
-  }, [source, index, restart]);
+  }, [source, index, restart, paused]);
 
   const options = useMemo(
     () => ({ codePoints: keyboard.getCodePoints() }),
@@ -126,12 +132,18 @@ function Content({
     [passages],
   );
   const [last, setLast] = useState<PracticeResult | null>(null);
-  const onPracticed = useCallback((result?: PracticeResult) => {
+  const onPracticed = (result?: PracticeResult) => {
+    if (onFinish && index + 1 === passages.length) {
+      onFinish(result ?? null);
+      return;
+    }
+    if (!finish && result) complete(result, passages[index].text, false);
     setLast(result ?? null);
     setIndex((index) => index + 1);
-  }, []);
+  };
 
   const jump = (scope: "book" | "chapter" | "chapters") => {
+    if (index >= passages.length) resume();
     const next = randomInText(
       scope,
       Math.min(index, passages.length - 1),
@@ -148,13 +160,12 @@ function Content({
     {
       name: "next",
       leader: "nx",
-      description: de
-        ? "Abschnitt abschließen: Glocke und weiter zum nächsten"
-        : "Finish this passage: bell, then on to the next",
-      enabled: index + 1 < passages.length,
+      description: strings.finishPassage,
+      enabled: !finish && !paused && index < passages.length,
       run: () => {
         finishCard();
-        setIndex((i) => i + 1);
+        complete(undefined, "", false);
+        onPracticed();
         focusTyping();
       },
     },
@@ -165,7 +176,7 @@ function Content({
         ? "Zufälliger Abschnitt in diesem Text"
         : "Random passage in this text",
       keys: ["Ctrl+D"],
-      enabled: passages.length > 1,
+      enabled: !paused && passages.length > 1,
       run: () => jump("book"),
     },
     {
@@ -174,7 +185,7 @@ function Content({
       description: de
         ? "Zufälliger Abschnitt in diesem Kapitel"
         : "Random passage in this chapter",
-      enabled: chapters.length > 1,
+      enabled: !paused && chapters.length > 1,
       run: () => jump("chapter"),
     },
     {
@@ -183,7 +194,7 @@ function Content({
       description: de
         ? "Zufälliges Kapitel dieses Texts, von Anfang an"
         : "Start a random chapter of this text",
-      enabled: chapters.length > 1,
+      enabled: !paused && chapters.length > 1,
       run: () => jump("chapters"),
     },
   ]);
@@ -193,6 +204,7 @@ function Content({
       <ChapterJump
         chapters={chapters}
         onChapter={(start) => {
+          if (index >= passages.length) resume();
           if (index === start) setRestart((n) => n + 1);
           setIndex(start);
         }}
@@ -211,6 +223,7 @@ function Content({
             : ""}
         </span>
       )}
+      {passage && !finish && !onFinish && <span>{progress().label}</span>}
       {notice != null && <span role="alert">{notice}</span>}
     </div>
   );
@@ -234,6 +247,20 @@ function Content({
       </ScreenFrame>
     );
   }
+  if (paused && passage) {
+    return (
+      <ScreenFrame title={title} context={context}>
+        <p role="status">{strings.batchDone}</p>
+        <BatchSummary batch={batch} />
+        <div className={styles.doneActions}>
+          <button type="button" onClick={resume}>
+            {strings.continueLabel}
+          </button>
+          <Link to="/">{strings.homePage}</Link>
+        </div>
+      </ScreenFrame>
+    );
+  }
   if (passage == null || index >= passages.length) {
     return (
       <ScreenFrame
@@ -243,9 +270,16 @@ function Content({
         bottomBar={status}
       >
         <p role="status">{strings.textDone}</p>
+        {batch.cards > 0 && <BatchSummary batch={batch} />}
         <div className={styles.doneActions}>
           {doneActions}
-          <button type="button" onClick={() => setIndex(0)}>
+          <button
+            type="button"
+            onClick={() => {
+              resume();
+              setIndex(0);
+            }}
+          >
             {strings.practiceAgain}
           </button>
         </div>

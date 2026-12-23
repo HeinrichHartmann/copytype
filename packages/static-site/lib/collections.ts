@@ -2,15 +2,35 @@ import { Book, libraryEntries, type LibraryEntry } from "@keybr/content";
 import { type Language } from "@keybr/keyboard";
 
 const collections = [
-  ["fiction", "Stories & novels", "Geschichten & Romane"],
-  ["poetry", "Poetry", "Gedichte"],
-  ["songs", "Songs", "Lieder"],
-  ["songs/christmas", "Christmas songs", "Weihnachtslieder"],
-  ["bible", "Bible", "Bibel"],
-  ["bible/old-testament", "Old Testament", "Altes Testament"],
-  ["bible/new-testament", "New Testament", "Neues Testament"],
-  ["wisdom", "Philosophy & wisdom", "Philosophie & Weisheit"],
-  ["other", "More texts", "Weitere Texte"],
+  ["fiction", "Stories & novels", "Geschichten & Romane", "Fabulae"],
+  ["poetry", "Poetry", "Gedichte", "Carmina"],
+  ["songs", "Songs", "Lieder", "Cantica"],
+  [
+    "songs/christmas",
+    "Christmas songs",
+    "Weihnachtslieder",
+    "Cantica natalicia",
+  ],
+  ["bible", "Bible", "Bibel", "Biblia Sacra"],
+  [
+    "bible/old-testament",
+    "Old Testament",
+    "Altes Testament",
+    "Vetus Testamentum",
+  ],
+  [
+    "bible/new-testament",
+    "New Testament",
+    "Neues Testament",
+    "Novum Testamentum",
+  ],
+  [
+    "wisdom",
+    "Philosophy & wisdom",
+    "Philosophie & Weisheit",
+    "Philosophia et sapientia",
+  ],
+  ["other", "More texts", "Weitere Texte", "Alia scripta"],
 ] as const;
 
 export type LibraryText = {
@@ -60,7 +80,9 @@ export function findEntry(id: string): LibraryEntry | undefined {
 export function collectionTitle(id: string, locale: string): string {
   const definition = collections.find(([key]) => key === id);
   return (
-    definition?.[locale.startsWith("de") ? 2 : 1] ?? id.split("/").at(-1) ?? id
+    definition?.[locale === "la" ? 3 : locale.startsWith("de") ? 2 : 1] ??
+    id.split("/").at(-1) ??
+    id
   );
 }
 

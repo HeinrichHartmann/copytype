@@ -1,9 +1,4 @@
-import {
-  defaultLocale,
-  getDir,
-  type LocaleId,
-  selectLocale,
-} from "@keybr/intl";
+import { defaultLocale, getDir, type LocaleId } from "@keybr/intl";
 import { type PageData } from "@keybr/pages-shared";
 import { languageSetups } from "./language-setups.ts";
 import { getShellStrings } from "./strings.ts";
@@ -14,14 +9,12 @@ type ReadableStorage = Pick<Storage, "getItem">;
 type WritableStorage = Pick<Storage, "setItem">;
 
 /** The UI languages offered by the build: those of the language setups. */
-export const availableLocales: readonly LocaleId[] = [
-  ...new Set(languageSetups.map((setup) => setup.locale ?? setup.id)),
-];
+export const availableLocales: readonly LocaleId[] = languageSetups.map(
+  ({ id }) => id,
+);
 
 /** The choices of the language dropdown: the ids of the language setups. */
-export const setupIds: readonly string[] = languageSetups.map(
-  (setup) => setup.id,
-);
+export const setupIds = availableLocales;
 
 /**
  * Picks the initial UI locale: a valid stored choice, else the best match for
@@ -38,12 +31,7 @@ export function initialLocale(
   const match = matchLanguages(languages);
   // Consider only the offered languages, so that a browser preferring
   // `["fr", "de"]` gets German rather than the unavailable French.
-  const selected = selectLocale((...keys) =>
-    match(
-      ...keys.filter((key) => availableLocales.includes(key.split("-")[0])),
-    ),
-  );
-  return availableLocales.includes(selected) ? selected : defaultLocale;
+  return match(...availableLocales) ?? defaultLocale;
 }
 
 export function readStoredLocale(

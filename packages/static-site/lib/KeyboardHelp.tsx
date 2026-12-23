@@ -4,8 +4,14 @@ import { useIntl } from "react-intl";
 import * as styles from "./AppShell.module.less";
 
 export function KeyboardHelp() {
-  const de = useIntl().locale.startsWith("de");
-  const label = de ? "Tastenkürzel" : "Keyboard shortcuts";
+  const { locale } = useIntl();
+  const de = locale.startsWith("de");
+  const la = locale === "la";
+  const label = la
+    ? "Compendia clavium"
+    : de
+      ? "Tastenkürzel"
+      : "Keyboard shortcuts";
   const dialog = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const returnTo = useRef<HTMLElement | null>(null);
@@ -18,7 +24,11 @@ export function KeyboardHelp() {
     {
       name: "show-shortcuts",
       leader: "oh",
-      description: de ? "Tastenkürzel anzeigen" : "Show the keyboard shortcuts",
+      description: la
+        ? "Compendia clavium ostende"
+        : de
+          ? "Tastenkürzel anzeigen"
+          : "Show the keyboard shortcuts",
       keys: ["Ctrl+H"],
       keepFocus: true,
       run: () => {
@@ -37,20 +47,26 @@ export function KeyboardHelp() {
       .map(({ name, keys, description, scope }) => [
         keys!.map(formatKey).join(" / "),
         scope === "typing"
-          ? `${description} (${de ? "im Schreibfeld" : "in the typing area"})`
+          ? `${description} (${la ? "in campo scribendi" : de ? "im Schreibfeld" : "in the typing area"})`
           : description,
         name,
       ]),
     [
       "Ctrl+P",
-      de ? "Befehl ausführen" : "Run a command by name",
+      la
+        ? "Mandatum nomine exsequere"
+        : de
+          ? "Befehl ausführen"
+          : "Run a command by name",
       "execute-command",
     ],
     [
       "Tab / Shift+Tab",
-      de
-        ? "Nächstes / vorheriges Bedienelement"
-        : "Focus the next / previous control",
+      la
+        ? "Ad proximum vel priorem locum transi"
+        : de
+          ? "Nächstes / vorheriges Bedienelement"
+          : "Focus the next / previous control",
       "",
     ],
   ].filter(
@@ -110,7 +126,7 @@ export function KeyboardHelp() {
           ))}
         </dl>
         <button type="button" onClick={() => dialog.current?.close()}>
-          {de ? "Schließen" : "Close"}
+          {la ? "Claude" : de ? "Schließen" : "Close"}
         </button>
       </dialog>
     </>

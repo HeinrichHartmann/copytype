@@ -13,7 +13,7 @@ import { translatedIndex, translationOf } from "./translation.ts";
 export type LanguageSetup = {
   /** The id of the choice in the language dropdown. */
   readonly id: string;
-  /** The UI locale to switch to, when it differs from the id (Latin has no UI translation). */
+  /** Upstream message and number formatting locale, if different from the desk language. */
   readonly locale?: LocaleId;
   /** The typing language. */
   readonly language: Language;

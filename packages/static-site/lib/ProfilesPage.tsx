@@ -1,5 +1,5 @@
 import { ScreenFrame, usePageData } from "@keybr/pages-shared";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   addProfile,
   avatars,
@@ -57,11 +57,15 @@ export default function ProfilesPage(props: {
  */
 export function ProfileList({
   reload = reloadHere,
+  initiallyAdding = false,
+  onCloseAdd,
   onChange,
   confirm = (message: string) => window.confirm(message),
 }: {
   readonly reload?: () => void;
   readonly onChange?: (registry: Registry) => void;
+  readonly initiallyAdding?: boolean;
+  readonly onCloseAdd?: () => void;
   readonly confirm?: (message: string) => boolean;
 }) {
   const strings = getShellStrings(usePageData().locale);
@@ -70,7 +74,8 @@ export function ProfileList({
   const [editing, setEditing] = useState<string | null>(null);
   const [picking, setPicking] = useState<string | null>(null);
   const [draft, setDraft] = useState("");
-  const [newName, setNewName] = useState("");
+  const [adding, setAdding] = useState(initiallyAdding);
+  const addButton = useRef<HTMLButtonElement>(null);
 
   const save = (next: Registry) => {
     if (raw.local != null) {
@@ -104,11 +109,10 @@ export function ProfileList({
     });
   };
 
-  const add = () => {
-    if (cleanName(newName) !== "") {
-      save(addProfile(registry, newName));
-      setNewName("");
-    }
+  const closeAdd = () => {
+    setAdding(false);
+    onCloseAdd?.();
+    addButton.current?.focus();
   };
 
   return (
@@ -139,6 +143,7 @@ export function ProfileList({
                 </button>
                 {editing === profile.id ? (
                   <form
+                    className={styles.editor}
                     onSubmit={(event) => {
                       event.preventDefault();
                       rename(profile.id);
@@ -147,6 +152,7 @@ export function ProfileList({
                     <input
                       className={styles.rename}
                       size={16}
+                      maxLength={40}
                       value={draft}
                       title={strings.renameProfile}
                       autoFocus={true}
@@ -171,6 +177,17 @@ export function ProfileList({
                     }}
                   >
                     {name}
+                    <svg
+                      aria-hidden="true"
+                      width="13"
+                      height="13"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.4"
+                    >
+                      <path d="M2 14l1-4 9-9 3 3-9 9-4 1ZM10 3l3 3" />
+                    </svg>
                   </button>
                 )}
                 {current ? (
@@ -195,50 +212,162 @@ export function ProfileList({
                 )}
               </div>
               {picking === profile.id && (
-                <div className={styles.avatars} role="group">
-                  {avatars.map((avatar) => (
-                    <button
-                      key={avatar}
-                      type="button"
-                      className={styles.avatar}
-                      aria-pressed={profileAvatar(profile) === avatar}
-                      onClick={() => {
-                        save(setAvatar(registry, profile.id, avatar));
-                        setPicking(null);
-                      }}
-                    >
-                      {avatar}
-                    </button>
-                  ))}
-                </div>
+                <AvatarChoices
+                  selected={profileAvatar(profile)}
+                  onPick={(avatar) => {
+                    save(setAvatar(registry, profile.id, avatar));
+                    setPicking(null);
+                  }}
+                />
               )}
             </li>
           );
         })}
       </ul>
-      <form
-        className={styles.row}
-        onSubmit={(event) => {
-          event.preventDefault();
-          add();
+      <button
+        ref={addButton}
+        className={styles.add}
+        type="button"
+        aria-expanded={adding}
+        onClick={() => {
+          setPicking(null);
+          if (adding) closeAdd();
+          else setAdding(true);
         }}
       >
-        <input
-          className={styles.newName}
-          value={newName}
-          placeholder={strings.newProfileName}
-          aria-label={strings.newProfileName}
-          onChange={(event) => setNewName(event.currentTarget.value)}
+        <span aria-hidden="true">{adding ? "−" : "+"}</span>
+        {strings.addProfile}
+      </button>
+      {adding && (
+        <NewProfile
+          strings={strings}
+          registry={registry}
+          onCancel={closeAdd}
+          onSave={(next) => {
+            save(next);
+            closeAdd();
+          }}
         />
-        <button
-          type="submit"
-          className={styles.action}
-          disabled={cleanName(newName) === ""}
-        >
-          {strings.addProfile}
-        </button>
-      </form>
+      )}
       <p className={styles.note}>{strings.profilesNote}</p>
     </section>
+  );
+}
+
+function NewProfile({
+  strings,
+  registry,
+  onCancel,
+  onSave,
+}: {
+  strings: ShellStrings;
+  registry: Registry;
+  onCancel: () => void;
+  onSave: (next: Registry) => void;
+}) {
+  const [name, setName] = useState("");
+  const [avatar, setPicture] = useState(
+    () =>
+      avatars.find(
+        (picture) =>
+          !registry.profiles.some(
+            (profile) => profileAvatar(profile) === picture,
+          ),
+      ) ?? avatars[0],
+  );
+  const [picking, setPicking] = useState(false);
+  const field = useRef<HTMLInputElement>(null);
+  return (
+    <form
+      className={styles.newProfile}
+      onKeyDown={(event) => {
+        if (event.key === "Escape") {
+          if (picking) {
+            setPicking(false);
+            field.current?.focus();
+          } else {
+            onCancel();
+          }
+        }
+      }}
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (cleanName(name)) {
+          const next = addProfile(registry, name);
+          onSave(
+            setAvatar(next, next.profiles[next.profiles.length - 1].id, avatar),
+          );
+        }
+      }}
+    >
+      <div className={styles.row}>
+        <button
+          type="button"
+          className={styles.avatar}
+          aria-label={strings.pickAvatar}
+          title={strings.pickAvatar}
+          aria-expanded={picking}
+          onClick={() => setPicking(!picking)}
+        >
+          {avatar}
+        </button>
+        <input
+          ref={field}
+          className={styles.newName}
+          autoFocus={true}
+          maxLength={40}
+          value={name}
+          placeholder={strings.newProfileName}
+          aria-label={strings.newProfileName}
+          onChange={(event) => setName(event.currentTarget.value)}
+        />
+        <div className={styles.row}>
+          <button type="button" className={styles.action} onClick={onCancel}>
+            {strings.cancel}
+          </button>
+          <button
+            type="submit"
+            className={styles.save}
+            disabled={!cleanName(name)}
+          >
+            {strings.saveName}
+          </button>
+        </div>
+      </div>
+      {picking && (
+        <AvatarChoices
+          selected={avatar}
+          onPick={(picture) => {
+            setPicture(picture);
+            setPicking(false);
+            field.current?.focus();
+          }}
+        />
+      )}
+    </form>
+  );
+}
+
+function AvatarChoices({
+  selected,
+  onPick,
+}: {
+  selected: string;
+  onPick: (avatar: string) => void;
+}) {
+  return (
+    <div className={styles.avatars} role="group">
+      {avatars.map((avatar) => (
+        <button
+          key={avatar}
+          type="button"
+          className={styles.avatar}
+          aria-pressed={selected === avatar}
+          onClick={() => onPick(avatar)}
+        >
+          {avatar}
+        </button>
+      ))}
+    </div>
   );
 }

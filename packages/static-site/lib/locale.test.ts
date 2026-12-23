@@ -29,6 +29,7 @@ test("browser language is matched", () => {
   equal(initialLocale(fakeStorage(null), ["de-DE", "en"]), "de");
   equal(initialLocale(fakeStorage(null), ["de-AT"]), "de");
   equal(initialLocale(fakeStorage(null), ["xx", "fr", "de"]), "de");
+  equal(initialLocale(fakeStorage(null), ["fr", "la", "en"]), "la");
 });
 
 test("unsupported browser language falls back to english", () => {

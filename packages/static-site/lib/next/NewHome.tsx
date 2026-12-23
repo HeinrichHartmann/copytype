@@ -4,11 +4,14 @@ import { useIntl } from "react-intl";
 import { Link } from "react-router";
 import { Card } from "writing-ui";
 import { collectionHref } from "../collections.ts";
-import { Finish } from "../Home.tsx";
 import { Letterhead } from "../MonkLogo.tsx";
-import { type CustomPracticeProps } from "../pages/custom-text.tsx";
+import {
+  type CustomPracticeProps,
+  type PracticeResult,
+} from "../pages/custom-text.tsx";
 import { getShellStrings } from "../strings.ts";
 import { TextPractice } from "../TextPractice.tsx";
+import { CardFlow, greetingBatch, SummaryCard } from "./Lesson.tsx";
 import { Volumes } from "./Volumes.tsx";
 import { useShelves } from "./ways.ts";
 import { WritingSettings } from "./WritingSettings.tsx";
@@ -23,47 +26,67 @@ export function NewHome({
   readonly practice: ComponentType<CustomPracticeProps>;
 }) {
   const strings = getShellStrings(useIntl().locale);
-  const [round, setRound] = useState(0);
+  return <HomeCards key={strings.greeting} practice={practice} />;
+}
+
+function HomeCards({
+  practice,
+}: {
+  practice: ComponentType<CustomPracticeProps>;
+}) {
+  const strings = getShellStrings(useIntl().locale);
+  const [result, setResult] = useState<PracticeResult | null>();
+  const cue = (
+    <a
+      className="nx-cue"
+      href="#home-below"
+      onClick={(event) => {
+        event.preventDefault();
+        document
+          .getElementById("home-below")
+          ?.scrollIntoView({ behavior: "smooth" });
+      }}
+    >
+      {result === undefined ? strings.scrollCue : strings.scrollToLibrary}{" "}
+      <span aria-hidden="true">↓</span>
+    </a>
+  );
   return (
     <div className="nx-home">
-      <section className="nx-first">
-        <Card>
-          <div className="nx-letterhead" aria-hidden="true">
-            <Letterhead width={180} />
-          </div>
-          <div className="nx-greeting">
-            <WritingSettings>
-              <TextPractice
-                key={`${strings.greeting}:${round}`}
-                source={strings.greeting}
-                title=""
-                context={null}
-                practice={practice}
-                view={View.Bare}
-                finish={(result) => (
-                  <Finish
-                    strings={strings}
-                    result={result}
-                    again={() => setRound(round + 1)}
+      <CardFlow>
+        {result !== undefined ? (
+          <SummaryCard
+            title={strings.wellDone}
+            batch={greetingBatch(result, strings.greeting)}
+          >
+            <button type="button" onClick={() => setResult(undefined)}>
+              {strings.typeAgain}
+            </button>
+            {cue}
+          </SummaryCard>
+        ) : (
+          <section className="nx-first">
+            <Card>
+              <div className="nx-letterhead" aria-hidden="true">
+                <Letterhead width={180} />
+              </div>
+              <div className="nx-greeting">
+                <WritingSettings>
+                  <TextPractice
+                    source={strings.greeting}
+                    title=""
+                    context={null}
+                    practice={practice}
+                    view={View.Bare}
+                    onFinish={setResult}
                   />
-                )}
-              />
-            </WritingSettings>
-          </div>
-        </Card>
-        <a
-          className="nx-cue"
-          href="#home-below"
-          onClick={(event) => {
-            event.preventDefault();
-            document
-              .getElementById("home-below")
-              ?.scrollIntoView({ behavior: "smooth" });
-          }}
-        >
-          {strings.scrollCue} <span aria-hidden="true">↓</span>
-        </a>
-      </section>
+                </WritingSettings>
+              </div>
+            </Card>
+            {cue}
+          </section>
+        )}
+      </CardFlow>
       <div id="home-below" className="nx-below">
         <Shelves />
       </div>

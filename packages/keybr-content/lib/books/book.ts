@@ -117,6 +117,11 @@ export class Book implements EnumItem {
     return this.id;
   }
 
+  /** A standalone poem, not a poetry anthology. */
+  get isPoem() {
+    return this.isPoetry && this.entry.chapters.length === 1;
+  }
+
   get preserveLines() {
     return this.entry.lineBreaks != null
       ? this.entry.lineBreaks === "preserve"

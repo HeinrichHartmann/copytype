@@ -115,8 +115,9 @@ test("fragment selects the page", async () => {
     <App pages={pages} buildInfo={buildInfo} initial={() => "en"} />,
   );
   await r.findByRole("heading", { name: "Choose a text" });
-  await userEvent.click(r.getByRole("link", { name: "Touch typing guide" }));
-  await r.findByText("help-page");
+  await userEvent.click(r.getByRole("link", { name: "About Copytype" }));
+  await r.findByRole("heading", { name: "About Copytype" });
+  isNotNull(r.getByRole("link", { name: "Source code" }));
   r.unmount();
 });
 
@@ -196,11 +197,13 @@ test("Home greets with a typeable text, favorites, suggestions and the library",
   isNotNull(r.getByRole("button", { name: /^A random Psalm/ }));
   isNotNull(await r.findByRole("heading", { name: "Library", level: 2 }));
   isNull(r.queryByRole("combobox", { name: "Theme" }));
-  await userEvent.click(r.getByRole("link", { name: "Profile: Default" }));
+  await userEvent.click(r.getByRole("button", { name: "Profile: Default" }));
+  await userEvent.click(r.getByText("Theme"));
   await userEvent.click(await r.findByRole("radio", { name: "Walnut" }));
   equal(localStorage.getItem("copytype:palette"), "Walnut");
-  await userEvent.click(r.getByRole("link", { name: "Detailed statistics" }));
-  await r.findByText("profile-page");
+  await userEvent.click(r.getByRole("link", { name: "Statistics" }));
+  await r.findByRole("heading", { name: "Statistics" });
+  await r.findByText(/Your practice time/);
 });
 
 test("pasting anywhere saves the text to My texts and types it", async () => {
@@ -322,6 +325,7 @@ test("sidebar modes, book selection and language-specific resume", async () => {
   });
   await userEvent.click(resume);
   await r.findByText("books");
+  await userEvent.click(r.getByRole("button", { name: "Profile: Default" }));
   await userEvent.selectOptions(r.getByLabelText("Language"), "de");
   await userEvent.click(
     await r.findByRole("link", { name: /Geschichten & Romane/ }),
@@ -332,6 +336,7 @@ test("sidebar modes, book selection and language-specific resume", async () => {
   await r.findByText(Book.DE_ALICE_WONDERLAND.title);
   // German Alice has an English translation: switching the language opens it
   // at the same place instead of the last English book.
+  await userEvent.click(r.getByRole("button", { name: /: Standard$/ }));
   await userEvent.selectOptions(r.getByLabelText("Sprache"), "en");
   await r.findByText(Book.EN_ALICE_WONDERLAND.title);
   const location = within(
@@ -426,6 +431,9 @@ test("switching the language changes shell texts and applies the setup", async (
   const r = render(
     <App pages={pages} buildInfo={buildInfo} initial={() => "en"} />,
   );
+  await userEvent.click(
+    await r.findByRole("button", { name: "Profile: Default" }),
+  );
   await userEvent.selectOptions(await r.findByLabelText("Language"), "de");
   await r.findByRole("link", { name: "Bibliothek" });
   equal(localStorage.getItem(localeStorageKey), "de");
@@ -437,6 +445,24 @@ test("switching the language changes shell texts and applies the setup", async (
   equal(document.documentElement.getAttribute("lang"), "de");
   isNotNull(r.queryByText("Favoriten"));
 
+  r.unmount();
+});
+
+test("Latin switches the desk, library and stored locale together", async () => {
+  window.location.hash = "#/";
+  const r = render(<App pages={pages} initial={() => "en"} />);
+  await userEvent.click(
+    await r.findByRole("button", { name: "Profile: Default" }),
+  );
+  await userEvent.selectOptions(r.getByLabelText("Language"), "la");
+  await r.findByRole("heading", { name: "Dilecta" });
+  equal(document.documentElement.lang, "la");
+  equal(localStorage.getItem(localeStorageKey), "la");
+  await userEvent.click(r.getByRole("link", { name: "Bibliotheca" }));
+  await r.findByRole("heading", { name: "Bibliotheca", level: 1 });
+  await userEvent.click(r.getByRole("button", { name: "Persona: Hospes" }));
+  await userEvent.click(r.getByRole("link", { name: "Progressus" }));
+  await r.findByRole("heading", { name: "Progressus" });
   r.unmount();
 });
 

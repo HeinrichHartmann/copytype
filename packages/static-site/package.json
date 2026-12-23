@@ -20,6 +20,7 @@
     "@keybr/page-profile": "*",
     "@keybr/page-typing-test": "*",
     "@keybr/pages-shared": "*",
+    "@keybr/result": "*",
     "@keybr/result-loader": "*",
     "@keybr/settings": "*",
     "@keybr/settings-loader": "*",

@@ -1,6 +1,8 @@
 # Copytype wireframes
 
 Rough screens for the basic flows of the [product brief](product-brief.md).
+See [Navigation and settings](navigation-and-settings.md) for the proposed
+desk menus, profile switcher and settings cards.
 They show structure only: what is on each screen and how screens connect.
 No colors, fonts or final wording. `▬▬▬` is text, `[ ]` is a button or link,
 `|` is the caret.

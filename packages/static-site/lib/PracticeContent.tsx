@@ -25,6 +25,7 @@ import {
 } from "./collections.ts";
 import { findSetup } from "./language-setups.ts";
 import { openBook, selectBook, selectedBook } from "./library.ts";
+import { LessonPause, useBatch } from "./next/Lesson.tsx";
 import { WritingCard } from "./next/WritingCard.tsx";
 import * as styles from "./PracticeContent.module.less";
 import {
@@ -61,7 +62,19 @@ export function PracticeContent({
       ? next
       : next.set(lessonProps.type, active);
   }, [settings, mode, book, active]);
-  const reading = mode === LessonType.BOOKS && book != null;
+  const { batch, complete, paused, resume, progress } = useBatch(book?.isPoem);
+  const reading = mode === LessonType.BOOKS && book != null && !paused;
+  useEffect(() => {
+    if (desk && batch.end && book?.isPoem) {
+      bookmarks.reset(book, 0);
+      if (scoped.get(lessonProps.books.paragraphIndex) !== 0)
+        updateSettings(scoped.set(lessonProps.books.paragraphIndex, 0));
+    }
+  }, [desk, batch.end, book, scoped, updateSettings]);
+  useEffect(() => {
+    // A reload during the break should follow the saved bookmark, not the finished verse.
+    if (desk && paused) void navigate(readerPath, { replace: true });
+  }, [desk, paused, navigate]);
   const draw = (scope: RandomScope, collectionOnly = false) => {
     if (!book) return;
     const entry = findEntry(book.id);
@@ -72,6 +85,7 @@ export function PracticeContent({
     );
     void randomPassage(scope, { book, entry, index }, texts).then((target) => {
       if (!target) return;
+      if (book.isPoem || target.book.isPoem) resume();
       bookmarks.reset(target.book, target.index);
       if (target.book === book && target.index === index)
         setChapterJump((n) => n + 1);
@@ -92,7 +106,7 @@ export function PracticeContent({
       description: de
         ? "Abschnitt abschließen: Glocke und weiter zum nächsten"
         : "Finish this passage: bell, then on to the next",
-      enabled: reading,
+      enabled: reading && !desk,
       run: () => {
         if (!book) return;
         const index = scoped.get(lessonProps.books.paragraphIndex);
@@ -165,6 +179,20 @@ export function PracticeContent({
   if (mode === LessonType.BOOKS && !book) {
     return <Navigate to="/books/pick" replace={true} />;
   }
+  if (desk && book && paused) {
+    return (
+      <LessonPause
+        batch={batch}
+        resume={() => {
+          if (batch.end && !book.isPoem) {
+            bookmarks.reset(book, 0);
+            updateSettings(scoped.set(lessonProps.books.paragraphIndex, 0));
+          }
+          resume();
+        }}
+      />
+    );
+  }
   return (
     <SettingsContext.Provider
       value={{
@@ -187,13 +215,16 @@ export function PracticeContent({
           key={`${book.id}:${chapterJump}`}
           title={book.title}
           view={desk ? View.Bare : undefined}
+          onBookCompletedPassage={desk ? complete : undefined}
           renderPassage={
             desk
               ? (regions) => (
                   <WritingCard
                     {...regions}
+                    progress={progress(regions.position)}
                     title={book.title}
                     random={() => draw("book")}
+                    finish={(end) => complete(undefined, "", end)}
                   />
                 )
               : undefined

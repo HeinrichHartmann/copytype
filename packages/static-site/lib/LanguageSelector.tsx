@@ -39,7 +39,7 @@ export function LanguageSelector() {
       >
         {available.map((id) => (
           <option key={id} value={id}>
-            {formatLocalLanguageName(id)}
+            {id === "la" ? "Latina" : formatLocalLanguageName(id)}
           </option>
         ))}
       </select>

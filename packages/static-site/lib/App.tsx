@@ -34,9 +34,11 @@ import {
   storeLocale,
 } from "./locale.ts";
 import { LocaleControlContext } from "./LocaleContext.tsx";
-import { DeskHelp, DeskProfile } from "./next/DeskPages.tsx";
+import { DeskAbout, DeskHelp, DeskProfile } from "./next/DeskPages.tsx";
+import { CardFlow, Preferences } from "./next/Lesson.tsx";
 import { NewHome } from "./next/NewHome.tsx";
 import { NewShell } from "./next/NewShell.tsx";
+import { Statistics } from "./next/Statistics.tsx";
 import { WritingSettings } from "./next/WritingSettings.tsx";
 import { lazyPages, type PageComponents } from "./pages/index.ts";
 import { PracticeContent, practicePath } from "./PracticeContent.tsx";
@@ -135,6 +137,9 @@ function Frame({
 }) {
   const { pathname } = useLocation();
   return pathname === "/" ||
+    pathname === "/about" ||
+    pathname === "/statistics" ||
+    pathname === "/preferences/lessons" ||
     pathname === Pages.profile.path ||
     pathname === Pages.help.path ||
     pathname === readerPath ||
@@ -233,7 +238,11 @@ function PageRoutes({
             path={readerPath}
             element={
               <BookPracticeRoute>
-                <WritingSettings>{practice(LessonType.BOOKS)}</WritingSettings>
+                <CardFlow>
+                  <WritingSettings>
+                    {practice(LessonType.BOOKS)}
+                  </WritingSettings>
+                </CardFlow>
               </BookPracticeRoute>
             }
           />
@@ -253,22 +262,19 @@ function PageRoutes({
             path="/books/pick/*"
             element={route(Pages.practice, <LibraryBrowser />)}
           />
+          <Route path={Pages.profile.path} element={<DeskProfile />} />
+          <Route path="/statistics" element={<Statistics />} />
+          <Route path="/preferences/lessons" element={<Preferences />} />
+          <Route path="/about" element={<DeskAbout info={buildInfo} />} />
           <Route
-            path={Pages.profile.path}
-            element={route(Pages.profile, <DeskProfile />)}
-          />
-          <Route
-            path="/statistics"
+            path="/statistics/details"
             element={route(Pages.profile, <pages.profile />)}
           />
           <Route
             path={Pages.typingTest.path}
             element={route(Pages.typingTest, <pages.typingTest />)}
           />
-          <Route
-            path={Pages.help.path}
-            element={route(Pages.help, <DeskHelp />)}
-          />
+          <Route path={Pages.help.path} element={<DeskHelp />} />
           <Route
             path="/help/typing"
             element={route(Pages.help, <pages.help />)}

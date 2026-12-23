@@ -279,6 +279,14 @@ function PassageCaption({
   total,
 }: ReadingPosition) {
   const { locale } = useIntl();
+  if (locale === "la") {
+    const labels = {
+      paragraph: "Paragraphus",
+      stanza: "Stropha",
+      verse: "Versus",
+    };
+    return `${chapterTitle ? chapterTitle + " · " : ""}Caput ${chapter} / ${chapters} - ${labels[unit]} ${number} / ${total}`;
+  }
   const de = locale.startsWith("de");
   const labels = {
     paragraph: de ? "Absatz" : "Paragraph",
@@ -314,7 +322,12 @@ function ContinueStrip({ onContinue }: { onContinue: () => void }) {
           }
         }}
       >
-        {locale.startsWith("de") ? "Weiter" : "Continue"} ↵
+        {locale === "la"
+          ? "Perge"
+          : locale.startsWith("de")
+            ? "Weiter"
+            : "Continue"}{" "}
+        ↵
       </button>
     </div>
   );
@@ -378,6 +391,12 @@ function PracticeLayout({
   ]);
   if (frame.renderPassage && readingPosition) {
     return frame.renderPassage({
+      position: readingPosition,
+      passageProgress:
+        state.textInput.pos / Math.max(1, state.textInput.length),
+      isLast:
+        state.lesson instanceof BooksLesson &&
+        state.lesson.currentPassage?.isLast === true,
       input: textInput,
       reference: <PassageCaption {...readingPosition} />,
       actions: frame.passageAction?.(readingPosition),

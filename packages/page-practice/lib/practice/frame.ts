@@ -1,9 +1,13 @@
 // Fork addition (not in upstream), see docs/fork.md.
 import { type ReadingPosition } from "@keybr/lesson";
+import { type Result } from "@keybr/result";
 import { createContext, type ReactNode } from "react";
 import { type View } from "./keyboard-visibility.tsx";
 
 export type PassageRegions = {
+  readonly position: ReadingPosition;
+  readonly passageProgress: number;
+  readonly isLast: boolean;
   readonly input: ReactNode;
   readonly reference: ReactNode;
   readonly actions: ReactNode;
@@ -19,6 +23,11 @@ export type PassageRegions = {
  * status precedes the practice indicators in the bottom bar.
  */
 export type PracticeFrame = {
+  readonly onBookCompletedPassage?: (
+    result: Result,
+    text: string,
+    isLast: boolean,
+  ) => void;
   /** A single, independently fitted passage instead of the training screen. */
   readonly renderPassage?: (regions: PassageRegions) => ReactNode;
   readonly title?: ReactNode;

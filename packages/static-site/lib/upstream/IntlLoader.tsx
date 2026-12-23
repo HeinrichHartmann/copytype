@@ -1,10 +1,11 @@
 // Copied from packages/keybr-pages-browser/lib/loader/IntlLoader.tsx at upstream commit a5b1c67a.
-// Only import paths were adjusted. See docs/fork.md.
+// Copytype can supply shell translations without an upstream message catalog.
 import { catchError } from "@keybr/debug";
 import { loadIntl } from "@keybr/intl";
 import { LoadingProgress, usePageData } from "@keybr/pages-shared";
 import { type ReactNode, useEffect, useState } from "react";
 import { type IntlShape, RawIntlProvider } from "react-intl";
+import { findSetup } from "../language-setups.ts";
 
 export function IntlLoader({
   children,
@@ -28,10 +29,11 @@ export function useIntlLoader(): IntlShape | null {
   useEffect(() => {
     let didCancel = false;
 
-    loadIntl(locale)
+    const catalog = findSetup(locale)?.locale ?? locale;
+    loadIntl(catalog)
       .then((intl) => {
         if (!didCancel) {
-          setIntl(intl);
+          setIntl(catalog === locale ? intl : { ...intl, locale });
         }
       })
       .catch(catchError);

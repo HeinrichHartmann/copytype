@@ -88,7 +88,7 @@ function Destination({ path, search }: { path: string; search: string }) {
     }
     if (theme && select) select(theme, next);
     else if (next !== settings) updateSettings(next);
-    if (setup) setLocale(setup.locale ?? setup.id);
+    if (setup) setLocale(setup.id);
     void navigate(
       book ? (path === readerPath ? readerPath : "/books") : "/guided",
       { replace: true },

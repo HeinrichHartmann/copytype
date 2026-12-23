@@ -17,6 +17,7 @@ import { useContext, useEffect, useMemo, useState } from "react";
 import { BookmarksContext } from "./bookmarks.ts";
 import { LessonCompletedContext } from "./completed.ts";
 import { Controller } from "./Controller.tsx";
+import { PracticeFrameContext } from "./frame.ts";
 import { displayEvent, Progress } from "./state/index.ts";
 
 export function PracticeScreen() {
@@ -61,6 +62,7 @@ function ProgressUpdater({
 }) {
   const bookmarks = useContext(BookmarksContext);
   const onCompleted = useContext(LessonCompletedContext);
+  const { onBookCompletedPassage } = useContext(PracticeFrameContext);
   const { results, appendResults } = useResults();
   const [progress, { total, current }] = useProgress(lesson, results);
   if (progress == null) {
@@ -72,7 +74,12 @@ function ProgressUpdater({
           progress={progress}
           onResult={(result) => {
             onCompleted?.(result);
-            if (lesson instanceof BooksLesson) bookmarks?.save(lesson);
+            if (lesson instanceof BooksLesson) {
+              bookmarks?.save(lesson);
+              const passage = lesson.currentPassage;
+              if (passage)
+                onBookCompletedPassage?.(result, passage.text, passage.isLast);
+            }
             if (result.validate()) {
               progress.append(result, displayEvent);
               appendResults([result]);

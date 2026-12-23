@@ -76,6 +76,7 @@ export async function randomPassage(
     const others = texts.filter(({ book }) => book !== current.book);
     if (others.length === 0) return null;
     const { book, entry } = pick(others, rng);
+    if (book.isPoem) return { book, index: 0 };
     const total = await passageCount(book, entry);
     const short = entry.chapters.length <= 1 && total <= shortText;
     return { book, index: short ? 0 : randomIn([0, total], rng, -1) };

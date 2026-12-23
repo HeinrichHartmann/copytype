@@ -1,0 +1,49 @@
+.nx-totals,
+.nx-week {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  margin: 12px 0 0;
+  padding: 0;
+  color: var(--wu-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.nx-totals {
+  font-size: 14px;
+
+  > div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: end;
+  }
+
+  dd {
+    margin: 0;
+    color: var(--wu-ink);
+    font: clamp(16px, 4.5vi, 32px)/1.4 var(--wu-print);
+  }
+}
+
+.nx-week {
+  gap: 4px;
+  list-style: none;
+  padding-block: 16px;
+  border-block: var(--separator-border);
+  font-size: clamp(10px, 1.8vi, 14px);
+  text-align: center;
+
+  li > div {
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    block-size: 88px;
+    margin-block: 8px;
+    border-block-end: var(--separator-border);
+
+    div {
+      inline-size: 48%;
+      background: var(--wu-ribbon);
+    }
+  }
+}

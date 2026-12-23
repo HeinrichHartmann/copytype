@@ -31,7 +31,8 @@ export function CustomShelf({
   readonly confirm?: (message: string) => boolean;
   readonly fetcher?: (url: string) => Promise<Response>;
 }) {
-  const strings = getShellStrings(useIntl().locale);
+  const { locale } = useIntl();
+  const strings = getShellStrings(locale);
   const navigate = useNavigate();
   const [texts, setTexts] = useState<CustomText[] | null>(null);
   const [importing, setImporting] = useState(false);
@@ -182,9 +183,9 @@ export function CustomShelf({
             <summary>{strings.formatHelp}</summary>
             <p>{strings.formatHelpText}</p>
             <pre>
-              {
-                "---\ntitle: My text\n---\n\n# Chapter one\n\nFirst paragraph.\n\nSecond paragraph."
-              }
+              {locale === "la"
+                ? "---\ntitle: Scriptum meum\n---\n\n# Caput primum\n\nParagraphus prima.\n\nParagraphus secunda."
+                : "---\ntitle: My text\n---\n\n# Chapter one\n\nFirst paragraph.\n\nSecond paragraph."}
             </pre>
           </details>
         </div>

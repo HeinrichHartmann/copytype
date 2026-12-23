@@ -29,10 +29,12 @@ test("add a profile, switch to it, rename the default one", async () => {
   const { r, reloads } = renderPage();
   r.getByText("Default");
   r.getByText("Typing now");
-  await userEvent.type(
-    r.getByPlaceholderText("Name of a new profile"),
-    "Anna{Enter}",
-  );
+  await userEvent.click(r.getByRole("button", { name: "Add profile" }));
+  await userEvent.type(r.getByRole("textbox", { name: "Name" }), "Anna");
+  await userEvent.click(r.getByRole("button", { name: "Pick a picture" }));
+  await userEvent.click(r.getByRole("button", { name: "🦄" }));
+  await userEvent.keyboard("{Enter}");
+  equal(readRegistry(localStorage).profiles[1].avatar, "🦄");
   r.getByText("Anna");
   equal(reloads.length, 0);
   await userEvent.click(r.getByRole("button", { name: "Switch" }));
@@ -53,12 +55,22 @@ test("add a profile, switch to it, rename the default one", async () => {
   );
 });
 
+test("cancel a new profile without saving its draft", async () => {
+  const { r } = renderPage();
+  const add = r.getByRole("button", { name: "Add profile" });
+  isNull(r.queryByRole("textbox"));
+  await userEvent.click(add);
+  await userEvent.keyboard("Anna{Escape}");
+  equal(document.activeElement === add, true);
+  equal(readRegistry(localStorage).profiles.length, 1);
+  await userEvent.click(add);
+  equal(r.getByDisplayValue(""), r.getByRole("textbox"));
+});
+
 test("delete another profile with its data", async () => {
   const { r } = renderPage();
-  await userEvent.type(
-    r.getByPlaceholderText("Name of a new profile"),
-    "Ben{Enter}",
-  );
+  await userEvent.click(r.getByRole("button", { name: "Add profile" }));
+  await userEvent.keyboard("Ben{Enter}");
   const ben = readRegistry(localStorage).profiles[1];
   new ProfileStorage(localStorage, ben.id).setItem("settings", "{}");
   localStorage.setItem("settings", "dad");
@@ -71,10 +83,8 @@ test("delete another profile with its data", async () => {
 
 test("nothing is deleted without confirmation", async () => {
   const { r } = renderPage(false);
-  await userEvent.type(
-    r.getByPlaceholderText("Name of a new profile"),
-    "Ben{Enter}",
-  );
+  await userEvent.click(r.getByRole("button", { name: "Add profile" }));
+  await userEvent.keyboard("Ben{Enter}");
   await userEvent.click(r.getByRole("button", { name: "Delete" }));
   r.getByText("Ben");
 });

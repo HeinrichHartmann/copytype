@@ -5,6 +5,27 @@ import { type LocaleId } from "@keybr/intl";
  * messages, see design decision D8.
  */
 export type ShellStrings = {
+  readonly help: string;
+  readonly about: string;
+  readonly profile: string;
+  readonly theme: string;
+  readonly statistics: string;
+  readonly preferences: string;
+  readonly batchSize: string;
+  readonly batchProgress: string;
+  readonly batchHint: string;
+  readonly batchDone: string;
+  readonly typedWords: string;
+  readonly errorRate: string;
+  readonly finishPassage: string;
+  readonly today: string;
+  readonly allTime: string;
+  readonly practiceTime: string;
+  readonly daysPracticed: string;
+  readonly passages: string;
+  readonly week: string;
+  readonly emptyStats: string;
+  readonly chooseText: string;
   readonly nothingTypeable: string;
   readonly removeText: string;
   readonly copyText: string;
@@ -120,6 +141,29 @@ export type ShellStrings = {
 };
 
 const en: ShellStrings = {
+  help: "Help",
+  about: "About Copytype",
+  profile: "Profile",
+  theme: "Theme",
+  statistics: "Statistics",
+  preferences: "Preferences",
+  batchSize: "Cards per lesson",
+  batchProgress: "Card {current}/{total}",
+  batchHint:
+    "Each verse, stanza or paragraph counts as one card. Poems are always a single lesson, however many stanzas they have.",
+  batchDone: "Lesson complete",
+  typedWords: "Words typed",
+  errorRate: "Error rate",
+  finishPassage: "Finish this card without recording a typing result",
+  today: "Today",
+  allTime: "All time",
+  practiceTime: "Practice time",
+  daysPracticed: "Days practiced",
+  passages: "Passages",
+  week: "Last 7 days",
+  emptyStats:
+    "Your practice time and accuracy will appear here after you type your first passage.",
+  chooseText: "Choose a text",
   nothingTypeable:
     "Nothing to type in this text. Check that it has letters your keyboard can type, then paste again.",
   removeText: "Remove",
@@ -158,7 +202,7 @@ const en: ShellStrings = {
   pickAvatar: "Pick a picture",
   defaultProfileName: "Default",
   profilesNote:
-    "Each profile keeps its own settings, progress and reading positions. Everything is stored only in this browser: there is no account and no password, anyone can switch to any profile, and clearing the browser data deletes all profiles.",
+    "Each profile has its own settings and progress. Anyone using this browser can switch profiles. Clearing site data deletes them all.",
   profileInUse: "Typing now",
   switchProfile: "Switch",
   renameProfile: "Click to rename",
@@ -167,7 +211,7 @@ const en: ShellStrings = {
   removeProfile: "Delete",
   confirmRemoveProfile:
     "Delete the profile {name} with all its settings and progress? This cannot be undone.",
-  newProfileName: "Name of a new profile",
+  newProfileName: "Name",
   addProfile: "Add profile",
   scratchPad: "Scratch pad",
   scratchEmpty:
@@ -236,6 +280,29 @@ const en: ShellStrings = {
 };
 
 const de: ShellStrings = {
+  help: "Hilfe",
+  about: "Über Copytype",
+  profile: "Profil",
+  theme: "Design",
+  statistics: "Statistik",
+  preferences: "Einstellungen",
+  batchSize: "Karten pro Lektion",
+  batchProgress: "Karte {current}/{total}",
+  batchHint:
+    "Jeder Vers, jede Strophe und jeder Absatz zählt als eine Karte. Ein Gedicht bildet immer eine ganze Lektion, unabhängig von der Zahl der Strophen.",
+  batchDone: "Lektion abgeschlossen",
+  typedWords: "Getippte Wörter",
+  errorRate: "Fehlerquote",
+  finishPassage: "Karte abschließen, ohne ein Ergebnis zu speichern",
+  today: "Heute",
+  allTime: "Insgesamt",
+  practiceTime: "Übungszeit",
+  daysPracticed: "Übungstage",
+  passages: "Abschnitte",
+  week: "Letzte 7 Tage",
+  emptyStats:
+    "Hier siehst du deine Übungszeit und Genauigkeit, sobald du deinen ersten Abschnitt getippt hast.",
+  chooseText: "Text auswählen",
   nothingTypeable:
     "In diesem Text gibt es nichts zu schreiben. Prüfe, ob er Buchstaben enthält, die deine Tastatur kennt, und füge ihn erneut ein.",
   removeText: "Entfernen",
@@ -274,7 +341,7 @@ const de: ShellStrings = {
   pickAvatar: "Bild wählen",
   defaultProfileName: "Standard",
   profilesNote:
-    "Jedes Profil hat eigene Einstellungen, eigenen Fortschritt und eigene Lesepositionen. Alles bleibt nur in diesem Browser: Es gibt kein Konto und kein Passwort, jeder kann zu jedem Profil wechseln, und wenn die Browserdaten gelöscht werden, sind alle Profile weg.",
+    "Jedes Profil hat eigene Einstellungen und Fortschritte. Wer diesen Browser nutzt, kann das Profil wechseln. Beim Löschen der Websitedaten gehen alle Profile verloren.",
   profileInUse: "Tippt gerade",
   switchProfile: "Wechseln",
   renameProfile: "Zum Umbenennen klicken",
@@ -283,7 +350,7 @@ const de: ShellStrings = {
   removeProfile: "Löschen",
   confirmRemoveProfile:
     "Das Profil {name} mit allen Einstellungen und allem Fortschritt löschen? Das lässt sich nicht rückgängig machen.",
-  newProfileName: "Name eines neuen Profils",
+  newProfileName: "Name",
   addProfile: "Profil hinzufügen",
   scratchPad: "Notizblock",
   scratchEmpty:
@@ -353,7 +420,145 @@ const de: ShellStrings = {
   typeAgain: "Noch einmal tippen",
 };
 
-const table: Readonly<Record<LocaleId, ShellStrings>> = { en, de };
+const la: ShellStrings = {
+  help: "Auxilium",
+  about: "De Copytype",
+  profile: "Persona",
+  theme: "Species",
+  statistics: "Progressus",
+  preferences: "Praeferentiae",
+  batchSize: "Chartae per lectionem",
+  batchProgress: "Charta {current}/{total}",
+  batchHint:
+    "Quisque versus, stropha vel paragraphus pro una charta numeratur. Carmen integrum, quotcumque strophas habet, semper unam lectionem efficit.",
+  batchDone: "Lectio finita",
+  typedWords: "Verba scripta",
+  errorRate: "Ratio errorum",
+  finishPassage: "Chartam absolve sine eventu servando",
+  today: "Hodie",
+  allTime: "Ab initio",
+  practiceTime: "Tempus scribendi",
+  daysPracticed: "Dies quibus scripsisti",
+  passages: "Loci",
+  week: "Septem dies proximi",
+  emptyStats:
+    "Cum primum locum descripseris, hic videbis quam diu et quam accurate scripseris.",
+  chooseText: "Scriptum elige",
+  nothingTypeable: "Nihil hic est quod hac claviatura scribere possis.",
+  removeText: "Amove",
+  copyText: "Exscribe",
+  copiedText: "Exscriptum est: {name}. Ubivis insere ut in tabella aperiatur.",
+  copyFailed:
+    "Exscribere non licet: navigatrum aditum ad memoriam temporariam negavit.",
+  practiceAgain: "Iterum exerce te",
+  textDone: "Totum opus descripsisti.",
+  passage: "Locus",
+  guided: "Exercitationes cum magistro",
+  books: "Bibliotheca",
+  words: "Vocabula usitata",
+  emptyLibrary: "Nulla hic scripta hac lingua exstant.",
+  libraryIntro: "Libri, carmina, cantica. Elige quod describas.",
+  libraryLocation: "Locus in bibliotheca",
+  allTexts: "Omnia scripta",
+  searchLibrary: "Quaere in bibliotheca ex titulo, auctore vel collectione…",
+  searchHint: "Titulus, auctor vel collectio…",
+  searchResults: "Quae inventa sunt",
+  noSearchResults:
+    "Nihil inventum est. Alium titulum, auctorem vel collectionem quaere.",
+  continueReading: "Perge legere",
+  resume: "Perge",
+  seeAll: "Omnia vide",
+  chapter: "Ad caput transi…",
+  sourceCode: "Codex fontanus",
+  modification: "Versio mutata operis keybr.com · AGPL-3.0",
+  language: "Lingua",
+  anonymous: "Anonymus",
+  whoIsTyping: "Quis scribit?",
+  manageProfiles: "Personas administra",
+  hello: "Salve, {name}!",
+  switchTo: "Transi ad",
+  pickAvatar: "Imaginem elige",
+  defaultProfileName: "Hospes",
+  profilesNote:
+    "Sua cuique personae sunt optiones et progressus. Quivis hoc navigatro utens personam mutare potest. Si data huius situs deles, omnes personae delentur.",
+  profileInUse: "Nunc scribit",
+  switchProfile: "Muta",
+  renameProfile: "Preme ut nomen mutes",
+  saveName: "Serva",
+  cancel: "Omitte",
+  removeProfile: "Dele",
+  confirmRemoveProfile:
+    "Visne personam {name} cum omnibus optionibus et progressu delere? Quod deleveris restitui non potest.",
+  newProfileName: "Nomen",
+  addProfile: "Personam adde",
+  scratchPad: "Tabella",
+  scratchEmpty: "Scriptum ubivis insere ut hic singulas paragraphos describas.",
+  saveToLibrary: "In bibliotheca serva",
+  back: "Redi",
+  backToLibrary: "Ad bibliothecam redi",
+  textName: "Titulus scripti",
+  savedToLibrary: "Inter scripta tua servatum est.",
+  customShelf: "Scripta mea",
+  customShelfNote:
+    "Scripta tua huic soli personae in hoc navigatro servantur. Si data navigatri deles, haec quoque delentur.",
+  noCustomTexts:
+    "Nondum habes scripta. Ex fasciculo vel nexu importa aut scriptum ubivis insere.",
+  importTexts: "Importa…",
+  importFile: "Ex fasciculo",
+  importLink: "Ex nexu",
+  linkPlaceholder:
+    "https://gist.github.com/… vel fasciculus aut scrinium in GitHub",
+  importAction: "Importa",
+  importing: "Importatur…",
+  imported: "Numerus scriptorum additorum: {count}.",
+  updated: "{name} iam renovatum est.",
+  importBlocked:
+    "Hic situs aliis sitibus fasciculos suos legere non permittit. Fasciculum depone et ex computatro tuo importa.",
+  importFailed: "Importari non potuit: {message}",
+  formatHelp: "Forma scripti",
+  formatHelpText:
+    "Textus simplex vel Markdown (.md, .txt). Linea a signo # incipiens caput novum indicat. Linea vacua paragraphos separat. Longae paragraphi post sententias dividuntur. Titulum inter duas lineas --- initio ponere potes. Nexus ad fasciculum, scrinium in GitHub, gist vel paginam GitHub Pages ducere potest.",
+  updateText: "Renova",
+  confirmDeleteText: "Visne {name} e scriptis tuis delere?",
+  greeting:
+    "Salve! Ut incipias, scriptum tuum insere aut librum e bibliotheca elige.",
+  home: "Copytype",
+  menu: "Index",
+  homePage: "Initium",
+  myTexts: "Scripta mea",
+  design: "Species",
+  training: "Exercitatio",
+  favorites: "Dilecta",
+  favoritesHint:
+    "Stella nota librum, collectionem vel fontem locorum fortuitorum ut hic appareat.",
+  addFavorite: "Inter dilecta adde",
+  removeFavorite: "E dilectis amove",
+  folder: "Collectio",
+  pasteOrImport: "Scriptum ubivis insere aut fasciculum importa",
+  continueLabel: "Perge",
+  library: "Bibliotheca",
+  browseLibrary: "Bibliothecam explora",
+  randomSource: "Locus sorte lectus",
+  previousPassage: "Prior",
+  nextPassage: "Proximus",
+  suggestions: "Commendata",
+  pasted: "insertum",
+  continueAt: "perge a loco {place}",
+  randomDhammapada: "Versus e Dhammapada sorte lectus",
+  randomPsalm: "Psalmus sorte lectus",
+  randomGoethe: "Carmen Goethii sorte lectum",
+  wellDone: "Euge!",
+  time: "Tempus",
+  speed: "Celeritas",
+  accuracy: "Accuratio",
+  wpm: "{n} verba per minutum",
+  seconds: "{n} secunda",
+  scrollToLibrary: "Infra bibliothecam invenies",
+  scrollCue: "Infra invenies quae describas",
+  typeAgain: "Iterum describe",
+};
+
+const table: Readonly<Record<LocaleId, ShellStrings>> = { en, de, la };
 
 /** Returns the shell texts for the locale, falling back to English. */
 export function getShellStrings(locale: LocaleId): ShellStrings {
