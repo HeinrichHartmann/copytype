@@ -2,12 +2,14 @@ name: Deploy to copytype.heinrichhartmann.com
 
 # Fork-only workflow (not in upstream). Builds the static site and uploads it
 # to the private S3 bucket behind https://copytype.heinrichhartmann.com. AWS access
-# is by GitHub OIDC (no stored keys); the role trusts only this repository's
-# `main` branch. Provisioned by Cloud Admin, see docs/fork.md.
+# is by GitHub OIDC (no stored keys); the role trusts this repository's
+# branches. Provisioned by Cloud Admin, see docs/fork.md.
+# Layout (same as the Planets repo): main -> s3://BUCKET/main/ (served at /),
+# other branches -> s3://BUCKET/branch/<slug>/ (served at /branch/<slug>/).
 
 on:
   push:
-    branches: [main]
+  delete:
   workflow_dispatch:
 
 permissions:
@@ -15,8 +17,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: deploy
-  cancel-in-progress: false
+  group: deploy-${{ github.event_name == 'delete' && github.event.ref || github.ref_name }}
+  cancel-in-progress: true
 
 env:
   BUCKET: copytype.heinrichhartmann.com
@@ -24,9 +26,19 @@ env:
 
 jobs:
   deploy:
+    if: github.event_name != 'delete'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+      - name: Target folder
+        run: |
+          if [ "$GITHUB_REF_NAME" = main ]; then
+            echo "DEST=main/" >> "$GITHUB_ENV"
+          else
+            slug=$(printf '%s' "$GITHUB_REF_NAME" | tr 'A-Z' 'a-z' | sed 's/[^a-z0-9-]/-/g')
+            echo "DEST=branch/$slug/" >> "$GITHUB_ENV"
+            echo "URL: https://$BUCKET/branch/$slug/" >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: actions/setup-node@v5
         with:
           node-version: "26.x"
@@ -47,9 +59,25 @@ jobs:
       # rejects for the *.data model files, so their type is set explicitly.
       - name: Upload
         run: |
-          aws s3 sync "$OUT" "s3://$BUCKET" --delete --exclude "*.data" --exclude "*.html" --cache-control "public,max-age=31536000,immutable"
-          aws s3 sync "$OUT" "s3://$BUCKET" --exclude "*" --include "*.html" --cache-control "no-cache"
-          aws s3 cp "$OUT" "s3://$BUCKET" --recursive --exclude "*" --include "*.data" --content-type application/octet-stream --cache-control "public,max-age=31536000,immutable"
+          aws s3 sync "$OUT" "s3://$BUCKET/$DEST" --delete --exclude "*.data" --exclude "*.html" --cache-control "public,max-age=31536000,immutable"
+          aws s3 sync "$OUT" "s3://$BUCKET/$DEST" --exclude "*" --include "*.html" --cache-control "no-cache"
+          aws s3 cp "$OUT" "s3://$BUCKET/$DEST" --recursive --exclude "*" --include "*.data" --content-type application/octet-stream --cache-control "public,max-age=31536000,immutable"
       - name: Invalidate CloudFront
         if: ${{ vars.CLOUDFRONT_DISTRIBUTION_ID != '' }}
         run: aws cloudfront create-invalidation --distribution-id "${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}" --paths "/*"
+
+  cleanup:
+    # Runs from the default branch when a branch is deleted.
+    if: github.event_name == 'delete' && github.event.ref_type == 'branch' && github.event.ref != 'main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: aws-actions/configure-aws-credentials@v5
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: eu-central-1
+      - name: Remove preview
+        env:
+          REF: ${{ github.event.ref }}
+        run: |
+          slug=$(printf '%s' "$REF" | tr 'A-Z' 'a-z' | sed 's/[^a-z0-9-]/-/g')
+          aws s3 rm "s3://$BUCKET/branch/$slug/" --recursive

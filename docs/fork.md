@@ -454,13 +454,19 @@ Then review the copied components as described above.
 
 `.github/workflows/deploy.yml` builds the static site and uploads it to the
 private S3 bucket `copytype.heinrichhartmann.com` (CloudFront in front, HTTPS,
-`X-Robots-Tag: noindex`). It runs on every push to `main` and on manual
-dispatch (`gh workflow run deploy`). AWS access is by GitHub OIDC with no
-stored keys: the deploy role trusts only this repository's `main` branch. The
-infrastructure is owned by Cloud Admin (Crew), not by this repository. The
-repository variables `AWS_DEPLOY_ROLE_ARN` (role ARN, not a secret) and
-`CLOUDFRONT_DISTRIBUTION_ID` configure it. `main` is the default branch; the
-GitHub Pages workflow also runs on `main`.
+`X-Robots-Tag: noindex`). It runs on every push, on branch deletion and on
+manual dispatch (`gh workflow run deploy`). The layout is the one of the
+Planets repository: `main` goes to `main/` in the bucket and is served at `/`;
+every other branch goes to `branch/<slug>/` and is served at
+`/branch/<slug>/` (slug: lower case, other characters replaced by `-`).
+Deleting a branch removes its preview. AWS access is by GitHub OIDC with no
+stored keys: the deploy role must trust this repository's branches, not only
+`main`. The infrastructure (CloudFront origin path `/main`, the
+`/branch/*` mapping, the role trust) is owned by Cloud Admin (Crew), not by
+this repository; until it is changed, pushes to `main` land in `main/` and
+are not visible at `/`. The repository variables `AWS_DEPLOY_ROLE_ARN` (role
+ARN, not a secret) and `CLOUDFRONT_DISTRIBUTION_ID` configure it. `main` is
+the default branch; the GitHub Pages workflow also runs on `main`.
 
 ## Home below the fold, theme and language in the profile menu
 
