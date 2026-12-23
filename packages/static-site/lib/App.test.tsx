@@ -114,7 +114,9 @@ test("fragment selects the page", async () => {
   const r = render(
     <App pages={pages} buildInfo={buildInfo} initial={() => "en"} />,
   );
-  await waitFor(() => isNotNull(r.queryByText("help-page")));
+  await r.findByRole("heading", { name: "Choose a text" });
+  await userEvent.click(r.getByRole("link", { name: "Touch typing guide" }));
+  await r.findByText("help-page");
   r.unmount();
 });
 
@@ -193,7 +195,12 @@ test("Home greets with a typeable text, favorites, suggestions and the library",
   isNotNull(r.getByRole("heading", { name: "Suggestions" }));
   isNotNull(r.getByRole("button", { name: /^A random Psalm/ }));
   isNotNull(await r.findByRole("heading", { name: "Library", level: 2 }));
-  isNotNull(r.getByRole("combobox", { name: "Theme" }));
+  isNull(r.queryByRole("combobox", { name: "Theme" }));
+  await userEvent.click(r.getByRole("link", { name: "Profile: Default" }));
+  await userEvent.click(await r.findByRole("radio", { name: "Walnut" }));
+  equal(localStorage.getItem("copytype:palette"), "Walnut");
+  await userEvent.click(r.getByRole("link", { name: "Detailed statistics" }));
+  await r.findByText("profile-page");
 });
 
 test("pasting anywhere saves the text to My texts and types it", async () => {
@@ -587,7 +594,6 @@ test("the legacy shell stays mounted across training routes and each screen has 
   for (const [link, title] of [
     ["Common words", "Common words"],
     ["Guided lessons", "Guided lessons"],
-    ["Help", "Help"],
     ["Layouts", "Layouts"],
   ]) {
     await go(r, link);
@@ -605,7 +611,7 @@ test("the legacy shell offers the Typewriter font to a new profile and respects 
       document.cookie = `${name.trim()}=; max-age=0`;
   };
   clear();
-  window.location.hash = "#/help";
+  window.location.hash = "#/help/typing";
   let r = render(<App pages={pages} initial={() => "en"} />);
   await waitFor(() => equal(document.cookie.includes("typewriter"), true));
   // The real typewriter face is offered in a dialog with a sample, again on

@@ -1,5 +1,4 @@
 import { ScreenFrame, usePageData } from "@keybr/pages-shared";
-import { Button, Field, FieldList, TextField } from "@keybr/widget";
 import { useEffect, useState } from "react";
 import {
   addProfile,
@@ -58,9 +57,11 @@ export default function ProfilesPage(props: {
  */
 export function ProfileList({
   reload = reloadHere,
+  onChange,
   confirm = (message: string) => window.confirm(message),
 }: {
   readonly reload?: () => void;
+  readonly onChange?: (registry: Registry) => void;
   readonly confirm?: (message: string) => boolean;
 }) {
   const strings = getShellStrings(usePageData().locale);
@@ -76,6 +77,7 @@ export function ProfileList({
       writeRegistry(raw.local, next);
     }
     setRegistry(next);
+    onChange?.(next);
   };
 
   const switchTo = (id: string) => {
@@ -174,16 +176,22 @@ export function ProfileList({
                 {current ? (
                   <span className={styles.current}>{strings.profileInUse}</span>
                 ) : (
-                  <Button
-                    label={strings.switchProfile}
+                  <button
+                    className={styles.action}
+                    type="button"
                     onClick={() => switchTo(profile.id)}
-                  />
+                  >
+                    {strings.switchProfile}
+                  </button>
                 )}
                 {canRemoveProfile(registry, profile.id) && (
-                  <Button
-                    label={strings.removeProfile}
+                  <button
+                    className={styles.action}
+                    type="button"
                     onClick={() => void remove(profile)}
-                  />
+                  >
+                    {strings.removeProfile}
+                  </button>
                 )}
               </div>
               {picking === profile.id && (
@@ -209,29 +217,26 @@ export function ProfileList({
         })}
       </ul>
       <form
+        className={styles.row}
         onSubmit={(event) => {
           event.preventDefault();
           add();
         }}
       >
-        <FieldList>
-          <Field>
-            <TextField
-              size={16}
-              value={newName}
-              placeholder={strings.newProfileName}
-              title={strings.newProfileName}
-              onChange={setNewName}
-            />
-          </Field>
-          <Field>
-            <Button
-              label={strings.addProfile}
-              onClick={add}
-              disabled={cleanName(newName) === ""}
-            />
-          </Field>
-        </FieldList>
+        <input
+          className={styles.newName}
+          value={newName}
+          placeholder={strings.newProfileName}
+          aria-label={strings.newProfileName}
+          onChange={(event) => setNewName(event.currentTarget.value)}
+        />
+        <button
+          type="submit"
+          className={styles.action}
+          disabled={cleanName(newName) === ""}
+        >
+          {strings.addProfile}
+        </button>
       </form>
       <p className={styles.note}>{strings.profilesNote}</p>
     </section>

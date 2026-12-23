@@ -67,7 +67,8 @@ for (const [colorScheme, palette] of [
       test.use({ colorScheme, viewport });
       test("first visit and shelves", async ({ page }) => {
         await openHome(page);
-        await expect(page.getByRole("combobox", { name: "Theme" })).toHaveValue(
+        await expect(page.locator(".wu-desk").first()).toHaveAttribute(
+          "data-palette",
           palette,
         );
         if (palette === "Linen" && viewport.width === 1280) {
@@ -81,10 +82,12 @@ for (const [colorScheme, palette] of [
 
 test("a chosen theme survives reload", async ({ page }) => {
   await page.goto("/");
-  const theme = page.getByRole("combobox", { name: "Theme" });
-  await theme.selectOption("Midnight");
+  await page.getByRole("link", { name: "Profile: Default" }).click();
+  const theme = page.getByRole("radio", { name: "Midnight" });
+  await theme.check();
   await page.reload();
-  await expect(theme).toHaveValue("Midnight");
+  await expect(theme).toBeChecked();
+  await page.getByRole("link", { name: "Help" }).click();
   await expect(page.locator("[data-palette]")).toHaveAttribute(
     "data-palette",
     "Midnight",

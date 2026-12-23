@@ -26,7 +26,8 @@
     }
 
     input {
-      inline-size: min(100%, 22rem);
+      box-sizing: border-box;
+      inline-size: min(100%, 34ch);
       padding: 8px;
       border: none;
       border-block-end: var(--separator-border);
@@ -43,7 +44,7 @@
 
   h1 {
     margin: 0;
-    font: 40px/1.2 var(--wu-face);
+    font: var(--wu-page-title);
   }
 
   a {
@@ -61,7 +62,7 @@
   }
 
   #custom-shelf {
-    font: 24px/1.2 var(--wu-face);
+    font: 24px/1.2 var(--wu-print);
     scroll-margin-block-start: 72px;
   }
 
@@ -85,7 +86,7 @@
   border: none;
   color: var(--wu-desk-accent);
   background: transparent;
-  font: 18px/1.4 var(--wu-face);
+  font: 500 16px/1.4 var(--wu-ui);
   cursor: pointer;
 }
 
@@ -152,9 +153,7 @@
   border: none;
   color: inherit;
   background: none;
-  font:
-    20px/1.2 Georgia,
-    serif;
+  font: 20px/1.2 var(--wu-print);
   text-align: center;
   text-decoration: none;
   text-wrap: balance;
@@ -238,9 +237,7 @@
       inline-size: 100%;
       padding-block: 55%;
       border-block: 1px solid #eaca8499;
-      font:
-        11cqi Georgia,
-        serif;
+      font: 11cqi var(--wu-print);
     }
 
     &:nth-child(2) {
@@ -269,7 +266,7 @@
   padding: 9%;
 
   strong {
-    font: 8cqi/1.35 var(--wu-face);
+    font: 9cqi/1.25 var(--wu-print);
   }
   svg {
     inline-size: 14cqi;
@@ -321,9 +318,7 @@
   }
 
   strong {
-    font:
-      8.5cqi/1.15 Georgia,
-      serif;
+    font: 8.5cqi/1.15 var(--wu-print);
     text-wrap: balance;
     overflow-wrap: anywhere;
   }

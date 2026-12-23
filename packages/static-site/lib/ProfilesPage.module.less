@@ -9,9 +9,7 @@
 }
 
 .note {
-  max-inline-size: 40rem;
   margin: 0;
-  opacity: 0.7;
   font-size: 0.9em;
 }
 
@@ -35,20 +33,20 @@
 .row {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
+  gap: 10px;
   align-items: center;
 }
 
 .avatar {
   display: grid;
   place-items: center;
-  inline-size: 2.2rem;
-  block-size: 2.2rem;
+  inline-size: 38px;
+  block-size: 38px;
   padding: 0;
   border: 2px solid transparent;
   border-radius: 50%;
   background: color-mix(in srgb, var(--text-color) 8%, transparent);
-  font-size: 1.3rem;
+  font-size: 21px;
   line-height: 1;
   cursor: pointer;
 }
@@ -83,11 +81,38 @@
   border-color: color-mix(in srgb, var(--text-color) 40%, transparent);
 }
 
+.action,
+.newName,
 .rename {
-  min-inline-size: 10rem;
-  padding: 0.2rem 0.3rem;
+  box-sizing: border-box;
+  max-inline-size: 100%;
+  padding: 7px 12px;
+  border: 1px solid color-mix(in srgb, currentColor 40%, transparent);
+  color: inherit;
+  background: transparent;
   font: inherit;
-  font-weight: bold;
+}
+
+.newName {
+  inline-size: 25ch;
+
+  &::placeholder {
+    color: var(--wu-muted);
+  }
+}
+
+.action {
+  color: var(--wu-ribbon);
+  cursor: pointer;
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+
+  &:enabled:hover {
+    background: color-mix(in srgb, currentColor 8%, transparent);
+  }
 }
 
 .current {

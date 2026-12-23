@@ -3,18 +3,25 @@ import "./next.less";
 import { Pages, usePageData } from "@keybr/pages-shared";
 import * as charsStyles from "@keybr/textinput-ui/lib/chars.module.less";
 import * as textLinesStyles from "@keybr/textinput-ui/lib/TextLines.module.less";
-import { type ReactNode } from "react";
+import { createContext, type ReactNode, useState } from "react";
 import { useIntl } from "react-intl";
 import { Link, NavLink } from "react-router";
-import { Desk, palettes } from "writing-ui";
+import { Desk } from "writing-ui";
 import { TypingFontContext, useTypingFont } from "../FontMenu.tsx";
 import { LanguageSelector } from "../LanguageSelector.tsx";
 import { HorizontalLogo } from "../MonkLogo.tsx";
+import {
+  profileAvatar,
+  rawStorage,
+  readRegistry,
+  type Registry,
+} from "../profiles.ts";
+import { profileName } from "../ProfilesPage.tsx";
 import { getShellStrings } from "../strings.ts";
 import { usePalette } from "./palette.ts";
 
 const typingFace = `.${textLinesStyles.root}, [data-typing-band] {
-  font-family: "Special Elite", "Courier New", monospace !important;
+  font-family: var(--wu-face) !important;
   font-style: normal !important;
   font-weight: 400 !important;
 }
@@ -25,14 +32,19 @@ const typingFace = `.${textLinesStyles.root}, [data-typing-band] {
   box-shadow: 0 0 0 0.06em var(--wu-ribbon);
 }`;
 
-/**
- * The desk of the new look: a strip on top for the places, a strip below for
- * the desk itself (palette and language), and the view between them. Nothing
- * here knows how a view works; every view only brings its card or shelves.
- */
+export const DeskSettings = createContext<{
+  theme: ReturnType<typeof usePalette>;
+  updateProfiles: (registry: Registry) => void;
+} | null>(null);
+
 export function NewShell({ children }: { readonly children: ReactNode }) {
-  const [palette, choose] = usePalette();
+  const theme = usePalette();
+  const [registry, updateProfiles] = useState(() =>
+    readRegistry(rawStorage().local),
+  );
+  const current = registry.profiles.find(({ id }) => id === registry.current);
   const strings = getShellStrings(usePageData().locale);
+  const name = profileName(current, strings);
   const fonts = useTypingFont({ allowRemote: false });
   const { formatMessage } = useIntl();
   const link = (to: string, label: string) => (
@@ -41,7 +53,7 @@ export function NewShell({ children }: { readonly children: ReactNode }) {
     </NavLink>
   );
   return (
-    <Desk palette={palette}>
+    <Desk palette={theme[0]}>
       <header className="nx-mast wu-inlay">
         <Link className="nx-logo" to="/" aria-label={strings.home}>
           <HorizontalLogo />
@@ -49,34 +61,27 @@ export function NewShell({ children }: { readonly children: ReactNode }) {
         <nav className="nx-nav" aria-label={strings.menu}>
           {link("/", strings.homePage)}
           {link("/books/pick", strings.books)}
-          {link(Pages.profile.path, formatMessage(Pages.profile.link.label))}
           {link(Pages.help.path, formatMessage(Pages.help.link.label))}
         </nav>
-        <span />
+        <NavLink
+          to={Pages.profile.path}
+          className="nx-link nx-person"
+          aria-label={`${formatMessage(Pages.profile.link.label)}: ${name}`}
+        >
+          <span aria-hidden="true">{profileAvatar(current)}</span>
+          <span className="nx-name">{name}</span>
+        </NavLink>
       </header>
       <main className="nx-main">
         <TypingFontContext.Provider value={fonts}>
-          {children}
+          <DeskSettings.Provider value={{ theme, updateProfiles }}>
+            {children}
+          </DeskSettings.Provider>
         </TypingFontContext.Provider>
       </main>
       {/* The typing text is always the bundled typewriter face. */}
       <style>{typingFace}</style>
       <footer className="nx-folio wu-inlay">
-        <label>
-          Theme /{" "}
-          <select
-            aria-label="Theme"
-            value={palette}
-            onChange={(event) =>
-              choose(palettes[event.currentTarget.selectedIndex])
-            }
-          >
-            {palettes.map((name) => (
-              <option key={name}>{name}</option>
-            ))}
-          </select>
-        </label>
-        <span />
         <span className="nx-language">
           <LanguageSelector />
         </span>

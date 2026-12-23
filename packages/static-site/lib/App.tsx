@@ -8,7 +8,6 @@ import {
   type PageInfo,
   Pages,
   Root,
-  ScreenPrefaceContext,
 } from "@keybr/pages-shared";
 import { PracticeHistory } from "@keybr/result-loader";
 import { SettingsLoader } from "@keybr/settings-loader";
@@ -35,12 +34,12 @@ import {
   storeLocale,
 } from "./locale.ts";
 import { LocaleControlContext } from "./LocaleContext.tsx";
+import { DeskHelp, DeskProfile } from "./next/DeskPages.tsx";
 import { NewHome } from "./next/NewHome.tsx";
 import { NewShell } from "./next/NewShell.tsx";
 import { WritingSettings } from "./next/WritingSettings.tsx";
 import { lazyPages, type PageComponents } from "./pages/index.ts";
 import { PracticeContent, practicePath } from "./PracticeContent.tsx";
-import { ProfileList } from "./ProfilesPage.tsx";
 import { CustomTextRoute, PasteAnywhere, ScratchPage } from "./ScratchPage.tsx";
 import { SessionMatching } from "./SessionMatching.tsx";
 import {
@@ -125,9 +124,6 @@ function safeLocalStorage(): Storage | null {
   }
 }
 
-/**
- * Home and the reader opened from its shelves share the new desk.
- */
 function Frame({
   buildInfo,
   newProfile,
@@ -139,6 +135,8 @@ function Frame({
 }) {
   const { pathname } = useLocation();
   return pathname === "/" ||
+    pathname === Pages.profile.path ||
+    pathname === Pages.help.path ||
     pathname === readerPath ||
     pathname === "/books/pick" ||
     pathname.startsWith("/books/pick/") ? (
@@ -257,12 +255,11 @@ function PageRoutes({
           />
           <Route
             path={Pages.profile.path}
-            element={route(
-              Pages.profile,
-              <ScreenPrefaceContext.Provider value={<ProfileList />}>
-                <pages.profile />
-              </ScreenPrefaceContext.Provider>,
-            )}
+            element={route(Pages.profile, <DeskProfile />)}
+          />
+          <Route
+            path="/statistics"
+            element={route(Pages.profile, <pages.profile />)}
           />
           <Route
             path={Pages.typingTest.path}
@@ -270,6 +267,10 @@ function PageRoutes({
           />
           <Route
             path={Pages.help.path}
+            element={route(Pages.help, <DeskHelp />)}
+          />
+          <Route
+            path="/help/typing"
             element={route(Pages.help, <pages.help />)}
           />
           <Route
