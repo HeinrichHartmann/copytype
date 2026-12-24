@@ -32,3 +32,12 @@ deploy.sh
 
 # Library sources are downloaded by `make fetch`
 library/sources/
+.cl9/local/
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*
+.cl9/

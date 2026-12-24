@@ -138,3 +138,5 @@ similar content packages — see `docs/custom_language.md` for adding a new lang
   `react-hooks` ruleset.
 - Pre-commit (`husky` + `lint-staged`) runs `prettier --write` + `eslint --fix` on staged
   `js/ts/tsx`, and `prettier --write` + `stylelint --fix` on staged `less/css`.
+
+This project is managed via cl9 (agentic workflow federation); for details see @.cl9/AGENTS.md
