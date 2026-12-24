@@ -465,8 +465,11 @@ stored keys: the deploy role must trust this repository's branches, not only
 `/branch/*` mapping, the role trust) is owned by Cloud Admin (Crew), not by
 this repository; until it is changed, pushes to `main` land in `main/` and
 are not visible at `/`. The repository variables `AWS_DEPLOY_ROLE_ARN` (role
-ARN, not a secret) and `CLOUDFRONT_DISTRIBUTION_ID` configure it. `main` is
-the default branch; the GitHub Pages workflow also runs on `main`.
+ARN, not a secret) and `CLOUDFRONT_DISTRIBUTION_ID` are required. The deploy
+role needs `cloudfront:CreateInvalidation` and `cloudfront:GetInvalidation`.
+Deployments publish hashed assets before HTML, then wait for CloudFront
+invalidation to complete. Preview invalidations cover only that branch.
+`main` is the default branch; the GitHub Pages workflow also runs on `main`.
 
 ## Home below the fold, theme and language in the profile menu
 
