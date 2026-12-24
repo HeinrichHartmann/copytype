@@ -1,17 +1,19 @@
 import { useCommands } from "@keybr/commands";
+import { type Book } from "@keybr/content";
 import { type PassageRegions } from "@keybr/page-practice";
 import { useIntl } from "react-intl";
 import { Card } from "writing-ui";
 import { finishCard } from "../card-transition.tsx";
-import { MonkMark } from "../MonkLogo.tsx";
 import { getShellStrings } from "../strings.ts";
+import { Imprint } from "./Imprint.tsx";
 
 export function WritingCard({
   progress: { completedCards, batchSize, label },
   passageProgress,
-  title,
+  book,
+  jump,
   input,
-  reference,
+  position,
   actions,
   previous,
   next,
@@ -21,7 +23,8 @@ export function WritingCard({
   finish,
 }: PassageRegions & {
   progress: { completedCards: number; batchSize: number; label: string };
-  title: string;
+  book: Book;
+  jump: (index: number) => void;
   random: () => void;
   finish: (end: boolean) => void;
 }) {
@@ -43,11 +46,7 @@ export function WritingCard({
     <div className="nx-reader">
       <Card>
         {input}
-        <h1 className="nx-imprint">
-          <MonkMark size={36} />
-          <strong>{title}</strong>
-          <span>{reference}</span>
-        </h1>
+        <Imprint book={book} position={position} jump={jump} />
         <span
           className="nx-batch-progress"
           role="progressbar"

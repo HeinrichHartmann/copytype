@@ -31,7 +31,7 @@ test("a returning visitor in dark mode", async ({ page }) => {
     .getByRole("button", { name: /The Dhammapada/ })
     .first()
     .click();
-  await expect(page.getByText(/Verse \d+ \/ 423/)).toBeVisible();
+  await expect(page.getByRole("button", { name: /^Verse \d+$/ })).toBeVisible();
   await step(
     page,
     "continue-book",

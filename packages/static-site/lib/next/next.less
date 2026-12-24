@@ -435,12 +435,20 @@ body {
   }
 }
 
+.nx-address {
+  position: relative;
+  margin-inline: calc(var(--imprint-inset) - var(--reader-inset));
+
+  h1.nx-imprint {
+    margin: 0;
+  }
+}
+
 .nx-imprint {
   display: flex;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 2px 16px;
   align-items: center;
-  margin: 0;
-  margin-inline: calc(var(--imprint-inset) - var(--reader-inset));
   padding-inline-end: 40px;
   color: var(--wu-muted);
   font: var(--wu-imprint);
@@ -448,8 +456,98 @@ body {
   font-variant-caps: all-small-caps;
 
   strong {
+    flex: 0 1 auto;
+    max-inline-size: 100%;
     color: var(--wu-ink);
     font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+
+  button {
+    display: inline-flex;
+    gap: 9px;
+    align-items: center;
+    min-block-size: 32px;
+    padding: 0;
+    border: none;
+    color: inherit;
+    background: none;
+    font: inherit;
+    letter-spacing: inherit;
+    cursor: pointer;
+
+    &:hover,
+    &[aria-expanded="true"] {
+      color: var(--wu-ribbon);
+    }
+  }
+}
+
+.nx-slip.wu-paper {
+  position: absolute;
+  inset-block-end: calc(100% + 10px);
+  z-index: 2;
+  inline-size: min(360px, 100%);
+  max-block-size: 420px;
+  padding: 14px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: color-mix(in srgb, var(--wu-muted) 65%, transparent)
+    transparent;
+  scrollbar-width: thin;
+  filter: drop-shadow(0 6px 12px #0002);
+  font: 16px/1.3 var(--wu-ui);
+  font-variant-numeric: tabular-nums;
+  -webkit-text-stroke: 0;
+}
+
+.nx-slip {
+  button {
+    min-block-size: 36px;
+    padding: 6px;
+    border: none;
+    color: inherit;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+      outline: 1px solid var(--wu-ribbon);
+      outline-offset: -1px;
+    }
+
+    &[aria-current="true"] {
+      color: var(--wu-paper);
+      background: var(--wu-ribbon);
+    }
+  }
+}
+
+.nx-slip-title {
+  margin: 0 6px 10px;
+  padding-block-end: 10px;
+  border-block-end: var(--separator-border);
+  color: var(--wu-muted);
+  font: var(--wu-label);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.nx-numbers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(68px, 1fr));
+  gap: 3px;
+}
+
+.nx-contents {
+  display: grid;
+  font: 17px/1.3 var(--wu-print);
+
+  button {
+    display: grid;
+    grid-template-columns: 2.2em 1fr;
+    text-align: start;
   }
 }
 

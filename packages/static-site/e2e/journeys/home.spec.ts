@@ -150,7 +150,7 @@ test("type the greeting, open a suggested text and return Home", async ({
     .click();
   await expect(page).toHaveURL(/#\/books\/read\?book=en-dhammapada/);
   const imprint = page.getByRole("heading", { name: /The Dhammapada/ });
-  await expect(imprint).toContainText(/Verse \d+ \/ 423/);
+  await expect(imprint).toContainText(/Verse \d+/);
   const verse = page.locator("[data-poem-page] [dir]");
   await expect(verse.first()).toHaveCSS("font-family", /^"Special Elite"/);
   await expect(page.getByRole("dialog")).toHaveCount(0);

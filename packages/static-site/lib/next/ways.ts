@@ -61,7 +61,7 @@ export function useCatalog() {
         book.isPoem || (category === "songs" && entry.chapters.length <= 1)
           ? "page"
           : "book",
-      run: () => open(book, book.isPoem ? 0 : undefined),
+      run: () => open(book, 0),
     };
   };
   const folderWay = (id: string): Way => ({

@@ -398,7 +398,6 @@ function PracticeLayout({
         state.lesson instanceof BooksLesson &&
         state.lesson.currentPassage?.isLast === true,
       input: textInput,
-      reference: <PassageCaption {...readingPosition} />,
       actions: frame.passageAction?.(readingPosition),
       previous,
       next,

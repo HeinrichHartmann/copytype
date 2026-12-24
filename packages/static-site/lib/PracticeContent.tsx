@@ -193,6 +193,15 @@ export function PracticeContent({
       />
     );
   }
+  const jumpToPassage = (paragraphIndex: number) => {
+    if (!book) return;
+    bookmarks.reset(book, paragraphIndex);
+    if (paragraphIndex === scoped.get(lessonProps.books.paragraphIndex))
+      setChapterJump((n) => n + 1);
+    updateSettings(
+      scoped.set(lessonProps.books.paragraphIndex, paragraphIndex),
+    );
+  };
   return (
     <SettingsContext.Provider
       value={{
@@ -222,21 +231,15 @@ export function PracticeContent({
                   <WritingCard
                     {...regions}
                     progress={progress(regions.position)}
-                    title={book.title}
+                    book={book}
+                    jump={jumpToPassage}
                     random={() => draw("book")}
                     finish={(end) => complete(undefined, "", end)}
                   />
                 )
               : undefined
           }
-          {...readingFrame(book, locale, (paragraphIndex) => {
-            bookmarks.reset(book, paragraphIndex);
-            if (paragraphIndex === scoped.get(lessonProps.books.paragraphIndex))
-              setChapterJump((n) => n + 1);
-            updateSettings(
-              scoped.set(lessonProps.books.paragraphIndex, paragraphIndex),
-            );
-          })}
+          {...readingFrame(book, locale, jumpToPassage)}
         />
       ) : (
         <Practice

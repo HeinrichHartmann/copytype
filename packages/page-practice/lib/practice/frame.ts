@@ -9,7 +9,6 @@ export type PassageRegions = {
   readonly passageProgress: number;
   readonly isLast: boolean;
   readonly input: ReactNode;
-  readonly reference: ReactNode;
   readonly actions: ReactNode;
   readonly previous: (() => void) | null;
   readonly next: () => void;

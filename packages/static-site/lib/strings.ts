@@ -50,6 +50,12 @@ export type ShellStrings = {
   readonly resume: string;
   readonly seeAll: string;
   readonly chapter: string;
+  readonly chapterLabel: string;
+  readonly contents: string;
+  readonly verse: string;
+  readonly verses: string;
+  readonly paragraph: string;
+  readonly stanza: string;
   readonly sourceCode: string;
   readonly modification: string;
   readonly language: string;
@@ -191,6 +197,12 @@ const en: ShellStrings = {
   resume: "Resume",
   seeAll: "See all",
   chapter: "Jump to chapter…",
+  chapterLabel: "Chapter",
+  contents: "Contents",
+  verse: "Verse",
+  verses: "Verses",
+  paragraph: "Paragraph",
+  stanza: "Stanza",
   sourceCode: "Source code",
   modification: "Modified version of keybr.com · AGPL-3.0",
   language: "Language",
@@ -330,6 +342,12 @@ const de: ShellStrings = {
   resume: "Fortsetzen",
   seeAll: "Alle anzeigen",
   chapter: "Zu Kapitel springen…",
+  chapterLabel: "Kapitel",
+  contents: "Inhalt",
+  verse: "Vers",
+  verses: "Verse",
+  paragraph: "Absatz",
+  stanza: "Strophe",
   sourceCode: "Quellcode",
   modification: "Geänderte Version von keybr.com · AGPL-3.0",
   language: "Sprache",
@@ -469,6 +487,12 @@ const la: ShellStrings = {
   resume: "Perge",
   seeAll: "Omnia vide",
   chapter: "Ad caput transi…",
+  chapterLabel: "Caput",
+  contents: "Index",
+  verse: "Versus",
+  verses: "Versus",
+  paragraph: "Paragraphus",
+  stanza: "Stropha",
   sourceCode: "Codex fontanus",
   modification: "Versio mutata operis keybr.com · AGPL-3.0",
   language: "Lingua",
