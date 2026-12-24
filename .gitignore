@@ -41,3 +41,4 @@ library/sources/
 .beads/proxieddb/
 *.gate.lock*
 .cl9/
+.claude/settings.local.json
