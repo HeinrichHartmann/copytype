@@ -13,6 +13,8 @@ const upstream = configs.find(({ name }) => name === "browser");
 const root = upstream.context;
 const dev = (process.env.NODE_ENV || "production") === "development";
 const name = dev ? "[name]" : "[contenthash:16]";
+// Move CSS off URLs previously cached as immutable for a year.
+const stylesheet = dev ? name : `style-${name}`;
 
 const dropped = new Set([
   "ManifestPlugin",
@@ -41,8 +43,8 @@ export default {
       (plugin) => !dropped.has(plugin.constructor.name),
     ),
     new MiniCssExtractPlugin({
-      filename: `assets/${name}.css`,
-      chunkFilename: `assets/${name}.css`,
+      filename: `assets/${stylesheet}.css`,
+      chunkFilename: `assets/${stylesheet}.css`,
       ignoreOrder: true,
     }),
     new webpack.DefinePlugin({

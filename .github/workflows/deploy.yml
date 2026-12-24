@@ -60,7 +60,8 @@ jobs:
       - name: Upload
         run: |
           : "${DISTRIBUTION_ID:?Set CLOUDFRONT_DISTRIBUTION_ID before deploying}"
-          aws s3 sync "$OUT/assets/" "s3://$BUCKET/${DEST}assets/" --exclude "*.data" --cache-control "public,max-age=31536000,immutable"
+          aws s3 sync "$OUT/assets/" "s3://$BUCKET/${DEST}assets/" --exclude "*.data" --exclude "*.css" --cache-control "public,max-age=31536000,immutable"
+          aws s3 cp "$OUT/assets/" "s3://$BUCKET/${DEST}assets/" --recursive --exclude "*" --include "*.css" --content-type text/css --cache-control "no-cache, must-revalidate"
           aws s3 cp "$OUT/assets/" "s3://$BUCKET/${DEST}assets/" --recursive --exclude "*" --include "*.data" --content-type application/octet-stream --cache-control "public,max-age=31536000,immutable"
           aws s3 cp "$OUT" "s3://$BUCKET/$DEST" --recursive --exclude "assets/*" --exclude "*.html" --cache-control "no-cache"
           aws s3 cp "$OUT" "s3://$BUCKET/$DEST" --recursive --exclude "*" --include "*.html" --cache-control "no-cache"

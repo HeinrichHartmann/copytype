@@ -125,6 +125,21 @@ test("a new profile starts with its own statistics", async ({ page }) => {
   await expect(page.getByText(/Your practice time/)).toBeVisible();
 });
 
+test("legacy typewriter themes never add a second sheet to Home", async ({
+  page,
+}) => {
+  await openHome(page);
+  for (const color of ["typewriter", "typewriter-dark"]) {
+    await page
+      .locator("html")
+      .evaluate((html, value) => (html.dataset.color = value), color);
+    await expect(page.locator(".nx-greeting header")).toBeHidden();
+    await expect(
+      page.locator(".nx-greeting section > div:has([data-practice-passage])"),
+    ).toHaveCSS("box-shadow", "none");
+  }
+});
+
 test("type the greeting, open a suggested text and return Home", async ({
   page,
 }) => {

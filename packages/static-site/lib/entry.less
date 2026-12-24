@@ -77,7 +77,7 @@ html[data-color="light"] {
 // greeting. The title and toolbar stay on the desk; the text sits on a
 // postcard-sized sheet with the monk as a small signature in its corner.
 html:is([data-color="typewriter"], [data-color="typewriter-dark"])
-  body:not(:has([data-home])) {
+  body:not(:has([data-home], .nx-home)) {
   &:has(section > header):has([data-practice-passage]) {
     background-color: var(--paper-surround);
     background-image: none;
@@ -240,7 +240,7 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
 
 @media (prefers-reduced-motion: no-preference) {
   html:is([data-color="typewriter"], [data-color="typewriter-dark"])
-    body:not(:has([data-home]))
+    body:not(:has([data-home], .nx-home))
     section[data-entering]:has(> header):has([data-practice-passage]) {
     > div:has([data-practice-passage]),
     > header h1 {
@@ -255,7 +255,7 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
   }
 
   html:is([data-color="typewriter"], [data-color="typewriter-dark"])
-    body:not(:has([data-home]))
+    body:not(:has([data-home], .nx-home))
     [data-ghost][data-leaving]
     section:has(> header):has([data-practice-passage]) {
     > div:has([data-practice-passage]),
@@ -266,7 +266,7 @@ html:is([data-color="typewriter"], [data-color="typewriter-dark"])
 }
 
 html:is([data-color="typewriter"], [data-color="typewriter-dark"])
-  body:not(:has([data-home]))
+  body:not(:has([data-home], .nx-home))
   [data-ghost]
   section:has(> header):has([data-practice-passage]) {
   // Only the card and its imprint: the desk and the controls stay.
