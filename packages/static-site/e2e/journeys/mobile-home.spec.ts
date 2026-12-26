@@ -45,31 +45,39 @@ for (const colorScheme of ["light", "dark"] as const) {
         `[mobile ${tag}] horizontal overflow on Library: ${await overflow()}px`,
       );
 
-      await page.goto("/#/en?book=en-shakespeare-sonnet-18");
-      await expect(page.getByRole("textbox")).toBeVisible();
-      const builtIn = page.getByRole("button", {
-        name: "Use the built-in font",
-      });
-      if (await builtIn.isVisible()) await builtIn.click();
+      // The real practice screen (Lesson.tsx), as opened from the Library.
+      const read = async (query: string) => {
+        await page.setViewportSize({ width: 390, height: 664 });
+        await page.goto(`/#/books/read?${query}`);
+        await expect(page.locator(".wu-card").first()).toBeVisible();
+      };
+      const keyboard = (name: string, caption: string) =>
+        page
+          .setViewportSize({ width: 390, height: 400 })
+          .then(() => step(page, name, caption));
+
+      await read("book=en-shakespeare-sonnet-18&lang=en&verse=1");
       await step(page, `${tag}-practice`, `Practicing a sonnet (${tag}).`);
       console.log(
         `[mobile ${tag}] horizontal overflow on Practice: ${await overflow()}px`,
       );
-
-      // With the on-screen keyboard up only about 400px of the screen are
-      // left: the card shrinks to fit above it.
-      await page.setViewportSize({ width: 390, height: 400 });
-      await step(
-        page,
+      // With the on-screen keyboard up only about 400px of the screen are left.
+      await keyboard(
         `${tag}-practice-keyboard`,
         `The sonnet above the on-screen keyboard (${tag}).`,
       );
 
-      await page.goto("/#/en?book=en-alice-wonderland");
-      await expect(page.getByRole("textbox")).toBeVisible();
-      await step(
-        page,
-        `${tag}-practice-prose`,
+      await read("book=de-psalms&lang=de&chapter=psalm-30&verse=4");
+      await step(page, `${tag}-psalm`, `Psalm 30, verse 4 (${tag}).`);
+      await keyboard(
+        `${tag}-psalm-keyboard`,
+        `Psalm 30 above the on-screen keyboard (${tag}).`,
+      );
+
+      await read("book=en-alice-wonderland&lang=en");
+      await step(page, `${tag}-practice-prose`, `A prose passage (${tag}).`);
+      await keyboard(
+        `${tag}-practice-prose-keyboard`,
         `A prose passage above the on-screen keyboard (${tag}).`,
       );
     });
