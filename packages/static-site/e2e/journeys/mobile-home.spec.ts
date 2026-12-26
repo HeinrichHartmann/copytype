@@ -57,11 +57,23 @@ for (const colorScheme of ["light", "dark"] as const) {
           .then(() => step(page, name, caption));
 
       await read("book=en-shakespeare-sonnet-18&lang=en&verse=1");
-      await step(page, `${tag}-practice`, `Practicing a sonnet (${tag}).`);
+      // The reading view: no caret, no soft keyboard, a Keyboard button.
+      await expect(page.locator(".nx-reader[data-reading]")).toBeVisible();
+      await expect(page.locator(".nx-reader textarea")).toHaveAttribute(
+        "inputmode",
+        "none",
+      );
+      await step(page, `${tag}-practice`, `Reading a sonnet (${tag}).`);
       console.log(
         `[mobile ${tag}] horizontal overflow on Practice: ${await overflow()}px`,
       );
-      // With the on-screen keyboard up only about 400px of the screen are left.
+      // The Keyboard button opens the soft keyboard; with it up only about
+      // 400px of the screen are left.
+      await page.locator(".nx-keyboard").tap();
+      await expect(page.locator(".nx-reader textarea")).toHaveAttribute(
+        "inputmode",
+        "text",
+      );
       await keyboard(
         `${tag}-practice-keyboard`,
         `The sonnet above the on-screen keyboard (${tag}).`,
