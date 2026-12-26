@@ -47,9 +47,30 @@ for (const colorScheme of ["light", "dark"] as const) {
 
       await page.goto("/#/en?book=en-shakespeare-sonnet-18");
       await expect(page.getByRole("textbox")).toBeVisible();
+      const builtIn = page.getByRole("button", {
+        name: "Use the built-in font",
+      });
+      if (await builtIn.isVisible()) await builtIn.click();
       await step(page, `${tag}-practice`, `Practicing a sonnet (${tag}).`);
       console.log(
         `[mobile ${tag}] horizontal overflow on Practice: ${await overflow()}px`,
+      );
+
+      // With the on-screen keyboard up only about 400px of the screen are
+      // left: the card shrinks to fit above it.
+      await page.setViewportSize({ width: 390, height: 400 });
+      await step(
+        page,
+        `${tag}-practice-keyboard`,
+        `The sonnet above the on-screen keyboard (${tag}).`,
+      );
+
+      await page.goto("/#/en?book=en-alice-wonderland");
+      await expect(page.getByRole("textbox")).toBeVisible();
+      await step(
+        page,
+        `${tag}-practice-prose`,
+        `A prose passage above the on-screen keyboard (${tag}).`,
       );
     });
   });
