@@ -31,6 +31,7 @@ export const journeyOrder = [
   "paste-and-type",
   "library-text",
   "leader-menu",
+  "mobile-home",
 ];
 
 const escape = (text) =>

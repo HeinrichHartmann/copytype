@@ -52,6 +52,19 @@ jobs:
           STATIC_SITE_REPOSITORY_URL: ${{ github.server_url }}/${{ github.repository }}
       - name: Check static references
         run: npm run check-static -w @keybr/static-site
+      # Branch previews also carry the phone gallery at /branch/<slug>/gallery/.
+      # A failing gallery never blocks the preview.
+      - name: Phone gallery
+        if: github.ref_name != 'main'
+        continue-on-error: true
+        run: |
+          npx playwright install --with-deps chromium
+          npx playwright test e2e/journeys/mobile-home.spec.ts || failed=--failed
+          node scripts/gallery.js --index-only
+          node scripts/gallery.js --publish build $failed
+        working-directory: packages/static-site
+        env:
+          CI: "true"
       - uses: aws-actions/configure-aws-credentials@v5
         with:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
