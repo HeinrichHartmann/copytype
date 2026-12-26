@@ -55,7 +55,10 @@ export function renderIndex(
     );
   });
   const sections = sorted.map(
-    ({ journey, steps }) => `<section>
+    ({
+      journey,
+      steps,
+    }) => `<section${journey.startsWith("mobile") ? ' class="phone"' : ""}>
 <h2>${escape(journey)}</h2>
 ${steps
   .map(
@@ -77,6 +80,11 @@ figure { margin: 0 0 2rem; }
 figcaption { margin-bottom: .4rem; }
 code { color: #666; margin-left: .5rem; }
 img { max-width: 100%; border: 1px solid #ccc; }
+section.phone { display: flex; flex-wrap: wrap; gap: 1.5rem 1rem; align-items: flex-start; }
+section.phone h2 { flex-basis: 100%; margin: 0; }
+section.phone figure { width: 300px; margin: 0; }
+section.phone figcaption { min-height: 2.8em; font-size: 13px; }
+section.phone figcaption code { display: block; margin: 0; }
 </style>
 <h1>${escape(title)}</h1>
 ${banner ? `<p><b>${escape(banner)}</b></p>\n` : ""}${baselineLink ? '<p><a href="baseline/index.html">Before the redesign</a></p>\n' : ""}${sections.join("\n")}
