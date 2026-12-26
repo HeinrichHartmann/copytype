@@ -1,11 +1,13 @@
 import { useCommands } from "@keybr/commands";
 import { type Book } from "@keybr/content";
 import { type PassageRegions } from "@keybr/page-practice";
+import { useRef } from "react";
 import { useIntl } from "react-intl";
 import { Card } from "writing-ui";
 import { finishCard } from "../card-transition.tsx";
 import { getShellStrings } from "../strings.ts";
 import { Imprint } from "./Imprint.tsx";
+import { usePhoneReading } from "./phone-reading.ts";
 
 export function WritingCard({
   progress: { completedCards, batchSize, label },
@@ -29,6 +31,8 @@ export function WritingCard({
   finish: (end: boolean) => void;
 }) {
   const strings = getShellStrings(useIntl().locale);
+  const reader = useRef<HTMLDivElement>(null);
+  const openKeyboard = usePhoneReading(reader);
   const percent = (100 * (completedCards + passageProgress)) / batchSize;
   useCommands([
     {
@@ -43,9 +47,11 @@ export function WritingCard({
     },
   ]);
   return (
-    <div className="nx-reader">
+    <div className="nx-reader" ref={reader}>
       <Card>
-        {input}
+        <div className="nx-tap" onClick={openKeyboard}>
+          {input}
+        </div>
         <Imprint book={book} position={position} jump={jump} />
         <span
           className="nx-batch-progress"
@@ -70,6 +76,10 @@ export function WritingCard({
           </svg>
         </span>
         {actions}
+        <button type="button" className="nx-keyboard" onClick={openKeyboard}>
+          <span aria-hidden="true">⌨ </span>
+          {strings.showKeyboard}
+        </button>
       </Card>
       <div className="nx-passage-actions">
         <button

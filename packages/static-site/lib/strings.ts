@@ -144,6 +144,8 @@ export type ShellStrings = {
   readonly scrollToLibrary: string;
   readonly scrollCue: string;
   readonly typeAgain: string;
+  /** Opens the on-screen keyboard on a phone. */
+  readonly showKeyboard: string;
 };
 
 const en: ShellStrings = {
@@ -289,6 +291,7 @@ const en: ShellStrings = {
   scrollToLibrary: "Scroll down for the library",
   scrollCue: "Scroll down for texts to type",
   typeAgain: "Type it again",
+  showKeyboard: "Keyboard",
 };
 
 const de: ShellStrings = {
@@ -436,6 +439,7 @@ const de: ShellStrings = {
   scrollToLibrary: "Weiter unten geht es zur Bibliothek",
   scrollCue: "Weiter unten findest du Texte zum Abtippen",
   typeAgain: "Noch einmal tippen",
+  showKeyboard: "Tastatur",
 };
 
 const la: ShellStrings = {
@@ -580,6 +584,7 @@ const la: ShellStrings = {
   scrollToLibrary: "Infra bibliothecam invenies",
   scrollCue: "Infra invenies quae describas",
   typeAgain: "Iterum describe",
+  showKeyboard: "Claviatura",
 };
 
 const table: Readonly<Record<LocaleId, ShellStrings>> = { en, de, la };

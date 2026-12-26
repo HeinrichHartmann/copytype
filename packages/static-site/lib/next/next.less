@@ -973,3 +973,37 @@ body {
     font-size: 13px;
   }
 }
+
+// The typing input in the reader, wrapped only to catch a tap on the text
+// (see phone-reading.ts); it takes no box of its own.
+.nx-tap {
+  display: contents;
+}
+
+// The button that opens the soft keyboard, only on a phone in reading view.
+.nx-keyboard {
+  display: none;
+}
+
+@media (max-width: 600px) and (pointer: coarse) {
+  .nx-reader[data-reading] {
+    // No caret while reading.
+    --typing-underline-transform: scale(0);
+
+    .nx-keyboard {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+      align-self: flex-end;
+      min-block-size: 32px;
+      margin-block-start: -6px;
+      padding: 0 10px;
+      border: 1px solid color-mix(in srgb, var(--wu-ink) 20%, transparent);
+      border-radius: 16px;
+      color: var(--wu-muted);
+      background: transparent;
+      font: 500 13px/1 var(--wu-ui);
+      cursor: pointer;
+    }
+  }
+}
