@@ -883,3 +883,93 @@ body {
     }
   }
 }
+
+// Home on a phone, in the language of the reader card: the welcome card as
+// wide as the screen, near the top and as high as its text, with a small
+// letterhead over a line and the greeting in plain typewriter size.
+@media (max-width: 600px) {
+  .nx-cue {
+    font-size: 13px;
+
+    span {
+      font-size: 16px;
+    }
+  }
+
+  .nx-first {
+    gap: 10px;
+    justify-content: flex-start;
+    block-size: auto;
+    min-block-size: 0;
+    padding: 8px;
+
+    .wu-card {
+      gap: 12px;
+      justify-content: flex-start;
+      inline-size: 100%;
+      aspect-ratio: auto;
+      padding: 12px 14px 16px;
+    }
+
+    .nx-letterhead {
+      padding-block-end: 10px;
+      border-block-end: 1px solid
+        color-mix(in srgb, var(--wu-ink) 12%, transparent);
+
+      svg {
+        inline-size: auto;
+        block-size: 52px;
+      }
+
+      span span {
+        display: none;
+      }
+    }
+  }
+
+  .nx-greeting {
+    [data-practice-passage],
+    [data-auto-size] {
+      contain: none;
+    }
+
+    [data-practice-passage] div:has(> [data-poem-page]) {
+      position: static !important;
+      grid-template-rows: auto !important;
+      block-size: auto !important;
+      margin-inline: 0 !important;
+    }
+
+    [data-poem-page] {
+      inline-size: 100% !important;
+      min-block-size: 0 !important;
+    }
+
+    // The empty statistics strip under the text.
+    section > div:last-child:not(:has([data-practice-passage])) {
+      display: none;
+    }
+
+    [data-practice-passage] [dir] {
+      font-size: 15px;
+      line-height: 1.45;
+      text-align: start;
+      text-wrap: wrap;
+    }
+  }
+
+  .nx-below {
+    gap: 32px;
+    padding: 64px 8px 48px;
+  }
+
+  .nx-shelf h2 {
+    margin-block-end: 12px;
+    padding-inline: 6px;
+  }
+
+  .nx-hint {
+    padding-inline: 6px;
+    font-size: 13px;
+  }
+}

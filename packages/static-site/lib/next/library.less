@@ -327,3 +327,65 @@
     inline-size: 18cqi;
   }
 }
+
+// On a phone a shelf is a list: one object per row, a small cover or
+// spines on the left, the title once beside it and the star inside the row.
+@media (max-width: 600px) {
+  .nx-volumes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+
+    li {
+      border-radius: 3px;
+      background: color-mix(in srgb, var(--wu-paper) 55%, transparent);
+    }
+  }
+
+  .nx-star {
+    inset-inline-end: 8px;
+    inset-block-start: 50%;
+    background: transparent;
+    box-shadow: none;
+    translate: 0 -50%;
+  }
+
+  .nx-object {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    align-items: center;
+    box-sizing: border-box;
+    padding: 8px 48px 8px 10px;
+    font-size: 16px;
+    text-align: start;
+    text-wrap: wrap;
+    column-gap: 14px;
+
+    > span:first-child {
+      grid-row: span 2;
+      inline-size: 48px;
+      margin: 0;
+      container-type: inline-size;
+    }
+
+    > :not(:first-child) {
+      grid-column: 2;
+    }
+
+    small {
+      margin-block-start: 2px;
+    }
+  }
+
+  .nx-object .nx-sheet {
+    padding: 0;
+
+    strong {
+      display: none;
+    }
+
+    svg {
+      inline-size: 20px;
+      margin: 0;
+    }
+  }
+}
