@@ -751,3 +751,135 @@ body {
   --copytype-logo-word: #e9e3d6;
   --copytype-logo-gold: #c9a56a;
 }
+
+// On a phone the typing text is the hero: the card is as wide as the screen
+// and as high as its content, with the title and the pickers in a compact
+// strip on top and the four passage actions in one row of icon buttons
+// below, so that everything stays above the on-screen keyboard.
+@media (max-width: 600px) {
+  .nx-passage-actions {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+    align-self: stretch;
+
+    button {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      align-items: center;
+      padding: 4px 2px;
+      font-size: 11px;
+      line-height: 1.15;
+      text-align: center;
+
+      > span {
+        order: -1;
+        font-size: 17px;
+        line-height: 1;
+      }
+
+      &:nth-child(2)::before,
+      &:nth-child(3)::before {
+        font-size: 17px;
+        line-height: 1;
+      }
+
+      &:nth-child(2)::before {
+        content: "↻";
+      }
+
+      &:nth-child(3)::before {
+        content: "⚄";
+      }
+    }
+  }
+
+  .nx-reader {
+    gap: 8px;
+    justify-content: flex-start;
+    block-size: auto;
+    min-block-size: 0;
+    padding: 8px;
+
+    .wu-card {
+      --reader-inset: 14px;
+      --imprint-inset: 14px;
+      gap: 10px;
+      inline-size: 100%;
+      aspect-ratio: auto;
+      padding: 10px var(--reader-inset) 14px;
+    }
+
+    .nx-address {
+      order: -1;
+      margin-inline: 0;
+      padding-block-end: 8px;
+      border-block-end: var(--separator-border);
+    }
+
+    .nx-imprint {
+      flex-wrap: nowrap;
+      gap: 10px;
+      padding-inline-end: 28px;
+      font-size: 13px;
+      line-height: 1.2;
+      white-space: nowrap;
+
+      svg {
+        flex: none;
+        inline-size: 22px;
+        block-size: auto;
+      }
+
+      strong {
+        flex: 0 1 auto;
+        min-inline-size: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        overflow-wrap: normal;
+      }
+
+      button,
+      > span {
+        flex: none;
+        gap: 6px;
+        min-block-size: 28px;
+      }
+    }
+
+    .nx-batch-progress {
+      inset-inline-end: var(--reader-inset);
+      inset-block: 14px auto;
+      inline-size: 20px;
+    }
+
+    // The fitted size of the desktop card would be tiny here: a fixed,
+    // comfortable size instead, over the whole width of the card.
+    [data-poem-page] {
+      inline-size: 100% !important;
+      min-block-size: 0 !important;
+      font-size: 15px !important;
+      line-height: 1.45;
+    }
+
+    // The passage takes the height of its text (on the desktop card it is
+    // sized by the card and the text fitted into it).
+    [data-practice-passage],
+    [data-practice-passage] [data-auto-size] {
+      contain: none;
+    }
+
+    [data-practice-passage] div:has(> [data-poem-page]) {
+      position: static !important;
+      grid-template-rows: auto !important;
+      block-size: auto !important;
+      margin-inline: 0 !important;
+    }
+
+    // A verse longer than the line carries on indented below itself.
+    [data-poem-page]:has(br) {
+      text-indent: 2ch hanging each-line;
+    }
+  }
+}
