@@ -356,6 +356,13 @@ body {
 .nx-first,
 .nx-reader {
   --copytype-logo-color: color-mix(in srgb, var(--wu-ink) 55%, transparent);
+
+  --wu-card-inline-size: min(
+    1200px,
+    100%,
+    calc((max(30rem, 100dvb - 52px) - 98px) * 5 / 3)
+  );
+  --wu-card-container: inline-size;
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -365,21 +372,13 @@ body {
   block-size: calc(100dvb - 52px);
   min-block-size: 30rem;
   padding: 28px;
-
-  .wu-card {
-    inline-size: min(
-      1200px,
-      100%,
-      calc((max(30rem, 100dvb - 52px) - 98px) * 5 / 3)
-    );
-    container-type: inline-size;
-  }
 }
 
-.nx-first .wu-card {
-  gap: clamp(32px, 8dvb, 80px);
-  justify-content: center;
-  padding-block: clamp(12px, 100dvb - 700px, var(--wu-inset));
+.nx-first {
+  --wu-card-gap: clamp(32px, 8dvb, 80px);
+  --wu-card-justify: center;
+  --wu-card-pad-start: clamp(12px, 100dvb - 700px, var(--wu-inset));
+  --wu-card-pad-end: clamp(12px, 100dvb - 700px, var(--wu-inset));
 }
 
 .nx-reader {
@@ -388,19 +387,18 @@ body {
   --typing-underline-transform: translate(-50%, 4px);
   --typing-underline-clip: none;
 
+  --reader-inset: clamp(20px, 4vi, 56px);
+  --imprint-inset: 32px;
+  --wu-card-pad-inline: var(--reader-inset);
+  --wu-card-pad-end: var(--imprint-inset);
+
   @media (prefers-reduced-motion: no-preference) {
     --typing-underline-duration: 55ms;
   }
 
-  .wu-card {
-    --reader-inset: clamp(20px, 4vi, 56px);
-    --imprint-inset: 32px;
-    --practice-size-unit: clamp(10px, 1.25cqi, 13px);
-    padding-inline: var(--reader-inset);
-    padding-block-end: var(--imprint-inset);
-  }
-
   [data-practice-passage] {
+    // Relative to the card (its container), so set on the passage.
+    --practice-size-unit: clamp(10px, 1.25cqi, 13px);
     --passage-offset: 0px !important;
   }
 
@@ -607,11 +605,13 @@ body {
 }
 
 .nx-summary {
-  .wu-card {
-    min-block-size: min(var(--previous-card, 0px), calc(100dvb - 150px));
-    padding-block: 12px;
-    background-color: color-mix(in srgb, var(--wu-paper), var(--wu-ribbon) 5%);
-  }
+  --wu-card-min-block-size: min(
+    var(--previous-card, 0px),
+    calc(100dvb - 150px)
+  );
+  --wu-card-pad-start: 12px;
+  --wu-card-pad-end: 12px;
+  --wu-paper-fill: color-mix(in srgb, var(--wu-paper), var(--wu-ribbon) 5%);
 
   .nx-passage-actions {
     align-items: center;
@@ -795,20 +795,18 @@ body {
   }
 
   .nx-reader {
+    --reader-inset: 14px;
+    --imprint-inset: 14px;
+    --wu-card-gap: 10px;
+    --wu-card-inline-size: 100%;
+    --wu-card-aspect: auto;
+    --wu-card-pad-start: 10px;
+    --wu-card-pad-end: 14px;
     gap: 8px;
     justify-content: flex-start;
     block-size: auto;
     min-block-size: 0;
     padding: 8px;
-
-    .wu-card {
-      --reader-inset: 14px;
-      --imprint-inset: 14px;
-      gap: 10px;
-      inline-size: 100%;
-      aspect-ratio: auto;
-      padding: 10px var(--reader-inset) 14px;
-    }
 
     .nx-address {
       order: -1;
@@ -896,19 +894,18 @@ body {
   }
 
   .nx-first {
+    --wu-card-gap: 12px;
+    --wu-card-justify: flex-start;
+    --wu-card-inline-size: 100%;
+    --wu-card-aspect: auto;
+    --wu-card-pad-start: 12px;
+    --wu-card-pad-inline: 14px;
+    --wu-card-pad-end: 16px;
     gap: 10px;
     justify-content: flex-start;
     block-size: auto;
     min-block-size: 0;
     padding: 8px;
-
-    .wu-card {
-      gap: 12px;
-      justify-content: flex-start;
-      inline-size: 100%;
-      aspect-ratio: auto;
-      padding: 12px 14px 16px;
-    }
 
     .nx-letterhead {
       padding-block-end: 10px;
@@ -995,6 +992,9 @@ body {
     --cell-gap: 16px;
     --bar: calc(62px + env(safe-area-inset-bottom, 0px));
     --cell-height: calc(100dvb - 52px - var(--bar) - 2 * 20px);
+    --wu-card-pad-start: 14px;
+    --wu-card-pad-end: 18px;
+    --wu-card-part-shrink: 0;
     gap: 0;
     justify-content: flex-start;
     block-size: calc(100dvb - 52px);
@@ -1030,6 +1030,10 @@ body {
   }
 
   .nx-cell {
+    // The card grows with its text, so that its paper (and texture) covers
+    // all of it while the cell scrolls.
+    --wu-card-flex: none;
+    --wu-card-min-block-size: min(var(--cell-height), 380px);
     display: flex;
     flex-direction: column;
     // Safe: a card taller than the cell starts at its top, not cut off.
@@ -1053,21 +1057,6 @@ body {
     &[data-side="next"] {
       inset-inline-start: calc(100% + var(--cell-gap));
     }
-
-    // The card grows with its text, so that its paper (and texture) covers
-    // all of it while the cell scrolls.
-    > .wu-card {
-      flex: none;
-      min-block-size: min(var(--cell-height), 380px);
-    }
-  }
-
-  .nx-reader[data-swipe] .wu-card {
-    padding-block: 14px 18px;
-
-    > * {
-      flex-shrink: 0;
-    }
   }
 
   // The passage centered between the header strip and the hint.
@@ -1080,28 +1069,25 @@ body {
   // moves when the real card takes over after a swipe.
   .nx-reader[data-swipe] [data-poem-page],
   .nx-reader[data-swipe] [data-poem-page] [dir],
-  .nx-ghost p {
+  .nx-ghost-text {
     font-size: 20px !important;
     line-height: 1.45 !important;
     text-align: center;
     text-indent: 0 !important;
   }
 
-  .nx-ghost {
-    gap: 10px;
-
-    p {
-      margin: auto 0;
-      color: var(--textinput__color);
-      font-family: var(--wu-face);
-      white-space: pre-line;
-    }
+  .nx-ghost-text {
+    margin: auto 0;
+    color: var(--textinput__color);
+    font-family: var(--wu-face);
+    white-space: pre-line;
   }
 
   .nx-ghost-head {
     display: flex;
     gap: 10px;
     align-items: center;
+    order: -1;
     min-block-size: 28px;
     padding-block-end: 8px;
     border-block-end: var(--separator-border);
