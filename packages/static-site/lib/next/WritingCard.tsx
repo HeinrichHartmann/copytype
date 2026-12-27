@@ -3,12 +3,11 @@ import { type Book } from "@keybr/content";
 import { type PassageRegions } from "@keybr/page-practice";
 import { useRef } from "react";
 import { useIntl } from "react-intl";
-import { Card } from "writing-ui";
+import { Card, usePhone } from "writing-ui";
 import { finishCard } from "../card-transition.tsx";
 import { MonkMark } from "../MonkLogo.tsx";
 import { getShellStrings } from "../strings.ts";
 import { Imprint } from "./Imprint.tsx";
-import { usePhone } from "./phone.ts";
 import { usePhoneReading } from "./phone-reading.ts";
 import { useSwipeTrack } from "./swipe.ts";
 

@@ -1,5 +1,5 @@
 import { type RefObject, useEffect, useLayoutEffect, useRef } from "react";
-import { phoneQuery } from "./phone.ts";
+import { phoneQuery } from "writing-ui";
 import { classify, decide, drag } from "./swipe-math.ts";
 
 /** The gap between the cards on the track, in px (`--cell-gap`, next.less). */

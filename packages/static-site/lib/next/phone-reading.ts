@@ -1,5 +1,5 @@
 import { type RefObject, useCallback, useLayoutEffect } from "react";
-import { phoneQuery } from "./phone.ts";
+import { phoneQuery } from "writing-ui";
 
 /**
  * The reading view of a card on a phone. The typing input stays focused, so
