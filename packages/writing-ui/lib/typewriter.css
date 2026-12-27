@@ -106,8 +106,7 @@
   box-sizing: border-box;
   border: 0;
   color: var(--wu-ink);
-  /* --wu-paper-fill: a tint of the paper for one sheet (default: the paper). */
-  background: var(--wu-paper-fill, var(--wu-paper));
+  background: var(--wu-paper);
   box-shadow: var(--wu-shadow);
   isolation: isolate;
 }
@@ -155,41 +154,14 @@
     0 2px 4px -2px #3a2c1c26;
 }
 
-/*
- * The card. An app shapes it with these tokens, set on the card or on any
- * ancestor; it never needs to override the card's own rules. Unset, every
- * token keeps the postcard: 5:3, 896px wide, the inset all round.
- *
- *   --wu-card-inline-size   width (min(896px, 100%))
- *   --wu-card-aspect        aspect ratio (5 / 3); `auto` for a fluid card
- *                           whose height follows its content (phones)
- *   --wu-card-min-block-size  minimum height (auto)
- *   --wu-card-pad-start / --wu-card-pad-inline / --wu-card-pad-end
- *                           padding (the inset, the inset, 24px)
- *   --wu-card-gap           gap between the parts (normal)
- *   --wu-card-justify       justify-content of the column (normal)
- *   --wu-card-flex          the card as a flex item (0 1 auto)
- *   --wu-card-part-shrink   flex-shrink of its parts (1); 0 keeps every part
- *                           whole, so an overflowing card scrolls instead
- *   --wu-card-container     container-type (normal)
- */
 .wu-card {
   display: flex;
-  flex: var(--wu-card-flex, 0 1 auto);
   flex-direction: column;
-  gap: var(--wu-card-gap, normal);
-  justify-content: var(--wu-card-justify, normal);
-  inline-size: var(--wu-card-inline-size, min(896px, 100%));
-  min-block-size: var(--wu-card-min-block-size, auto);
-  aspect-ratio: var(--wu-card-aspect, 5 / 3);
-  padding: var(--wu-card-pad-start, var(--wu-inset))
-    var(--wu-card-pad-inline, var(--wu-inset)) var(--wu-card-pad-end, 24px);
+  inline-size: min(896px, 100%);
+  aspect-ratio: 5 / 3;
+  padding: var(--wu-inset);
+  padding-block-end: 24px;
   font: var(--wu-writing);
-  container-type: var(--wu-card-container, normal);
-}
-
-.wu-card > * {
-  flex-shrink: var(--wu-card-part-shrink, 1);
 }
 
 .wu-heading {
@@ -297,42 +269,24 @@
   outline-offset: 4px;
 }
 
-/*
- * The swipe track (SwipeTrack in swipe.tsx): the current card in a cell, the
- * neighbours one gap beside it, off screen. A cell scrolls when its card is
- * taller than the cell. Tokens, set on any ancestor:
- *
- *   --wu-swipe-gap          the gap between the cards (16px)
- *   --wu-swipe-inset        the margin of the track to the screen edges (12px)
- *   --wu-swipe-pad-block    the space above and below the track (20px)
- *   --wu-swipe-cell-height  the most a cell may take before it scrolls (none)
- */
+/* SwipeTrack (swipe.tsx): the current card in a cell, the neighbours one gap
+   beside it, off screen. The app sizes the track and its cells. */
 .wu-swipe {
   display: flex;
-  flex: 1;
   align-items: center;
   inline-size: 100%;
-  min-block-size: 0;
-  padding-block: var(--wu-swipe-pad-block, 20px);
   touch-action: pan-y;
 }
 
 .wu-swipe-track {
   position: relative;
   flex: 1;
-  margin-inline: var(--wu-swipe-inset, 12px);
   will-change: transform;
 }
 
 .wu-swipe-cell {
   display: flex;
   flex-direction: column;
-  /* Safe: a card taller than the cell starts at its top, not cut off. */
-  justify-content: safe center;
-  max-block-size: var(--wu-swipe-cell-height, none);
-  overflow-block: auto;
-  overscroll-behavior: contain;
-  scrollbar-width: none;
 }
 
 .wu-swipe-cell[data-side] {
@@ -342,18 +296,9 @@
 }
 
 .wu-swipe-cell[data-side="previous"] {
-  inset-inline-end: calc(100% + var(--wu-swipe-gap, 16px));
+  inset-inline-end: calc(100% + 16px);
 }
 
 .wu-swipe-cell[data-side="next"] {
-  inset-inline-start: calc(100% + var(--wu-swipe-gap, 16px));
-}
-
-/*
- * Reading mode: an element marked `data-wu-reading` is being read, not
- * typed; the caret inside it is hidden. A typing component scales its caret
- * by --wu-caret-scale (1 when typing, 0 while reading).
- */
-[data-wu-reading] {
-  --wu-caret-scale: 0;
+  inset-inline-start: calc(100% + 16px);
 }

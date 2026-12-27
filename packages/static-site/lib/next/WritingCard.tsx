@@ -1,7 +1,7 @@
 import { useCommands } from "@keybr/commands";
 import { type Book } from "@keybr/content";
 import { type PassageRegions } from "@keybr/page-practice";
-import { type ReactNode, useRef } from "react";
+import { useRef } from "react";
 import { useIntl } from "react-intl";
 import { Card, SwipeTrack, usePhone } from "writing-ui";
 import { finishCard } from "../card-transition.tsx";
@@ -58,16 +58,15 @@ export function WritingCard({
       },
     },
   ]);
-  const hint = (n: number) =>
-    strings.cardOf
-      .replace("{n}", String(n || ""))
-      .replace("{total}", String(position.total));
   const card = (
-    <ReaderFace
-      head={<Imprint book={book} position={position} jump={jump} />}
-      hint={hint(Number(position.number))}
-      text={input}
-    >
+    <Card>
+      {input}
+      <Imprint book={book} position={position} jump={jump} />
+      <span className="nx-swipe-hint" role="status">
+        {strings.cardOf
+          .replace("{n}", String(position.number))
+          .replace("{total}", String(position.total))}
+      </span>
       <span
         className="nx-batch-progress"
         role="progressbar"
@@ -91,23 +90,29 @@ export function WritingCard({
         </svg>
       </span>
       {actions}
-    </ReaderFace>
+    </Card>
   );
-  // The neighbours: the same face with the plain text, so that the real card
-  // can take over after a swipe without anything moving.
+  // The neighbours: the same card face with the plain text, so that the
+  // real card can take over after a swipe without anything moving.
   const ghost = (side: "previous" | "next", text: string | null) =>
     text == null ? null : (
-      <ReaderFace
-        ghost={true}
-        head={
-          <div className="nx-ghost-head">
-            <MonkMark size={22} />
-            <strong>{book.title}</strong>
-          </div>
-        }
-        hint={hint(Number(position.number) + (side === "next" ? 1 : -1))}
-        text={<p className="nx-ghost-text">{text}</p>}
-      />
+      <article className="wu-card wu-paper nx-ghost">
+        <div className="nx-ghost-head">
+          <MonkMark size={22} />
+          <strong>{book.title}</strong>
+        </div>
+        <p>{text}</p>
+        <span className="nx-swipe-hint">
+          {strings.cardOf
+            .replace(
+              "{n}",
+              String(
+                Number(position.number) + (side === "next" ? 1 : -1) || "",
+              ),
+            )
+            .replace("{total}", String(position.total))}
+        </span>
+      </article>
     );
   return (
     <div className="nx-reader" ref={reader} data-swipe={phone ? "" : undefined}>
@@ -166,34 +171,4 @@ function paragraphAt(
     return offset < 0 ? -1 : start + offset;
   }
   return start + Number(number) - 1;
-}
-
-/**
- * The face of a reader card, real or ghost: the text (or the typing input),
- * the header strip (first on screen, see next.less) and the position hint,
- * in one order for both.
- */
-function ReaderFace({
-  ghost = false,
-  text,
-  head,
-  hint,
-  children,
-}: {
-  ghost?: boolean;
-  text: ReactNode;
-  head: ReactNode;
-  hint: string;
-  children?: ReactNode;
-}) {
-  return (
-    <Card ghost={ghost}>
-      {text}
-      {head}
-      <span className="nx-swipe-hint" role={ghost ? undefined : "status"}>
-        {hint}
-      </span>
-      {children}
-    </Card>
-  );
 }

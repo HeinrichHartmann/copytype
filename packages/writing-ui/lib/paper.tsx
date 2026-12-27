@@ -22,27 +22,8 @@ export function Desk({
   );
 }
 
-/**
- * A card. `ghost` renders the same face as a stand-in (for example the
- * neighbours on a swipe track): hidden from assistive technology and marked
- * `data-ghost` for styling.
- */
-export function Card({
-  children,
-  ghost = false,
-}: {
-  children: ReactNode;
-  ghost?: boolean;
-}) {
-  return (
-    <article
-      className="wu-card wu-paper"
-      data-ghost={ghost ? "" : undefined}
-      aria-hidden={ghost ? true : undefined}
-    >
-      {children}
-    </article>
-  );
+export function Card({ children }: { children: ReactNode }) {
+  return <article className="wu-card wu-paper">{children}</article>;
 }
 
 export function CardHeading({ children }: { children: ReactNode }) {

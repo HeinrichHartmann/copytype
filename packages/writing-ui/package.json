@@ -6,8 +6,7 @@
   "exports": {
     ".": "./lib/index.ts",
     "./typewriter.css": "./lib/typewriter.css",
-    "./phone.less": "./lib/phone.less",
-    "./assets/*": "./lib/assets/*"
+    "./phone.less": "./lib/phone.less"
   },
   "scripts": {
     "dev": "vite",
