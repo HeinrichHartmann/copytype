@@ -1,13 +1,15 @@
 import { useCommands } from "@keybr/commands";
 import { type Book } from "@keybr/content";
 import { type PassageRegions } from "@keybr/page-practice";
-import { useEffect, useLayoutEffect, useRef } from "react";
+import { useRef, useSyncExternalStore } from "react";
 import { useIntl } from "react-intl";
 import { Card } from "writing-ui";
 import { finishCard } from "../card-transition.tsx";
+import { MonkMark } from "../MonkLogo.tsx";
 import { getShellStrings } from "../strings.ts";
 import { Imprint } from "./Imprint.tsx";
 import { usePhoneReading } from "./phone-reading.ts";
+import { phoneQuery, useSwipeTrack } from "./swipe.ts";
 
 export function WritingCard({
   progress: { completedCards, batchSize, label },
@@ -23,6 +25,7 @@ export function WritingCard({
   random,
   isLast,
   finish,
+  paragraphs,
 }: PassageRegions & {
   progress: { completedCards: number; batchSize: number; label: string };
   book: Book;
@@ -33,30 +36,24 @@ export function WritingCard({
   const strings = getShellStrings(useIntl().locale);
   const reader = useRef<HTMLDivElement>(null);
   const openKeyboard = usePhoneReading(reader);
-  // SPIKE (mobile-swipe): swipe the card left for the next passage, right
-  // for the previous one, on a phone.
-  const go = useRef<(dir: 1 | -1) => void>(() => {});
-  go.current = (dir) => {
-    if (dir < 0 && !previous) return;
-    entering = dir;
-    if (dir > 0) next();
-    else previous?.();
-  };
-  useEffect(() => swipe(reader.current, (dir) => go.current(dir)), []);
-  useLayoutEffect(() => {
-    const card = reader.current?.querySelector<HTMLElement>(".wu-card");
-    const dir = entering;
-    entering = 0;
-    if (!card || !dir || matchMedia("(prefers-reduced-motion: reduce)").matches)
-      return;
-    card.animate(
-      [
-        { transform: `translateX(${dir * 70}%)`, opacity: 0 },
-        { transform: "none", opacity: 1 },
-      ],
-      { duration: 220, easing: "cubic-bezier(0.2, 0.7, 0.3, 1)" },
-    );
-  }, [position.chapter, position.number]);
+  const phone = usePhone();
+  const track = useRef<HTMLDivElement>(null);
+  const index = paragraphs ? paragraphAt(book, position) : -1;
+  const neighbour = (i: number) =>
+    phone && paragraphs && index >= 0 ? (paragraphs[i] ?? null) : null;
+  const before = neighbour(index - 1);
+  const after = neighbour(index + 1);
+  useSwipeTrack(track, {
+    canPrevious: before != null,
+    canNext: after != null,
+    turnKey: `${position.chapter}:${position.number}`,
+    onTap: openKeyboard,
+    onTurn: (dir) => {
+      if (dir > 0) next();
+      else if (previous) previous();
+      else jump(index - 1);
+    },
+  });
   const percent = (100 * (completedCards + passageProgress)) / batchSize;
   useCommands([
     {
@@ -70,46 +67,77 @@ export function WritingCard({
       },
     },
   ]);
-  return (
-    <div className="nx-reader" ref={reader}>
-      <Card>
-        <div className="nx-tap" onClick={openKeyboard}>
-          {input}
-        </div>
-        <Imprint book={book} position={position} jump={jump} />
-        <span className="nx-swipe-hint" aria-hidden="true">
-          {strings.cardOf
-            .replace("{n}", String(position.number))
-            .replace("{total}", String(position.total))}
+  const card = (
+    <Card>
+      {input}
+      <Imprint book={book} position={position} jump={jump} />
+      <span className="nx-swipe-hint" aria-hidden="true">
+        {strings.cardOf
+          .replace("{n}", String(position.number))
+          .replace("{total}", String(position.total))}
+      </span>
+      <span
+        className="nx-batch-progress"
+        role="progressbar"
+        aria-label={label}
+        aria-valuenow={Math.round(percent)}
+      >
+        <span className="nx-batch-tip" aria-hidden="true">
+          {label}
         </span>
-        <span
-          className="nx-batch-progress"
-          role="progressbar"
-          aria-label={label}
-          aria-valuenow={Math.round(percent)}
-        >
-          <span className="nx-batch-tip" aria-hidden="true">
-            {label}
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="14" opacity="0.18" />
+          <circle
+            cx="16"
+            cy="16"
+            r="14"
+            pathLength="100"
+            strokeDasharray="100"
+            strokeDashoffset={100 - percent}
+            transform="rotate(-90 16 16)"
+          />
+        </svg>
+      </span>
+      {actions}
+    </Card>
+  );
+  // The neighbours: the same card face with the plain text, so that the
+  // real card can take over after a swipe without anything moving.
+  const ghost = (side: "previous" | "next", text: string | null) =>
+    text != null && (
+      <div className="nx-cell" data-side={side} aria-hidden="true">
+        <article className="wu-card wu-paper nx-ghost">
+          <div className="nx-ghost-head">
+            <MonkMark size={22} />
+            <strong>{book.title}</strong>
+          </div>
+          <p>{text}</p>
+          <span className="nx-swipe-hint">
+            {strings.cardOf
+              .replace(
+                "{n}",
+                String(
+                  Number(position.number) + (side === "next" ? 1 : -1) || "",
+                ),
+              )
+              .replace("{total}", String(position.total))}
           </span>
-          <svg viewBox="0 0 32 32" aria-hidden="true">
-            <circle cx="16" cy="16" r="14" opacity="0.18" />
-            <circle
-              cx="16"
-              cy="16"
-              r="14"
-              pathLength="100"
-              strokeDasharray="100"
-              strokeDashoffset={100 - percent}
-              transform="rotate(-90 16 16)"
-            />
-          </svg>
-        </span>
-        {actions}
-        <button type="button" className="nx-keyboard" onClick={openKeyboard}>
-          <span aria-hidden="true">⌨ </span>
-          {strings.showKeyboard}
-        </button>
-      </Card>
+        </article>
+      </div>
+    );
+  return (
+    <div className="nx-reader" ref={reader} data-swipe={phone ? "" : undefined}>
+      {phone ? (
+        <div className="nx-swipe">
+          <div className="nx-track" ref={track}>
+            {ghost("previous", before)}
+            <div className="nx-cell">{card}</div>
+            {ghost("next", after)}
+          </div>
+        </div>
+      ) : (
+        card
+      )}
       <div className="nx-passage-actions">
         <button
           type="button"
@@ -134,42 +162,30 @@ export function WritingCard({
   );
 }
 
-// SPIKE (mobile-swipe): the direction of the card coming in after a swipe.
-let entering: 0 | 1 | -1 = 0;
+/** Whether this is a phone (see swipe.ts); false on the server. */
+function usePhone() {
+  return useSyncExternalStore(
+    (change) => {
+      const list = matchMedia(phoneQuery);
+      list.addEventListener("change", change);
+      return () => list.removeEventListener("change", change);
+    },
+    () => matchMedia(phoneQuery).matches,
+    () => false,
+  );
+}
 
-/** Horizontal swipes on the card of a phone reader; vertical ones scroll. */
-function swipe(
-  root: HTMLElement | null,
-  onSwipe: (dir: 1 | -1) => void,
-): (() => void) | undefined {
-  if (!root || !matchMedia("(max-width: 600px) and (pointer: coarse)").matches)
-    return;
-  let start: { x: number; y: number } | null = null;
-  const down = (event: TouchEvent) => {
-    const touch = event.touches[0];
-    start =
-      event.touches.length === 1 &&
-      event.target instanceof Element &&
-      event.target.closest(".wu-card") &&
-      !event.target.closest("button, [role=group]")
-        ? { x: touch.clientX, y: touch.clientY }
-        : null;
-  };
-  const up = (event: TouchEvent) => {
-    if (!start) return;
-    const touch = event.changedTouches[0];
-    const dx = touch.clientX - start.x;
-    const dy = touch.clientY - start.y;
-    start = null;
-    // Mostly vertical: a scroll. A selection: leave it alone.
-    if (Math.abs(dx) < 50 || Math.abs(dx) < 2 * Math.abs(dy)) return;
-    if (String(getSelection() ?? "")) return;
-    onSwipe(dx < 0 ? 1 : -1);
-  };
-  root.addEventListener("touchstart", down, { passive: true });
-  root.addEventListener("touchend", up, { passive: true });
-  return () => {
-    root.removeEventListener("touchstart", down);
-    root.removeEventListener("touchend", up);
-  };
+/** The index (in the paragraphs of the book) of the passage on the card. */
+function paragraphAt(
+  book: Book,
+  { chapter, number }: PassageRegions["position"],
+): number {
+  const { chapters, verseRefs } = book.entry;
+  const start = chapters[chapter - 1]?.paragraphIndex ?? 0;
+  if (verseRefs) {
+    const end = chapters[chapter]?.paragraphIndex ?? verseRefs.length;
+    const offset = verseRefs.slice(start, end).indexOf(String(number));
+    return offset < 0 ? -1 : start + offset;
+  }
+  return start + Number(number) - 1;
 }

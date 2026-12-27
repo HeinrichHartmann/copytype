@@ -402,6 +402,10 @@ function PracticeLayout({
       previous,
       next,
       restart,
+      paragraphs:
+        state.lesson instanceof BooksLesson
+          ? state.lesson.paragraphs
+          : undefined,
     });
   }
   return (

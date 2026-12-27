@@ -13,6 +13,8 @@ export type PassageRegions = {
   readonly previous: (() => void) | null;
   readonly next: () => void;
   readonly restart: () => void;
+  /** All paragraphs of the book (in memory), for the neighbouring cards. */
+  readonly paragraphs?: readonly string[];
 };
 
 /**
