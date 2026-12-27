@@ -1,14 +1,11 @@
 import { type RefObject, useEffect, useLayoutEffect, useRef } from "react";
+import { phoneQuery } from "./phone.ts";
+import { classify, decide, drag } from "./swipe-math.ts";
 
-/** A phone: a small touch screen. The same gate as phone-reading.ts. */
-export const phoneQuery = "(max-width: 600px) and (pointer: coarse)";
-
-/** The gap between the cards on the track, in px (see next.less). */
+/** The gap between the cards on the track, in px (`--cell-gap`, next.less). */
 const gap = 16;
-/** How far (share of the card width) a release must have moved to turn. */
-const threshold = 0.22;
-/** A fast flick turns the card even when short (px per ms). */
-const flick = 0.45;
+/** Settling after a release: the longest wait for `transitionend`, in ms. */
+const settleMs = 220;
 
 /**
  * Swipes the track of a phone reader: the current card with the previous
@@ -57,11 +54,12 @@ export function useSwipeTrack(
     let axis: "x" | "y" | null = null;
     let dx = 0;
     let busy = false;
+    let timer: ReturnType<typeof setTimeout> | undefined;
 
     const place = (x: number, animate: boolean) => {
       element.style.transition =
         animate && !reduced.matches
-          ? "transform 220ms cubic-bezier(0.2, 0.8, 0.3, 1)"
+          ? `transform ${settleMs}ms cubic-bezier(0.2, 0.8, 0.3, 1)`
           : "none";
       element.style.transform = x ? `translate3d(${x}px, 0, 0)` : "";
     };
@@ -95,8 +93,8 @@ export function useSwipeTrack(
       const mx = touch.clientX - start.x;
       const my = touch.clientY - start.y;
       if (!axis) {
-        if (Math.abs(mx) < 8 && Math.abs(my) < 8) return;
-        axis = Math.abs(mx) > Math.abs(my) * 1.5 ? "x" : "y";
+        axis = classify(mx, my);
+        if (!axis) return;
         if (axis === "y") {
           start = null;
           return;
@@ -104,7 +102,7 @@ export function useSwipeTrack(
       }
       const { canPrevious, canNext } = latest.current;
       // Resist where there is no card to come.
-      dx = (mx > 0 && !canPrevious) || (mx < 0 && !canNext) ? mx / 4 : mx;
+      dx = drag(mx, canPrevious, canNext);
       place(dx, false);
     };
 
@@ -132,23 +130,33 @@ export function useSwipeTrack(
       }
       const { width, t } = start;
       start = null;
-      const speed = Math.abs(dx) / Math.max(1, event.timeStamp - t);
       const { canPrevious, canNext, onTurn } = latest.current;
-      const dir: 1 | -1 = dx < 0 ? 1 : -1;
-      const far = Math.abs(dx) > width * threshold || speed > flick;
-      if (!far || (dir > 0 ? !canNext : !canPrevious)) {
+      const dir = decide({
+        dx,
+        dt: event.timeStamp - t,
+        width,
+        canPrevious,
+        canNext,
+      });
+      if (!dir) {
         place(0, true);
         return;
       }
       busy = true;
       const done = () => {
+        clearTimeout(timer);
         element.removeEventListener("transitionend", done);
         busy = false;
         onTurn(dir);
       };
       place(-dir * (width + gap), true);
-      if (reduced.matches) done();
-      else element.addEventListener("transitionend", done);
+      if (reduced.matches) {
+        done();
+      } else {
+        element.addEventListener("transitionend", done);
+        // An interrupted transition never ends: do not stay busy for ever.
+        timer = setTimeout(done, settleMs + 80);
+      }
     };
 
     element.addEventListener("touchstart", down, { passive: true });
@@ -157,6 +165,7 @@ export function useSwipeTrack(
     element.addEventListener("touchend", up, { passive: false });
     element.addEventListener("touchcancel", up, { passive: true });
     return () => {
+      clearTimeout(timer);
       element.removeEventListener("touchstart", down);
       element.removeEventListener("touchmove", move);
       element.removeEventListener("touchend", up);
