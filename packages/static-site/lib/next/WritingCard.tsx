@@ -1,7 +1,7 @@
 import { useCommands } from "@keybr/commands";
 import { type Book } from "@keybr/content";
 import { type PassageRegions } from "@keybr/page-practice";
-import { useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import { useIntl } from "react-intl";
 import { Card } from "writing-ui";
 import { finishCard } from "../card-transition.tsx";
@@ -33,6 +33,30 @@ export function WritingCard({
   const strings = getShellStrings(useIntl().locale);
   const reader = useRef<HTMLDivElement>(null);
   const openKeyboard = usePhoneReading(reader);
+  // SPIKE (mobile-swipe): swipe the card left for the next passage, right
+  // for the previous one, on a phone.
+  const go = useRef<(dir: 1 | -1) => void>(() => {});
+  go.current = (dir) => {
+    if (dir < 0 && !previous) return;
+    entering = dir;
+    if (dir > 0) next();
+    else previous?.();
+  };
+  useEffect(() => swipe(reader.current, (dir) => go.current(dir)), []);
+  useLayoutEffect(() => {
+    const card = reader.current?.querySelector<HTMLElement>(".wu-card");
+    const dir = entering;
+    entering = 0;
+    if (!card || !dir || matchMedia("(prefers-reduced-motion: reduce)").matches)
+      return;
+    card.animate(
+      [
+        { transform: `translateX(${dir * 70}%)`, opacity: 0 },
+        { transform: "none", opacity: 1 },
+      ],
+      { duration: 220, easing: "cubic-bezier(0.2, 0.7, 0.3, 1)" },
+    );
+  }, [position.chapter, position.number]);
   const percent = (100 * (completedCards + passageProgress)) / batchSize;
   useCommands([
     {
@@ -53,6 +77,11 @@ export function WritingCard({
           {input}
         </div>
         <Imprint book={book} position={position} jump={jump} />
+        <span className="nx-swipe-hint" aria-hidden="true">
+          {strings.cardOf
+            .replace("{n}", String(position.number))
+            .replace("{total}", String(position.total))}
+        </span>
         <span
           className="nx-batch-progress"
           role="progressbar"
@@ -103,4 +132,44 @@ export function WritingCard({
       </div>
     </div>
   );
+}
+
+// SPIKE (mobile-swipe): the direction of the card coming in after a swipe.
+let entering: 0 | 1 | -1 = 0;
+
+/** Horizontal swipes on the card of a phone reader; vertical ones scroll. */
+function swipe(
+  root: HTMLElement | null,
+  onSwipe: (dir: 1 | -1) => void,
+): (() => void) | undefined {
+  if (!root || !matchMedia("(max-width: 600px) and (pointer: coarse)").matches)
+    return;
+  let start: { x: number; y: number } | null = null;
+  const down = (event: TouchEvent) => {
+    const touch = event.touches[0];
+    start =
+      event.touches.length === 1 &&
+      event.target instanceof Element &&
+      event.target.closest(".wu-card") &&
+      !event.target.closest("button, [role=group]")
+        ? { x: touch.clientX, y: touch.clientY }
+        : null;
+  };
+  const up = (event: TouchEvent) => {
+    if (!start) return;
+    const touch = event.changedTouches[0];
+    const dx = touch.clientX - start.x;
+    const dy = touch.clientY - start.y;
+    start = null;
+    // Mostly vertical: a scroll. A selection: leave it alone.
+    if (Math.abs(dx) < 50 || Math.abs(dx) < 2 * Math.abs(dy)) return;
+    if (String(getSelection() ?? "")) return;
+    onSwipe(dx < 0 ? 1 : -1);
+  };
+  root.addEventListener("touchstart", down, { passive: true });
+  root.addEventListener("touchend", up, { passive: true });
+  return () => {
+    root.removeEventListener("touchstart", down);
+    root.removeEventListener("touchend", up);
+  };
 }

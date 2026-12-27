@@ -1007,3 +1007,50 @@ body {
     }
   }
 }
+
+// SPIKE (mobile-swipe): one passage per card, read first, swiped sideways.
+.nx-swipe-hint {
+  display: none;
+}
+
+@media (max-width: 600px) and (pointer: coarse) {
+  .nx-reader .wu-card {
+    // Not justify-content: center, which would push an overflowing top out
+    // of reach; the passage centers itself with auto margins.
+    justify-content: flex-start;
+
+    // A long passage scrolls inside the card; the swipe is horizontal.
+    min-block-size: min(46dvb, 320px);
+    max-block-size: calc(100dvb - 52px - 16px - 8px - 56px);
+    overflow-block: auto;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+
+    > * {
+      flex-shrink: 0;
+    }
+  }
+
+  // Centered between the header strip and the hint when it fits.
+  .nx-reader [data-practice-passage] {
+    flex: 0 0 auto !important;
+    margin-block: auto;
+  }
+
+  .nx-reader [data-poem-page] {
+    font-size: 17px !important;
+    line-height: 1.55;
+    text-align: center;
+    text-indent: 0 !important;
+    text-wrap: balance;
+  }
+
+  .nx-swipe-hint {
+    display: block;
+    align-self: center;
+    color: var(--wu-muted);
+    font: 500 12px/1 var(--wu-ui);
+    letter-spacing: 0.08em;
+    font-variant-numeric: tabular-nums;
+  }
+}

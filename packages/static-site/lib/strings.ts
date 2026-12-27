@@ -146,6 +146,8 @@ export type ShellStrings = {
   readonly typeAgain: string;
   /** Opens the on-screen keyboard on a phone. */
   readonly showKeyboard: string;
+  /** `{n}` and `{total}`: the card and the number of cards (phone swipe hint). */
+  readonly cardOf: string;
 };
 
 const en: ShellStrings = {
@@ -292,6 +294,7 @@ const en: ShellStrings = {
   scrollCue: "Scroll down for texts to type",
   typeAgain: "Type it again",
   showKeyboard: "Keyboard",
+  cardOf: "{n} / {total}",
 };
 
 const de: ShellStrings = {
@@ -440,6 +443,7 @@ const de: ShellStrings = {
   scrollCue: "Weiter unten findest du Texte zum Abtippen",
   typeAgain: "Noch einmal tippen",
   showKeyboard: "Tastatur",
+  cardOf: "{n} von {total}",
 };
 
 const la: ShellStrings = {
@@ -585,6 +589,7 @@ const la: ShellStrings = {
   scrollCue: "Infra invenies quae describas",
   typeAgain: "Iterum describe",
   showKeyboard: "Claviatura",
+  cardOf: "{n} ex {total}",
 };
 
 const table: Readonly<Record<LocaleId, ShellStrings>> = { en, de, la };

@@ -79,6 +79,25 @@ for (const colorScheme of ["light", "dark"] as const) {
         `The sonnet above the on-screen keyboard (${tag}).`,
       );
 
+      // SPIKE (mobile-swipe): a horizontal swipe on the card goes to the
+      // next stanza. Playwright has no touch drag, so the touches are sent
+      // through CDP (Chromium only).
+      if (colorScheme === "light") {
+        await page.setViewportSize({ width: 390, height: 664 });
+        const cdp = await page.context().newCDPSession(page);
+        const touch = (type: string, x: number) =>
+          cdp.send("Input.dispatchTouchEvent", {
+            type,
+            touchPoints: type === "touchEnd" ? [] : [{ x, y: 300 }],
+          });
+        await touch("touchStart", 330);
+        for (const x of [280, 220, 160, 100, 60]) await touch("touchMove", x);
+        await touch("touchEnd", 60);
+        await expect(page.locator(".nx-swipe-hint")).toHaveText("2 / 4");
+        await page.waitForTimeout(400);
+        await step(page, `${tag}-swipe`, `After a swipe: stanza 2 (${tag}).`);
+      }
+
       await read("book=de-psalms&lang=de&chapter=psalm-30&verse=4");
       await step(page, `${tag}-psalm`, `Psalm 30, verse 4 (${tag}).`);
       await keyboard(
