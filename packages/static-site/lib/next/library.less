@@ -1,3 +1,8 @@
+@import "./phone.less";
+
+// `@media @phone` uses the LESS variable of phone.less; stylelint cannot read it.
+/* stylelint-disable media-query-no-invalid */
+
 .nx-library-help > button {
   inset-block-end: 60px;
   color: var(--wu-ink);
@@ -330,7 +335,7 @@
 
 // On a phone a shelf is a list: one object per row, a small cover or
 // spines on the left, the title once beside it and the star inside the row.
-@media (max-width: 600px) {
+@media @phone {
   .nx-volumes {
     grid-template-columns: minmax(0, 1fr);
     gap: 8px;

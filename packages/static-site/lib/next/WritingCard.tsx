@@ -1,15 +1,16 @@
 import { useCommands } from "@keybr/commands";
 import { type Book } from "@keybr/content";
 import { type PassageRegions } from "@keybr/page-practice";
-import { useRef, useSyncExternalStore } from "react";
+import { useRef } from "react";
 import { useIntl } from "react-intl";
 import { Card } from "writing-ui";
 import { finishCard } from "../card-transition.tsx";
 import { MonkMark } from "../MonkLogo.tsx";
 import { getShellStrings } from "../strings.ts";
 import { Imprint } from "./Imprint.tsx";
+import { usePhone } from "./phone.ts";
 import { usePhoneReading } from "./phone-reading.ts";
-import { phoneQuery, useSwipeTrack } from "./swipe.ts";
+import { useSwipeTrack } from "./swipe.ts";
 
 export function WritingCard({
   progress: { completedCards, batchSize, label },
@@ -71,7 +72,7 @@ export function WritingCard({
     <Card>
       {input}
       <Imprint book={book} position={position} jump={jump} />
-      <span className="nx-swipe-hint" aria-hidden="true">
+      <span className="nx-swipe-hint" role="status">
         {strings.cardOf
           .replace("{n}", String(position.number))
           .replace("{total}", String(position.total))}
@@ -128,7 +129,7 @@ export function WritingCard({
   return (
     <div className="nx-reader" ref={reader} data-swipe={phone ? "" : undefined}>
       {phone ? (
-        <div className="nx-swipe">
+        <div className="nx-swipe" aria-roledescription="carousel">
           <div className="nx-track" ref={track}>
             {ghost("previous", before)}
             <div className="nx-cell">{card}</div>
@@ -148,9 +149,15 @@ export function WritingCard({
           {strings.previousPassage}
         </button>
         <button type="button" onClick={restart}>
+          <span className="nx-icon" aria-hidden="true">
+            ↻
+          </span>
           {strings.typeAgain}
         </button>
         <button type="button" onClick={random}>
+          <span className="nx-icon" aria-hidden="true">
+            ⚄
+          </span>
           {strings.randomSource}
         </button>
         <button type="button" onClick={next}>
@@ -159,19 +166,6 @@ export function WritingCard({
         </button>
       </div>
     </div>
-  );
-}
-
-/** Whether this is a phone (see swipe.ts); false on the server. */
-function usePhone() {
-  return useSyncExternalStore(
-    (change) => {
-      const list = matchMedia(phoneQuery);
-      list.addEventListener("change", change);
-      return () => list.removeEventListener("change", change);
-    },
-    () => matchMedia(phoneQuery).matches,
-    () => false,
   );
 }
 

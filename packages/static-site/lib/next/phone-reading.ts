@@ -1,7 +1,5 @@
 import { type RefObject, useCallback, useLayoutEffect } from "react";
-
-/** A phone: a small touch screen, where the soft keyboard covers half of it. */
-const phone = "(max-width: 600px) and (pointer: coarse)";
+import { phoneQuery } from "./phone.ts";
 
 /**
  * The reading view of a card on a phone. The typing input stays focused, so
@@ -15,7 +13,7 @@ export function usePhoneReading(
 ): () => void {
   useLayoutEffect(() => {
     const element = root.current;
-    if (!element || !matchMedia(phone).matches) return;
+    if (!element || !matchMedia(phoneQuery).matches) return;
     const read = () => {
       element.setAttribute("data-reading", "");
       for (const input of element.querySelectorAll("textarea")) {
@@ -48,7 +46,7 @@ export function usePhoneReading(
   return useCallback(() => {
     const element = root.current;
     const input = element?.querySelector("textarea");
-    if (!element || !input || !matchMedia(phone).matches) return;
+    if (!element || !input || !matchMedia(phoneQuery).matches) return;
     // The soft keyboard opens on a focus that follows a tap; the blur first
     // returns to reading, then the input is switched to text.
     input.blur();

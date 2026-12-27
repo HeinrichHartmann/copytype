@@ -57,7 +57,7 @@ for (const colorScheme of ["light", "dark"] as const) {
           .then(() => step(page, name, caption));
 
       await read("book=en-shakespeare-sonnet-18&lang=en&verse=1");
-      // The reading view: no caret, no soft keyboard, a Keyboard button.
+      // The reading view: no caret, no soft keyboard until a tap on the text.
       await expect(page.locator(".nx-reader[data-reading]")).toBeVisible();
       await expect(page.locator(".nx-reader textarea")).toHaveAttribute(
         "inputmode",
@@ -123,3 +123,14 @@ for (const colorScheme of ["light", "dark"] as const) {
     });
   });
 }
+
+// The phone layout is for phones only: a desktop window gets the plain card.
+test("a desktop window has no swipe track", async ({ page }) => {
+  await page.goto(
+    "/#/books/read?book=en-shakespeare-sonnet-18&lang=en&verse=1",
+  );
+  await expect(page.locator(".wu-card").first()).toBeVisible();
+  await expect(page.locator(".nx-swipe")).toHaveCount(0);
+  await expect(page.locator(".nx-reader[data-reading]")).toHaveCount(0);
+  await expect(page.locator(".nx-icon").first()).toBeHidden();
+});

@@ -1,6 +1,11 @@
 // The shell of the new look. Material, color and edge come from writing-ui;
 // this file only lays out the strips and the view between them.
 
+@import "./phone.less";
+
+// `@media @phone` uses the LESS variable of phone.less; stylelint cannot read it.
+/* stylelint-disable media-query-no-invalid */
+
 body {
   margin: 0;
 }
@@ -756,7 +761,15 @@ body {
 // and as high as its content, with the title and the pickers in a compact
 // strip on top and the four passage actions in one row of icon buttons
 // below, so that everything stays above the on-screen keyboard.
-@media (max-width: 600px) {
+.nx-icon {
+  display: none;
+}
+
+@media @phone {
+  .nx-icon {
+    display: inline;
+  }
+
   .nx-passage-actions {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -777,20 +790,6 @@ body {
         order: -1;
         font-size: 17px;
         line-height: 1;
-      }
-
-      &:nth-child(2)::before,
-      &:nth-child(3)::before {
-        font-size: 17px;
-        line-height: 1;
-      }
-
-      &:nth-child(2)::before {
-        content: "↻";
-      }
-
-      &:nth-child(3)::before {
-        content: "⚄";
       }
     }
   }
@@ -887,7 +886,7 @@ body {
 // Home on a phone, in the language of the reader card: the welcome card as
 // wide as the screen, near the top and as high as its text, with a small
 // letterhead over a line and the greeting in plain typewriter size.
-@media (max-width: 600px) {
+@media @phone {
   .nx-cue {
     font-size: 13px;
 
@@ -974,7 +973,7 @@ body {
   }
 }
 
-@media (max-width: 600px) and (pointer: coarse) {
+@media @phone {
   .nx-reader[data-reading] {
     // No caret while reading.
     --typing-underline-transform: scale(0);
@@ -989,7 +988,7 @@ body {
   display: none;
 }
 
-@media (max-width: 600px) and (pointer: coarse) {
+@media @phone {
   // The free space between the mast and the action bar, which is pinned to
   // the bottom of the visible area (thumb reach, above the soft keyboard).
   .nx-reader[data-swipe] {
