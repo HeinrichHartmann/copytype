@@ -276,3 +276,24 @@ test("a random Psalm reopens at the same verse", async ({ page }) => {
   await expect(page.getByRole("dialog")).toHaveCount(0);
   await expect(page.getByRole("textbox")).toBeFocused();
 });
+
+test("Previous and Next work from a verse a random draw landed on", async ({
+  page,
+}) => {
+  // A fresh lesson at verse 4, like after a random draw: it has shown no
+  // passage yet, so Previous must step back through the book.
+  await page.goto(
+    "/#/books/read?book=en-psalms&lang=en&chapter=psalm-30&verse=4",
+  );
+  const verse = page.getByRole("button", { name: /^Verse \d+/ });
+  await expect(verse).toContainText("Verse 4");
+  const previous = page.getByRole("button", { name: /Previous/ });
+  await expect(previous).toBeEnabled();
+  await previous.click();
+  await expect(verse).toContainText("Verse 3");
+  await page.getByRole("button", { name: /Next/ }).click();
+  await expect(verse).toContainText("Verse 4");
+  await previous.click();
+  await previous.click();
+  await expect(verse).toContainText("Verse 2");
+});

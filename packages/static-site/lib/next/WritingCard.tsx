@@ -40,6 +40,10 @@ export function WritingCard({
   const phone = usePhone();
   const track = useRef<HTMLDivElement>(null);
   const index = paragraphs ? paragraphAt(book, position) : -1;
+  // The lesson only remembers the passages it has shown itself. After a random
+  // draw (or a chapter jump) it starts in the middle of the book, so step back
+  // through the book itself.
+  const back = previous ?? (index > 0 ? () => jump(index - 1) : null);
   const neighbour = (i: number) =>
     phone && paragraphs && index >= 0 ? (paragraphs[i] ?? null) : null;
   const before = neighbour(index - 1);
@@ -51,8 +55,7 @@ export function WritingCard({
     onTap: openKeyboard,
     onTurn: (dir) => {
       if (dir > 0) next();
-      else if (previous) previous();
-      else jump(index - 1);
+      else back?.();
     },
   });
   const percent = (100 * (completedCards + passageProgress)) / batchSize;
@@ -140,11 +143,7 @@ export function WritingCard({
         card
       )}
       <div className="nx-passage-actions">
-        <button
-          type="button"
-          disabled={!previous}
-          onClick={previous ?? undefined}
-        >
+        <button type="button" disabled={!back} onClick={back ?? undefined}>
           <span aria-hidden="true">← </span>
           {strings.previousPassage}
         </button>
