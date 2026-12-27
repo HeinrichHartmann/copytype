@@ -40,11 +40,7 @@ const escape = (text) =>
 /** Renders the gallery page for `[{ journey, steps: [{ file, name, caption }] }]`. */
 export function renderIndex(
   journeys,
-  {
-    banner = "",
-    baselineLink = false,
-    title = "Copytype journey gallery",
-  } = {},
+  { banner = "", title = "Copytype journey gallery" } = {},
 ) {
   const sorted = [...journeys].sort((a, b) => {
     const ia = journeyOrder.indexOf(a.journey);
@@ -87,7 +83,7 @@ section.phone figcaption { min-height: 2.8em; font-size: 13px; }
 section.phone figcaption code { display: block; margin: 0; }
 </style>
 <h1>${escape(title)}</h1>
-${banner ? `<p><b>${escape(banner)}</b></p>\n` : ""}${baselineLink ? '<p><a href="baseline/index.html">Before the redesign</a></p>\n' : ""}${sections.join("\n")}
+${banner ? `<p><b>${escape(banner)}</b></p>\n` : ""}${sections.join("\n")}
 </html>
 `;
 }
@@ -105,26 +101,19 @@ export function writeIndex(dir = out, options = {}) {
 }
 
 /**
- * Copies the gallery and the baseline into `<buildDir>/gallery/` so that they
+ * Copies the gallery into `<buildDir>/gallery/` so that they
  * are published with the site. A missing or partial gallery (the journeys
  * failed) never fails the publication: a note takes its place.
  */
 export function publish(buildDir, { failed = false } = {}) {
   const target = join(buildDir, "gallery");
   mkdirSync(target, { recursive: true });
-  const baseline = join(root, "gallery", "baseline");
-  const hasBaseline = existsSync(baseline);
-  if (hasBaseline) {
-    cpSync(baseline, join(target, "baseline"), { recursive: true });
-    writeIndex(join(target, "baseline"), { title: "Before the redesign" });
-  }
   if (existsSync(join(out, "index.html"))) {
     cpSync(out, target, {
       recursive: true,
       filter: (src) => !src.includes(".test-results"),
     });
     writeIndex(target, {
-      baselineLink: hasBaseline,
       banner: failed
         ? "The journeys failed on this build; this gallery may be incomplete."
         : "",
@@ -136,7 +125,6 @@ export function publish(buildDir, { failed = false } = {}) {
 <meta charset="utf-8">
 <title>Gallery</title>
 <p>The gallery is not available for this build.${failed ? " The journeys failed." : ""}</p>
-${hasBaseline ? '<p><a href="baseline/index.html">Before the redesign</a></p>' : ""}
 `,
     );
   }

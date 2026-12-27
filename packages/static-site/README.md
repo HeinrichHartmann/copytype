@@ -197,8 +197,7 @@ npm run e2e -w @keybr/static-site            # same journeys as tests
 
 `gallery` builds the site first if `build/` is missing (`--build` forces it),
 and `npm run e2e` also writes the gallery. Open
-`packages/static-site/gallery/out/index.html`. `gallery/out/` is git-ignored;
-`gallery/baseline/` holds the screenshots of the app before the redesign.
+`packages/static-site/gallery/out/index.html`. `gallery/out/` is git-ignored.
 Install the browser once with `npx playwright install chromium`.
 
 Determinism (`e2e/support.ts`), so screenshots repeat run to run: a fresh
@@ -223,8 +222,8 @@ text over CSS classes. Add the journey name to `journeyOrder` in
 `scripts/gallery.js` to place it in the index. The tests are served by
 `e2e/serve.js` (the static server of `check-runtime`, `*.data` as
 `application/octet-stream`); `.github/workflows/e2e.yml` runs them in CI. The Pages workflow also runs
-them and publishes the gallery and the baseline at `/gallery/` and
-`/gallery/baseline/` (`node scripts/gallery.js --publish build`); if the
+them and publishes the gallery at `/gallery/`
+(`node scripts/gallery.js --publish build`); if the
 journeys fail, the site is still published, with a note in the gallery.
 
 ## Deployment
