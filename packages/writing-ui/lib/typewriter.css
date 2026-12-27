@@ -348,3 +348,12 @@
 .wu-swipe-cell[data-side="next"] {
   inset-inline-start: calc(100% + var(--wu-swipe-gap, 16px));
 }
+
+/*
+ * Reading mode: an element marked `data-wu-reading` is being read, not
+ * typed; the caret inside it is hidden. A typing component scales its caret
+ * by --wu-caret-scale (1 when typing, 0 while reading).
+ */
+[data-wu-reading] {
+  --wu-caret-scale: 0;
+}

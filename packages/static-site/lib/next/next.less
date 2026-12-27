@@ -384,7 +384,9 @@ body {
 .nx-reader {
   --typing-underline-width: 0.62em;
   --typing-underline-height: 4px;
-  --typing-underline-transform: translate(-50%, 4px);
+  // Reading mode (writing-ui) scales the caret away.
+  --typing-underline-transform: translate(-50%, 4px)
+    scale(var(--wu-caret-scale, 1));
   --typing-underline-clip: none;
 
   --reader-inset: clamp(20px, 4vi, 56px);
@@ -967,13 +969,6 @@ body {
   .nx-hint {
     padding-inline: 6px;
     font-size: 13px;
-  }
-}
-
-@media @phone {
-  .nx-reader[data-reading] {
-    // No caret while reading.
-    --typing-underline-transform: scale(0);
   }
 }
 

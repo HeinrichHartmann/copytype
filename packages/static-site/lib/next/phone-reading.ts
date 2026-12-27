@@ -4,7 +4,7 @@ import { phoneQuery } from "writing-ui";
 /**
  * The reading view of a card on a phone. The typing input stays focused, so
  * that a hardware keyboard types as usual, but with `inputmode="none"`: no
- * soft keyboard, and no caret until the first key (`data-reading` on the
+ * soft keyboard, and no caret until the first key (`data-wu-reading` on the
  * root). The returned `open` switches to the soft keyboard (call it from a
  * tap on the text); leaving the input returns to reading. Elsewhere it does nothing.
  */
@@ -15,13 +15,13 @@ export function usePhoneReading(
     const element = root.current;
     if (!element || !matchMedia(phoneQuery).matches) return;
     const read = () => {
-      element.setAttribute("data-reading", "");
+      element.setAttribute("data-wu-reading", "");
       for (const input of element.querySelectorAll("textarea")) {
         input.inputMode = "none";
       }
     };
     const typed = () => {
-      element.removeAttribute("data-reading");
+      element.removeAttribute("data-wu-reading");
     };
     const left = (event: FocusEvent) => {
       if (event.target instanceof HTMLTextAreaElement) read();
@@ -40,7 +40,7 @@ export function usePhoneReading(
       observer.disconnect();
       element.removeEventListener("keydown", typed, true);
       element.removeEventListener("focusout", left, true);
-      element.removeAttribute("data-reading");
+      element.removeAttribute("data-wu-reading");
     };
   }, [root]);
   return useCallback(() => {
@@ -51,7 +51,7 @@ export function usePhoneReading(
     // returns to reading, then the input is switched to text.
     input.blur();
     input.inputMode = "text";
-    element.removeAttribute("data-reading");
+    element.removeAttribute("data-wu-reading");
     input.focus();
   }, [root]);
 }
