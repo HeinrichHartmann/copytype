@@ -67,9 +67,11 @@ for (const colorScheme of ["light", "dark"] as const) {
       console.log(
         `[mobile ${tag}] horizontal overflow on Practice: ${await overflow()}px`,
       );
-      // The Keyboard button opens the soft keyboard; with it up only about
+      // A tap on the text opens the soft keyboard; with it up only about
       // 400px of the screen are left.
-      await page.locator(".nx-keyboard").tap();
+      await page
+        .locator(".nx-cell:not([data-side]) [data-practice-passage]")
+        .tap();
       await expect(page.locator(".nx-reader textarea")).toHaveAttribute(
         "inputmode",
         "text",
@@ -79,11 +81,11 @@ for (const colorScheme of ["light", "dark"] as const) {
         `The sonnet above the on-screen keyboard (${tag}).`,
       );
 
-      // SPIKE (mobile-swipe): a horizontal swipe on the card goes to the
+      // A horizontal swipe on the card goes to the
       // next stanza. Playwright has no touch drag, so the touches are sent
       // through CDP (Chromium only).
       if (colorScheme === "light") {
-        await page.setViewportSize({ width: 390, height: 664 });
+        await read("book=en-shakespeare-sonnet-18&lang=en&verse=1");
         const cdp = await page.context().newCDPSession(page);
         const touch = (type: string, x: number) =>
           cdp.send("Input.dispatchTouchEvent", {
@@ -93,7 +95,14 @@ for (const colorScheme of ["light", "dark"] as const) {
         await touch("touchStart", 330);
         for (const x of [280, 220, 160, 100, 60]) await touch("touchMove", x);
         await touch("touchEnd", 60);
-        await expect(page.locator(".nx-swipe-hint")).toHaveText("2 / 4");
+        await expect(
+          page.locator(".nx-cell:not([data-side]) .nx-swipe-hint"),
+        ).toHaveText("2 / 4");
+        // A swipe is not a tap: no soft keyboard.
+        await expect(page.locator(".nx-reader textarea")).toHaveAttribute(
+          "inputmode",
+          "none",
+        );
         await page.waitForTimeout(400);
         await step(page, `${tag}-swipe`, `After a swipe: stanza 2 (${tag}).`);
       }

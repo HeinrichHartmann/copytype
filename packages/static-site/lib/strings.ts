@@ -144,8 +144,6 @@ export type ShellStrings = {
   readonly scrollToLibrary: string;
   readonly scrollCue: string;
   readonly typeAgain: string;
-  /** Opens the on-screen keyboard on a phone. */
-  readonly showKeyboard: string;
   /** `{n}` and `{total}`: the card and the number of cards (phone swipe hint). */
   readonly cardOf: string;
 };
@@ -293,7 +291,6 @@ const en: ShellStrings = {
   scrollToLibrary: "Scroll down for the library",
   scrollCue: "Scroll down for texts to type",
   typeAgain: "Type it again",
-  showKeyboard: "Keyboard",
   cardOf: "{n} / {total}",
 };
 
@@ -442,7 +439,6 @@ const de: ShellStrings = {
   scrollToLibrary: "Weiter unten geht es zur Bibliothek",
   scrollCue: "Weiter unten findest du Texte zum Abtippen",
   typeAgain: "Noch einmal tippen",
-  showKeyboard: "Tastatur",
   cardOf: "{n} von {total}",
 };
 
@@ -588,7 +584,6 @@ const la: ShellStrings = {
   scrollToLibrary: "Infra bibliothecam invenies",
   scrollCue: "Infra invenies quae describas",
   typeAgain: "Iterum describe",
-  showKeyboard: "Claviatura",
   cardOf: "{n} ex {total}",
 };
 

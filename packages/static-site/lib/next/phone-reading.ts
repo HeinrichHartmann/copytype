@@ -8,7 +8,7 @@ const phone = "(max-width: 600px) and (pointer: coarse)";
  * that a hardware keyboard types as usual, but with `inputmode="none"`: no
  * soft keyboard, and no caret until the first key (`data-reading` on the
  * root). The returned `open` switches to the soft keyboard (call it from a
- * tap); leaving the input returns to reading. Elsewhere it does nothing.
+ * tap on the text); leaving the input returns to reading. Elsewhere it does nothing.
  */
 export function usePhoneReading(
   root: RefObject<HTMLElement | null>,
