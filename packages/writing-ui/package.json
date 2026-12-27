@@ -12,7 +12,8 @@
     "dev": "vite",
     "compile": "tsc --noEmit",
     "build": "npm run compile && vite build --outDir build --base ./",
-    "gallery": "npm run build && node scripts/gallery.js"
+    "gallery": "npm run build && node scripts/gallery.js",
+    "test": "node --test 'lib/**/*.test.ts'"
   },
   "peerDependencies": {
     "react": "^19"

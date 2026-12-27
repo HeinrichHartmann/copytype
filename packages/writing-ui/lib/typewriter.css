@@ -296,3 +296,55 @@
   outline: 2px solid var(--wu-desk-accent);
   outline-offset: 4px;
 }
+
+/*
+ * The swipe track (SwipeTrack in swipe.tsx): the current card in a cell, the
+ * neighbours one gap beside it, off screen. A cell scrolls when its card is
+ * taller than the cell. Tokens, set on any ancestor:
+ *
+ *   --wu-swipe-gap          the gap between the cards (16px)
+ *   --wu-swipe-inset        the margin of the track to the screen edges (12px)
+ *   --wu-swipe-pad-block    the space above and below the track (20px)
+ *   --wu-swipe-cell-height  the most a cell may take before it scrolls (none)
+ */
+.wu-swipe {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  inline-size: 100%;
+  min-block-size: 0;
+  padding-block: var(--wu-swipe-pad-block, 20px);
+  touch-action: pan-y;
+}
+
+.wu-swipe-track {
+  position: relative;
+  flex: 1;
+  margin-inline: var(--wu-swipe-inset, 12px);
+  will-change: transform;
+}
+
+.wu-swipe-cell {
+  display: flex;
+  flex-direction: column;
+  /* Safe: a card taller than the cell starts at its top, not cut off. */
+  justify-content: safe center;
+  max-block-size: var(--wu-swipe-cell-height, none);
+  overflow-block: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+
+.wu-swipe-cell[data-side] {
+  position: absolute;
+  inset-block: 0;
+  inline-size: 100%;
+}
+
+.wu-swipe-cell[data-side="previous"] {
+  inset-inline-end: calc(100% + var(--wu-swipe-gap, 16px));
+}
+
+.wu-swipe-cell[data-side="next"] {
+  inset-inline-start: calc(100% + var(--wu-swipe-gap, 16px));
+}

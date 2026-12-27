@@ -3,13 +3,12 @@ import { type Book } from "@keybr/content";
 import { type PassageRegions } from "@keybr/page-practice";
 import { type ReactNode, useRef } from "react";
 import { useIntl } from "react-intl";
-import { Card, usePhone } from "writing-ui";
+import { Card, SwipeTrack, usePhone } from "writing-ui";
 import { finishCard } from "../card-transition.tsx";
 import { MonkMark } from "../MonkLogo.tsx";
 import { getShellStrings } from "../strings.ts";
 import { Imprint } from "./Imprint.tsx";
 import { usePhoneReading } from "./phone-reading.ts";
-import { useSwipeTrack } from "./swipe.ts";
 
 export function WritingCard({
   progress: { completedCards, batchSize, label },
@@ -37,7 +36,6 @@ export function WritingCard({
   const reader = useRef<HTMLDivElement>(null);
   const openKeyboard = usePhoneReading(reader);
   const phone = usePhone();
-  const track = useRef<HTMLDivElement>(null);
   const index = paragraphs ? paragraphAt(book, position) : -1;
   // The lesson only remembers the passages it has shown itself. After a random
   // draw (or a chapter jump) it starts in the middle of the book, so step back
@@ -47,16 +45,6 @@ export function WritingCard({
     phone && paragraphs && index >= 0 ? (paragraphs[i] ?? null) : null;
   const before = neighbour(index - 1);
   const after = neighbour(index + 1);
-  useSwipeTrack(track, {
-    canPrevious: before != null,
-    canNext: after != null,
-    turnKey: `${position.chapter}:${position.number}`,
-    onTap: openKeyboard,
-    onTurn: (dir) => {
-      if (dir > 0) next();
-      else back?.();
-    },
-  });
   const percent = (100 * (completedCards + passageProgress)) / batchSize;
   useCommands([
     {
@@ -108,31 +96,34 @@ export function WritingCard({
   // The neighbours: the same face with the plain text, so that the real card
   // can take over after a swipe without anything moving.
   const ghost = (side: "previous" | "next", text: string | null) =>
-    text != null && (
-      <div className="nx-cell" data-side={side}>
-        <ReaderFace
-          ghost={true}
-          head={
-            <div className="nx-ghost-head">
-              <MonkMark size={22} />
-              <strong>{book.title}</strong>
-            </div>
-          }
-          hint={hint(Number(position.number) + (side === "next" ? 1 : -1))}
-          text={<p className="nx-ghost-text">{text}</p>}
-        />
-      </div>
+    text == null ? null : (
+      <ReaderFace
+        ghost={true}
+        head={
+          <div className="nx-ghost-head">
+            <MonkMark size={22} />
+            <strong>{book.title}</strong>
+          </div>
+        }
+        hint={hint(Number(position.number) + (side === "next" ? 1 : -1))}
+        text={<p className="nx-ghost-text">{text}</p>}
+      />
     );
   return (
     <div className="nx-reader" ref={reader} data-swipe={phone ? "" : undefined}>
       {phone ? (
-        <div className="nx-swipe" aria-roledescription="carousel">
-          <div className="nx-track" ref={track}>
-            {ghost("previous", before)}
-            <div className="nx-cell">{card}</div>
-            {ghost("next", after)}
-          </div>
-        </div>
+        <SwipeTrack
+          previous={ghost("previous", before)}
+          current={card}
+          next={ghost("next", after)}
+          turnKey={`${position.chapter}:${position.number}`}
+          tapTarget="[data-practice-passage]"
+          onTap={openKeyboard}
+          onTurn={(dir) => {
+            if (dir > 0) next();
+            else back?.();
+          }}
+        />
       ) : (
         card
       )}

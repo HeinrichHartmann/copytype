@@ -978,7 +978,7 @@ body {
 }
 
 // The reader on a phone: one passage per card, read first and swiped
-// sideways (see swipe.ts). The card sits in the middle of the free space
+// sideways (SwipeTrack, writing-ui). The card sits in the middle of the free space
 // with the previous and the next card waiting beside it, off screen; a long
 // passage scrolls inside its cell, so the swipe is horizontal only.
 .nx-swipe-hint {
@@ -989,9 +989,13 @@ body {
   // The free space between the mast and the action bar, which is pinned to
   // the bottom of the visible area (thumb reach, above the soft keyboard).
   .nx-reader[data-swipe] {
-    --cell-gap: 16px;
     --bar: calc(62px + env(safe-area-inset-bottom, 0px));
     --cell-height: calc(100dvb - 52px - var(--bar) - 2 * 20px);
+    --wu-swipe-cell-height: var(--cell-height);
+    // The card grows with its text, so that its paper (and texture) covers
+    // all of it while the cell scrolls.
+    --wu-card-flex: none;
+    --wu-card-min-block-size: min(var(--cell-height), 380px);
     --wu-card-pad-start: 14px;
     --wu-card-pad-end: 18px;
     --wu-card-part-shrink: 0;
@@ -1009,53 +1013,6 @@ body {
       padding: 6px 8px env(safe-area-inset-bottom, 0px);
       border-block-start: 1px solid
         color-mix(in srgb, var(--wu-desk-ink) 14%, transparent);
-    }
-  }
-
-  .nx-swipe {
-    display: flex;
-    flex: 1;
-    align-items: center;
-    inline-size: 100%;
-    min-block-size: 0;
-    padding-block: 20px;
-    touch-action: pan-y;
-  }
-
-  .nx-track {
-    position: relative;
-    flex: 1;
-    margin-inline: 12px;
-    will-change: transform;
-  }
-
-  .nx-cell {
-    // The card grows with its text, so that its paper (and texture) covers
-    // all of it while the cell scrolls.
-    --wu-card-flex: none;
-    --wu-card-min-block-size: min(var(--cell-height), 380px);
-    display: flex;
-    flex-direction: column;
-    // Safe: a card taller than the cell starts at its top, not cut off.
-    justify-content: safe center;
-    max-block-size: var(--cell-height);
-    overflow-block: auto;
-    overscroll-behavior: contain;
-    scrollbar-width: none;
-
-    // The neighbours, one gap beside the current card.
-    &[data-side] {
-      position: absolute;
-      inset-block: 0;
-      inline-size: 100%;
-    }
-
-    &[data-side="previous"] {
-      inset-inline-end: calc(100% + var(--cell-gap));
-    }
-
-    &[data-side="next"] {
-      inset-inline-start: calc(100% + var(--cell-gap));
     }
   }
 

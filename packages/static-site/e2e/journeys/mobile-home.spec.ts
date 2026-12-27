@@ -70,7 +70,7 @@ for (const colorScheme of ["light", "dark"] as const) {
       // A tap on the text opens the soft keyboard; with it up only about
       // 400px of the screen are left.
       await page
-        .locator(".nx-cell:not([data-side]) [data-practice-passage]")
+        .locator(".wu-swipe-cell:not([data-side]) [data-practice-passage]")
         .tap();
       await expect(page.locator(".nx-reader textarea")).toHaveAttribute(
         "inputmode",
@@ -96,7 +96,7 @@ for (const colorScheme of ["light", "dark"] as const) {
         for (const x of [280, 220, 160, 100, 60]) await touch("touchMove", x);
         await touch("touchEnd", 60);
         await expect(
-          page.locator(".nx-cell:not([data-side]) .nx-swipe-hint"),
+          page.locator(".wu-swipe-cell:not([data-side]) .nx-swipe-hint"),
         ).toHaveText("2 / 4");
         // A swipe is not a tap: no soft keyboard.
         await expect(page.locator(".nx-reader textarea")).toHaveAttribute(
@@ -130,7 +130,7 @@ test("a desktop window has no swipe track", async ({ page }) => {
     "/#/books/read?book=en-shakespeare-sonnet-18&lang=en&verse=1",
   );
   await expect(page.locator(".wu-card").first()).toBeVisible();
-  await expect(page.locator(".nx-swipe")).toHaveCount(0);
+  await expect(page.locator(".wu-swipe")).toHaveCount(0);
   await expect(page.locator(".nx-reader[data-reading]")).toHaveCount(0);
   await expect(page.locator(".nx-icon").first()).toBeHidden();
 });

@@ -1,5 +1,5 @@
+import { equal } from "node:assert/strict";
 import { test } from "node:test";
-import { equal } from "rich-assert";
 import { classify, decide, drag } from "./swipe-math.ts";
 
 test("classify: a tap, a sideways move and a scroll", () => {
