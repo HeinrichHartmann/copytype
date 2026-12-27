@@ -493,3 +493,10 @@ Two layers, never mixed (`packages/static-site/lib/surfaces.less`):
   by every card you click (`.card-material()`, `.card-button()`).
 
 `control-plane.less` holds the type scale of the cards and labels.
+
+The new look is built on `packages/writing-ui`, a library shared with other
+apps: it must not import keybr or Copytype packages, and static-site uses it
+only through its entry points and shapes its cards with the documented
+tokens (`--wu-card-*`, `--wu-swipe-*`), never by overriding `.wu-*` rules.
+The phone is defined once, in writing-ui (`phoneQuery`, `@phone`). Both
+packages have an `architecture.test.ts` that enforces this.
