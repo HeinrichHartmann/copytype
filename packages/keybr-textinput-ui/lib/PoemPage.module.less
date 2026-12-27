@@ -3,9 +3,12 @@
   flex: 1;
 }
 
+// --poem-fit: none (set by an app on an ancestor) turns the fit off; the
+// viewport then sits in the flow (--poem-viewport-position: static) and the
+// page grows with its text.
 .viewport {
   display: grid;
-  position: absolute;
+  position: var(--poem-viewport-position, absolute);
   inset: clamp(0.5rem, 3dvb, 2rem) clamp(0.5rem, 3%, 2.5rem);
   place-items: center;
 }

@@ -7,6 +7,13 @@ import { phoneQuery } from "writing-ui";
  * soft keyboard, and no caret until the first key (`data-wu-reading` on the
  * root). The returned `open` switches to the soft keyboard (call it from a
  * tap on the text); leaving the input returns to reading. Elsewhere it does nothing.
+ *
+ * Why a hook on the DOM and not a prop: the reader gets its typing input
+ * ready-made from page-practice (`PassageRegions.input`), and the textarea is
+ * created deep inside it (TextEvents) and replaced with every passage. An
+ * `inputMode` prop would have to travel Practice -> Presenter ->
+ * PracticePassage -> TextArea -> TextEvents, with the reading state lifted
+ * out of this card into PracticeContent. So the hook keeps it in one file.
  */
 export function usePhoneReading(
   root: RefObject<HTMLElement | null>,

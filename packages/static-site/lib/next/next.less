@@ -6,6 +6,30 @@
 // `@media @phone` uses the LESS variable of writing-ui/phone.less; stylelint cannot read it.
 /* stylelint-disable media-query-no-invalid */
 
+// Named sizes of the shell: the mast (the top strip), which the views below
+// subtract, and the action bar pinned to the bottom of a phone reader.
+:root {
+  --nx-mast: 52px;
+  --nx-action-bar: 62px;
+}
+
+// A passage that takes the size its CSS gives it and grows with its text,
+// instead of the fit to the card of the desktop (see PoemPage in
+// keybr-textinput-ui): for the phone cards of Home and the reader.
+.fluid-passage() {
+  --poem-fit: none;
+  --poem-viewport-position: static;
+
+  [data-practice-passage],
+  [data-practice-passage] [data-auto-size] {
+    contain: none;
+  }
+
+  [data-poem-page] {
+    inline-size: 100%;
+  }
+}
+
 body {
   margin: 0;
 }
@@ -18,7 +42,7 @@ body {
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   box-sizing: border-box;
-  block-size: 52px;
+  block-size: var(--nx-mast);
   padding-inline: 32px;
   border-block-end: 1px solid
     var(--wu-seam, color-mix(in srgb, currentColor 13%, transparent));
@@ -344,7 +368,7 @@ body {
 
 .nx-main {
   box-sizing: border-box;
-  min-block-size: calc(100dvb - 52px);
+  min-block-size: calc(100dvb - var(--nx-mast));
 }
 
 .nx-home {
@@ -360,7 +384,7 @@ body {
   --wu-card-inline-size: min(
     1200px,
     100%,
-    calc((max(30rem, 100dvb - 52px) - 98px) * 5 / 3)
+    calc((~"max(30rem, 100dvb - var(--nx-mast))" - 98px) * 5 / 3)
   );
   --wu-card-container: inline-size;
   display: flex;
@@ -369,7 +393,7 @@ body {
   align-items: center;
   justify-content: center;
   box-sizing: border-box;
-  block-size: calc(100dvb - 52px);
+  block-size: calc(100dvb - var(--nx-mast));
   min-block-size: 30rem;
   padding: 28px;
 }
@@ -767,7 +791,42 @@ body {
   display: none;
 }
 
+// The position hint of a reader card, shown on a phone only.
+.nx-swipe-hint {
+  display: none;
+}
+
 @media @phone {
+  .nx-cue {
+    font-size: 13px;
+
+    span {
+      font-size: 16px;
+    }
+  }
+
+  .nx-ghost-head {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    order: -1;
+    min-block-size: 28px;
+    padding-block-end: 8px;
+    border-block-end: var(--separator-border);
+    color: var(--wu-ink);
+    font: var(--wu-imprint);
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+    font-variant-caps: all-small-caps;
+
+    strong {
+      overflow: hidden;
+      font-weight: 600;
+      text-overflow: ellipsis;
+    }
+  }
+
   .nx-icon {
     display: inline;
   }
@@ -855,25 +914,11 @@ body {
 
     // The fitted size of the desktop card would be tiny here: a fixed,
     // comfortable size instead, over the whole width of the card.
+    .fluid-passage();
+
     [data-poem-page] {
-      inline-size: 100% !important;
-      min-block-size: 0 !important;
-      font-size: 15px !important;
+      font-size: 15px;
       line-height: 1.45;
-    }
-
-    // The passage takes the height of its text (on the desktop card it is
-    // sized by the card and the text fitted into it).
-    [data-practice-passage],
-    [data-practice-passage] [data-auto-size] {
-      contain: none;
-    }
-
-    [data-practice-passage] div:has(> [data-poem-page]) {
-      position: static !important;
-      grid-template-rows: auto !important;
-      block-size: auto !important;
-      margin-inline: 0 !important;
     }
 
     // A verse longer than the line carries on indented below itself.
@@ -881,20 +926,10 @@ body {
       text-indent: 2ch hanging each-line;
     }
   }
-}
 
-// Home on a phone, in the language of the reader card: the welcome card as
-// wide as the screen, near the top and as high as its text, with a small
-// letterhead over a line and the greeting in plain typewriter size.
-@media @phone {
-  .nx-cue {
-    font-size: 13px;
-
-    span {
-      font-size: 16px;
-    }
-  }
-
+  // Home on a phone, in the language of the reader card: the welcome card as
+  // wide as the screen, near the top and as high as its text, with a small
+  // letterhead over a line and the greeting in plain typewriter size.
   .nx-first {
     --wu-card-gap: 12px;
     --wu-card-justify: flex-start;
@@ -926,22 +961,7 @@ body {
   }
 
   .nx-greeting {
-    [data-practice-passage],
-    [data-auto-size] {
-      contain: none;
-    }
-
-    [data-practice-passage] div:has(> [data-poem-page]) {
-      position: static !important;
-      grid-template-rows: auto !important;
-      block-size: auto !important;
-      margin-inline: 0 !important;
-    }
-
-    [data-poem-page] {
-      inline-size: 100% !important;
-      min-block-size: 0 !important;
-    }
+    .fluid-passage();
 
     // The empty statistics strip under the text.
     section > div:last-child:not(:has([data-practice-passage])) {
@@ -970,22 +990,20 @@ body {
     padding-inline: 6px;
     font-size: 13px;
   }
-}
 
-// The reader on a phone: one passage per card, read first and swiped
-// sideways (SwipeTrack, writing-ui). The card sits in the middle of the free space
-// with the previous and the next card waiting beside it, off screen; a long
-// passage scrolls inside its cell, so the swipe is horizontal only.
-.nx-swipe-hint {
-  display: none;
-}
-
-@media @phone {
+  // The reader on a phone: one passage per card, read first and swiped
+  // sideways (SwipeTrack, writing-ui). The card sits in the middle of the
+  // free space with the previous and the next card waiting beside it, off
+  // screen; a long passage scrolls inside its cell, so the swipe is
+  // horizontal only.
   // The free space between the mast and the action bar, which is pinned to
   // the bottom of the visible area (thumb reach, above the soft keyboard).
   .nx-reader[data-swipe] {
-    --bar: calc(62px + env(safe-area-inset-bottom, 0px));
-    --cell-height: calc(100dvb - 52px - var(--bar) - 2 * 20px);
+    --bar: calc(var(--nx-action-bar) + env(safe-area-inset-bottom, 0px));
+    --wu-swipe-pad-block: 20px;
+    --cell-height: calc(
+      100dvb - var(--nx-mast) - var(--bar) - 2 * var(--wu-swipe-pad-block)
+    );
     --wu-swipe-cell-height: var(--cell-height);
     // The card grows with its text, so that its paper (and texture) covers
     // all of it while the cell scrolls.
@@ -996,7 +1014,7 @@ body {
     --wu-card-part-shrink: 0;
     gap: 0;
     justify-content: flex-start;
-    block-size: calc(100dvb - 52px);
+    block-size: calc(100dvb - var(--nx-mast));
     min-block-size: 0;
     padding: 0;
     overflow: hidden;
@@ -1013,7 +1031,7 @@ body {
 
   // The passage centered between the header strip and the hint.
   .nx-reader[data-swipe] [data-practice-passage] {
-    flex: 0 0 auto !important;
+    flex: 0 0 auto;
     margin-block: auto;
   }
 
@@ -1022,10 +1040,10 @@ body {
   .nx-reader[data-swipe] [data-poem-page],
   .nx-reader[data-swipe] [data-poem-page] [dir],
   .nx-ghost-text {
-    font-size: 20px !important;
-    line-height: 1.45 !important;
+    font-size: 20px;
+    line-height: 1.45;
     text-align: center;
-    text-indent: 0 !important;
+    text-indent: 0;
   }
 
   .nx-ghost-text {
@@ -1033,28 +1051,6 @@ body {
     color: var(--textinput__color);
     font-family: var(--wu-face);
     white-space: pre-line;
-  }
-
-  .nx-ghost-head {
-    display: flex;
-    gap: 10px;
-    align-items: center;
-    order: -1;
-    min-block-size: 28px;
-    padding-block-end: 8px;
-    border-block-end: var(--separator-border);
-    color: var(--wu-ink);
-    font: var(--wu-imprint);
-    font-size: 13px;
-    letter-spacing: 0.06em;
-    white-space: nowrap;
-    font-variant-caps: all-small-caps;
-
-    strong {
-      overflow: hidden;
-      font-weight: 600;
-      text-overflow: ellipsis;
-    }
   }
 
   .nx-swipe-hint {
