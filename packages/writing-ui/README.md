@@ -43,7 +43,7 @@ import "writing-ui/typewriter.css";
     <CardBody>At the far end of the platform</CardBody>
     <Imprint>Card / 01</Imprint>
   </Card>
-</Desk>;
+</Desk>
 ```
 
 `lib/` owns the surfaces, layout primitives and `useWritingSound(volume)`
@@ -52,58 +52,13 @@ and triggers `keystroke` or `card-complete` from user actions. `playground/`
 uses the public exports. Its sample library, draft and review controls are
 not part of the package API.
 
-## Phones, card tokens, swipe track, reading mode
-
-The library knows nothing about the apps that use it (Copytype, Deckr): it
-imports no keybr or Copytype package. `lib/architecture.test.ts` checks that
-(`npm test -w writing-ui`), and Copytype's own architecture test checks that
-it uses only these entry points: `writing-ui`, `writing-ui/typewriter.css`,
-`writing-ui/phone.less` and `writing-ui/assets/*`.
-
-**Phone.** One definition: `phoneQuery`
-(`"(max-width: 600px) and (pointer: coarse)"`) and `usePhone()` from
-`writing-ui`; the style side is `@phone` in `writing-ui/phone.less`
-(`@media @phone { … }`), which must mirror the string.
-
-**Card tokens.** `Card` is a 5:3 postcard by default. An app reshapes it by
-setting tokens on the card's ancestors, never by overriding `.wu-card`:
-`--wu-card-inline-size`, `--wu-card-aspect` (`auto` for a fluid card whose
-height follows its text), `--wu-card-min-block-size`,
-`--wu-card-pad-start` / `-inline` / `-end`, `--wu-card-gap`,
-`--wu-card-justify`, `--wu-card-flex`, `--wu-card-part-shrink` (0 keeps
-every part whole so a tall card scrolls) and `--wu-card-container`;
-`--wu-paper-fill` tints one sheet. `<Card ghost>` renders the same face as a
-stand-in (aria-hidden, `data-ghost`), for example a neighbour on a swipe
-track, so real and ghost cards share their markup.
-
-**SwipeTrack.**
-
-```tsx
-<SwipeTrack
-  previous={<Card ghost>…</Card>}
-  current={<Card>…</Card>}
-  next={<Card ghost>…</Card>}
-  turnKey={id}
-  onTurn={(dir) => (dir > 0 ? goNext() : goBack())}
-  onTap={openKeyboard}
-  tapTarget="[data-text]"
-/>
-```
-
-The neighbours are rendered up front; the track follows the finger with a
-transform only and settles in 220 ms (instantly with reduced motion); only
-then `onTurn` asks the app to change the card, and a new `turnKey` puts the
-track back to rest before the next paint. Vertical moves scroll a tall card
-inside its cell; a tap inside `tapTarget` calls `onTap` from the touch
-handler (so it counts as a user gesture). `canPrevious` / `canNext` default
-to the presence of the neighbours. Tokens: `--wu-swipe-gap` (16px),
-`--wu-swipe-inset` (12px), `--wu-swipe-pad-block` (20px),
-`--wu-swipe-cell-height`. The gesture rules are pure functions in
-`swipe-math.ts`, with tests.
-
-**Reading mode.** Mark an element `data-wu-reading` while it is read rather
-than typed: inside it `--wu-caret-scale` is 0, and a typing component scales
-its caret by it.
+Two layers: `writing-ui` holds the basics (desk, paper, card, sound, the
+phone definition `phoneQuery`/`usePhone` with `@phone` in
+`writing-ui/phone.less`, and `<SwipeTrack>`, a horizontal card swipe with
+its gesture logic in `swipe-math.ts`). Everything that is Copytype's own
+(the reader, reading mode, swipe neighbours, tuning, strings) lives in
+`static-site`, which may style `.wu-*` classes directly. The library imports
+no keybr or Copytype code (`lib/architecture.test.ts`).
 
 Special Elite ships locally via Fontsource, with its notice and license
 in `public/`. The texture comes from `keybr-themes/assets`, the strikes
