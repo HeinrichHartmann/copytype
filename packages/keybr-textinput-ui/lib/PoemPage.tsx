@@ -33,17 +33,6 @@ export function PoemPage({
     const probe = ruler.current!;
     const canvas = document.createElement("canvas").getContext("2d")!;
     const measure = () => {
-      // An app may turn the fit off (`--poem-fit: none`, with a static
-      // viewport, see the module): the page then takes the size its CSS
-      // gives it and grows with its text.
-      if (
-        getComputedStyle(box).getPropertyValue("--poem-fit").trim() === "none"
-      ) {
-        target.style.fontSize = "";
-        target.style.inlineSize = "";
-        target.style.minBlockSize = "";
-        return;
-      }
       if (!box.clientWidth || !box.clientHeight) return;
       const style = getComputedStyle(probe);
       canvas.font = `${style.fontStyle} ${style.fontWeight} 64px ${style.fontFamily}`;
