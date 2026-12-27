@@ -43,7 +43,7 @@ import "writing-ui/typewriter.css";
     <CardBody>At the far end of the platform</CardBody>
     <Imprint>Card / 01</Imprint>
   </Card>
-</Desk>
+</Desk>;
 ```
 
 `lib/` owns the surfaces, layout primitives and `useWritingSound(volume)`
