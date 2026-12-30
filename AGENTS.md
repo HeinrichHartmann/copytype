@@ -17,11 +17,24 @@ keybr.com below still describe the code base Copytype is built on.
 
 ## Rules
 
+- The master session owns this project and is trusted to keep this file up to date.
+- The only user for now is the owner. No promises to others yet, but work like a professional:
+  releases, testing, good citizenship.
+- When a request from the owner is clear, implement it and release it directly to `main`, without
+  asking for further approval. Fan out to subagents where useful.
+- A release is a push to `main`. Every push of any branch deploys publicly
+  (`.github/workflows/deploy.yml`).
 - Keep merging upstream cheap: add new files rather than editing upstream files, and record
   differences in `docs/fork.md`.
-- Every push of any branch deploys publicly (`.github/workflows/deploy.yml`). Push only with the
-  owner's go.
-- While developing, run only the relevant tests (see "Seeing UI changes and tests").
+
+## Testing and releasing
+
+- Test here first: unit tests and the Chromium journeys both run on this machine.
+- While developing, run only the relevant tests (see "Seeing UI changes and tests"). For UI
+  changes, look at screenshots before releasing.
+- After a release, check that the deploy succeeded and that the live site shows the change.
+- GitHub CI may be used deliberately. The owner's budget for it is about 20 EUR, so avoid useless
+  runs; add `[skip ci]` to commits that only change documentation.
 
 ## What this is
 
