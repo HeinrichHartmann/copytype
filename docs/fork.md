@@ -8,6 +8,8 @@ upstream files.
 
 ## Fork-specific files
 
+- `AGENTS.md` (upstream file, `CLAUDE.md` links to it): added the sections
+  Purpose, How to work here and Rules and the closing cl9 note.
 - `packages/static-site/` is a new workspace package (`@keybr/static-site`):
   the static entry point, app shell, string table, webpack config, HTML
   generator, source-state warning, and the static and runtime checks. See

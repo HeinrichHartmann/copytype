@@ -2,6 +2,27 @@
 
 This file provides guidance to coding agents (Claude, Codex, etc) when working with code in this repository.
 
+## Purpose
+
+This repository is **Copytype**, a family-friendly fork of keybr.com: a calm typing practice in
+which you copy meaningful texts, deployed as plain static files. See `README.md`,
+`docs/product-brief.md` (draft) and `packages/static-site/README.md`. The sections on upstream
+keybr.com below still describe the code base Copytype is built on.
+
+## How to work here
+
+- Tasks are in beads (`bd ready`), lasting knowledge is in `wiki/`.
+- Copytype's own app is `packages/static-site`; `docs/fork.md` lists what differs from upstream.
+- Commands, tests and screenshots: see the next two sections.
+
+## Rules
+
+- Keep merging upstream cheap: add new files rather than editing upstream files, and record
+  differences in `docs/fork.md`.
+- Every push of any branch deploys publicly (`.github/workflows/deploy.yml`). Push only with the
+  owner's go.
+- While developing, run only the relevant tests (see "Seeing UI changes and tests").
+
 ## What this is
 
 keybr.com is a NodeJS/React web app that teaches touch typing by generating lessons targeting a
