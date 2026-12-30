@@ -13,7 +13,7 @@ order: 1
 # Der Panther
 
 Sein Blick ist vom Vorübergehn der Stäbe
-so müd geworden, daß er nichts mehr hält.
+so müd geworden, dass er nichts mehr hält.
 Ihm ist, als ob es tausend Stäbe gäbe
 und hinter tausend Stäben keine Welt.
 

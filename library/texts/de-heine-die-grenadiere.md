@@ -13,12 +13,12 @@ order: 4
 # Die Grenadiere
 
 Nach Frankreich zogen zwei Grenadier',
-Die waren in Rußland gefangen.
+Die waren in Russland gefangen.
 Und als sie kamen ins deutsche Quartier,
 Sie ließen die Köpfe hangen.
 
 Da hörten sie beide die traurige Mär':
-Daß Frankreich verloren gegangen,
+Dass Frankreich verloren gegangen,
 Besiegt und zerschlagen das große Heer,-
 Und der Kaiser, der Kaiser gefangen.
 
@@ -33,8 +33,8 @@ Doch hab' ich Weib und Kind zu Haus,
 Die ohne mich verderben.
 
 Was schert mich Weib, was schert mich Kind!
-Ich trage weit beßres Verlangen;
-Laß sie betteln gehn, wenn sie hungrig sind,-
+Ich trage weit bessres Verlangen;
+Lass sie betteln gehn, wenn sie hungrig sind,-
 Mein Kaiser, mein Kaiser gefangen!
 
 Gewähr mir, Bruder, eine Bitt':

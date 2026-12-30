@@ -18,5 +18,5 @@ Und bekümmert sieht der Schiffer
 Glatte Fläche rings umher.
 Keine Luft von keiner Seite,
 Todes-Stille fürchterlich.
-In der Ungeheuern Weite
+In der ungeheuern Weite
 Reget keine Welle sich.

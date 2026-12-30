@@ -15,7 +15,7 @@ order: 21
 Ich hab im Traum geweinet,
 Mir träumte, du lägest im Grab.
 Ich wachte auf, und die Träne
-Floß noch von der Wange herab.
+Floss noch von der Wange herab.
 
 Ich hab im Traum geweinet,
 Mir träumt', du verließest mich.

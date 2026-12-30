@@ -17,7 +17,7 @@ Ein Jüngling, den des Wissens heißer Durst
 Nach Sais in Ägypten trieb, der Priester
 Geheime Weisheit zu erlernen, hatte
 Schon manchen Grad mit schnellem Geist durcheilt,
-Stets riß ihn seine Forschbegierde weiter,
+Stets riss ihn seine Forschbegierde weiter,
 Und kaum besänftigte der Hierophant
 Den ungeduldig Strebenden. "Was hab ich,
 Wenn ich nicht alles habe?" sprach der Jüngling,
@@ -104,7 +104,7 @@ Am Fußgestell der Isis ausgestreckt.
 Was er allda gesehen und erfahren,
 Hat seine Zunge nie bekannt. Auf ewig
 War seines Lebens Heiterkeit dahin,
-Ihn riß ein tiefer Gram zum frühen Grabe.
+Ihn riss ein tiefer Gram zum frühen Grabe.
 "Weh dem", dies war sein warnungsvolles Wort,
 Wenn ungestüme Frager in ihn drangen,
 "Weh dem, der zu der Wahrheit geht durch Schuld,

@@ -21,7 +21,7 @@ Deiner ewigen Wärme
 Heilig Gefühl,
 Unendliche Schöne!
 
-Daß ich dich fassen möcht'
+Dass ich dich fassen möcht'
 In diesen Arm!
 
 <!-- lint: long -->
@@ -33,7 +33,7 @@ Du kühlst den brennenden
 Durst meines Busens,
 Lieblicher Morgenwind,
 Ruft drein die Nachtigall
-Liebend nach mir aus dem Nebelthal.
+Liebend nach mir aus dem Nebeltal.
 Ich komm'! Ich komme!
 Wohin? Ach, wohin?
 
@@ -42,7 +42,7 @@ Es schweben die Wolken
 Abwärts, die Wolken
 Neigen sich der sehnenden Liebe.
 Mir! Mir!
-In euerm Schooße
+In euerm Schoße
 Aufwärts!
 Umfangend umfangen!
 Aufwärts an deinen Busen,

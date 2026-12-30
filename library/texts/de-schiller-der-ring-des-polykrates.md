@@ -5,7 +5,7 @@ language: de
 author: Friedrich Schiller
 collection: poetry
 source: https://de.wikisource.org/wiki/Der_Ring_des_Polykrates
-credits: Friedrich Schiller (1759–1805), 1797. Schreibweise der Wikisource-Vorlage. Gemeinfrei.
+credits: Friedrich Schiller (1759–1805), 1797. Rechtschreibung modernisiert. Gemeinfrei.
 cover: de-goethe-gedichte
 order: 7
 ---
@@ -15,26 +15,26 @@ order: 7
 Er stand auf seines Daches Zinnen,
 Er schaute mit vergnügten Sinnen,
 Auf das beherrschte Samos hin.
-Dieß alles ist mir unterthänig,
-Begann er zu Egyptens König,
-Gestehe daß ich glücklich bin.
+Dies alles ist mir untertänig,
+Begann er zu Ägyptens König,
+Gestehe dass ich glücklich bin.
 
 Du hast der Götter Gunst erfahren!
-Die vormals deines Gleichen waren,
-Sie zwingt jetzt deines Scepters Macht.
+Die vormals deinesgleichen waren,
+Sie zwingt jetzt deines Zepters Macht.
 Doch einer lebt noch, sie zu rächen,
 Dich kann mein Mund nicht glücklich sprechen,
-So lang des Feindes Auge wacht.
+Solang des Feindes Auge wacht.
 
 Und eh der König noch geendet,
 Da stellt sich, von Milet gesendet,
-Ein Bote dem Tirannen dar:
-"Laß, Herr, des Opfers Düfte steigen,
+Ein Bote dem Tyrannen dar:
+"Lass, Herr, des Opfers Düfte steigen,
 Und mit des Lorbeers muntern Zweigen
 Bekränze dir dein festlich Haar.
 
 Getroffen sank dein Feind vom Speere,
-Mich sendet mit der frohen Mähre
+Mich sendet mit der frohen Märe
 Dein treuer Feldherr Polydor."
 Und nimmt aus einem schwarzen Becken
 Noch blutig, zu der Beiden Schrecken,
@@ -49,7 +49,7 @@ Schwimmt deiner Flotte zweifelnd Glück."
 
 Und eh er noch das Wort gesprochen,
 Hat ihn der Jubel unterbrochen,
-Der von der Rhede jauchzend schallt.
+Der von der Reede jauchzend schallt.
 Mit fremden Schätzen reich beladen,
 Kehrt zu den heimischen Gestaden
 Der Schiffe mastenreicher Wald.
@@ -57,34 +57,34 @@ Der Schiffe mastenreicher Wald.
 Der königliche Gast erstaunet:
 Dein Glück ist heute gut gelaunet,
 Doch fürchte seinen Unbestand.
-Der Sparter nie besiegte Schaaren
+Der Sparter nie besiegte Scharen
 Bedräuen dich mit Kriegsgefahren,
 Schon nahe sind sie diesem Strand.
 
 Und eh ihm noch das Wort entfallen,
 Da sieht mans von den Schiffen wallen,
 Und tausend Stimmen rufen: Sieg!
-Von Feindesnoth sind wir befreyet,
+Von Feindesnot sind wir befreit,
 Die Sparter hat der Sturm zerstreuet,
-Vorbey, geendet ist der Krieg.
+Vorbei, geendet ist der Krieg.
 
 Das hört der Gastfreund mit Entsetzen:
-Fürwahr, ich muß dich glücklich schätzen,
+Fürwahr, ich muss dich glücklich schätzen,
 Doch, spricht er, zittr' ich für dein Heil!
 Mir grauet vor der Götter Neide,
 Des Lebens ungemischte Freude
-Ward keinem Irdischen zu Theil."
+Ward keinem Irdischen zuteil."
 
-Auch mir ist alles wohl gerathen,
-Bey allen meinen Herrscherthaten
+Auch mir ist alles wohl geraten,
+Bei allen meinen Herrschertaten
 Begleitet mich des Himmels Huld,
-Doch hatt ich einen theuren Erben,
+Doch hatt ich einen teuren Erben,
 Den nahm mir Gott, ich sah ihn sterben,
 Dem Glück bezahlt' ich meine Schuld.
 
 Drum, willst du dich vor Leid bewahren,
 So flehe zu den Unsichtbaren,
-Daß sie zum Glück den Schmerz verleyhn.
+Dass sie zum Glück den Schmerz verleihn.
 Noch keinen sah ich frölich enden,
 Auf den mit immer vollen Händen
 Die Götter ihre Gaben streun.
@@ -103,15 +103,15 @@ Ihn will ich den Erinnen weihen,
 Ob sie mein Glück mir dann verzeihen"
 Und wirft das Kleinod in die Flut.
 
-Und bey des nächsten Morgens Lichte
+Und bei des nächsten Morgens Lichte
 Da tritt mit fröhlichem Gesichte
 Ein Fischer vor den Fürsten hin:
 Herr, diesen Fisch hab ich gefangen,
 Wie keiner noch ins Netz gegangen,
 Dir zum Geschenke bring ich ihn.
 
-Und als der Koch den Fisch zertheilet,
-Herbey der Koch erschrocken eilet,
+Und als der Koch den Fisch zerteilet,
+Herbei der Koch erschrocken eilet,
 Und ruft mit hoch erstauntem Blick:
 "Sieh Herr, den Ring, den du getragen,
 Ihn fand ich in des Fisches Magen,
@@ -119,7 +119,7 @@ O ohne Grenzen ist dein Glück!
 
 Hier wendet sich der Gast mit Grausen:
 "So kann ich hier nicht ferner hausen,
-Mein Freund kannst du nicht weiter seyn,
+Mein Freund kannst du nicht weiter sein,
 Die Götter wollen dein Verderben,
 Fort eil ich, nicht mit dir zu sterben."
 Und sprachs und schiffte schnell sich ein.

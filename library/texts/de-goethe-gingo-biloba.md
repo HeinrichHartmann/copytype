@@ -20,9 +20,9 @@ Wie's den Wissenden erbaut.
 Ist es ein lebendig Wesen,
 Das sich in sich selbst getrennt?
 Sind es zwei, die sich erlesen,
-Daß man sie als eines kennt?
+Dass man sie als eines kennt?
 
 Solche Fragen zu erwidern,
 Fand ich wohl den rechten Sinn:
 Fühlst du nicht an meinen Liedern,
-Daß ich eins und doppelt bin?
+Dass ich eins und doppelt bin?

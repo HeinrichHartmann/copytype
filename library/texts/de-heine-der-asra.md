@@ -25,9 +25,9 @@ Täglich ward er bleich und bleicher.
 Eines Abends trat die Fürstin
 Auf ihn zu mit raschen Worten:
 Deinen Namen will ich wissen,
-Deine Heimath, deine Sippschaft!
+Deine Heimat, deine Sippschaft!
 
 Und der Sklave sprach: ich heiße
-Mohamet, ich bin aus Yemmen,
+Mohamet, ich bin aus Jemen,
 Und mein Stamm sind jene Asra,
 Welche sterben wenn sie lieben.

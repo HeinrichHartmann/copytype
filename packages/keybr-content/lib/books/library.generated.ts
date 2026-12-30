@@ -18200,8 +18200,8 @@ export const libraryEntries: readonly LibraryEntry[] = [
         paragraphIndex: 0,
       },
       {
-        id: "der-thranenpfuhl",
-        title: "Der Thränenpfuhl",
+        id: "der-tranenpfuhl",
+        title: "Der Tränenpfuhl",
         paragraphIndex: 25,
       },
       {
@@ -18215,8 +18215,8 @@ export const libraryEntries: readonly LibraryEntry[] = [
         paragraphIndex: 100,
       },
       {
-        id: "guter-rath-von-einer-raupe",
-        title: "Guter Rath von einer Raupe",
+        id: "guter-rat-von-einer-raupe",
+        title: "Guter Rat von einer Raupe",
         paragraphIndex: 144,
       },
       {
@@ -18225,13 +18225,13 @@ export const libraryEntries: readonly LibraryEntry[] = [
         paragraphIndex: 211,
       },
       {
-        id: "die-tolle-theegesellschaft",
-        title: "Die tolle Theegesellschaft",
+        id: "die-tolle-teegesellschaft",
+        title: "Die tolle Teegesellschaft",
         paragraphIndex: 286,
       },
       {
-        id: "das-croquetfeld-der-konigin",
-        title: "Das Croquetfeld der Königin",
+        id: "das-krocketfeld-der-konigin",
+        title: "Das Krocketfeld der Königin",
         paragraphIndex: 386,
       },
       {

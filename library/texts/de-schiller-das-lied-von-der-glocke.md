@@ -17,32 +17,32 @@ Vivos voco. Mortuos plango. Fulgura frango.
 <!-- lint: long -->
 Fest gemauert in der Erden
 Steht die Form, aus Lehm gebrannt.
-Heute muß die Glocke werden,
+Heute muss die Glocke werden,
 Frisch, Gesellen! seid zur Hand.
 Von der Stirne heiß
-Rinnen muß der Schweiß,
+Rinnen muss der Schweiß,
 Soll das Werk den Meister loben,
 Doch der Segen kommt von oben.
 Zum Werke, das wir ernst bereiten,
 Geziemt sich wohl ein ernstes Wort;
 Wenn gute Reden sie begleiten,
 Dann fließt die Arbeit munter fort.
-So laßt uns jetzt mit Fleiß betrachten,
+So lasst uns jetzt mit Fleiß betrachten,
 Was durch die schwache Kraft entspringt,
-Den schlechten Mann muß man verachten,
+Den schlechten Mann muss man verachten,
 Der nie bedacht, was er vollbringt.
 Das ists ja, was den Menschen zieret
 Und dazu ward ihm der Verstand,
-Daß er im innern Herzen spüret,
+Dass er im innern Herzen spüret,
 Was er erschafft mit seiner Hand.
 
 Nehmet Holz vom Fichtenstamme,
-Doch recht trocken laßt es sein,
-Daß die eingepreßte Flamme
+Doch recht trocken lasst es sein,
+Dass die eingepresste Flamme
 Schlage zu dem Schwalch hinein.
 Kocht des Kupfers Brei,
 Schnell das Zinn herbei,
-Daß die zähe Glockenspeise
+Dass die zähe Glockenspeise
 Fließe nach der rechten Weise.
 
 <!-- lint: long -->
@@ -60,12 +60,12 @@ Das schlägt an die metallne Krone,
 Die es erbaulich weiter klingt.
 
 Weiße Blasen seh ich springen,
-Wohl! die Massen sind im Fluß.
-Laßt's mit Aschensalz durchdringen,
-Das befördert schnell den Guß.
+Wohl! die Massen sind im Fluss.
+Lasst's mit Aschensalz durchdringen,
+Das befördert schnell den Guss.
 Auch von Schaume rein
-Muß die Mischung sein,
-Daß vom reinlichen Metalle
+Muss die Mischung sein,
+Dass vom reinlichen Metalle
 Rein und voll die Stimme schalle.
 
 <!-- lint: long -->
@@ -80,13 +80,13 @@ Bewachen seinen goldnen Morgen-
 Die Jahre fliehen pfeilgeschwind.
 Vom Mädchen reißt sich stolz der Knabe,
 Er stürmt ins Leben wild hinaus,
-Durchmißt die Welt am Wanderstabe,
+Durchmisst die Welt am Wanderstabe,
 Fremd kehrt er heim ins Vaterhaus,
 Und herrlich, in der Jugend Prangen,
 Wie ein Gebild aus Himmels Höhn,
 Mit züchtigen, verschämten Wangen
 Sieht er die Jungfrau vor sich stehn.
-Da faßt ein namenloses Sehnen
+Da fasst ein namenloses Sehnen
 Des Jünglings Herz, er irrt allein,
 Aus seinen Augen brechen Tränen,
 Er flieht der Brüder wilden Reihn.
@@ -98,7 +98,7 @@ O! zarte Sehnsucht, süßes Hoffen,
 Der ersten Liebe goldne Zeit,
 Das Auge sieht den Himmel offen,
 Es schwelgt das Herz in Seligkeit,
-O! daß sie ewig grünen bliebe,
+O! dass sie ewig grünen bliebe,
 Die schöne Zeit der jungen Liebe!
 
 Wie sich schon die Pfeifen bräunen!
@@ -126,15 +126,15 @@ Endigt auch den Lebensmai,
 Mit dem Gürtel, mit dem Schleier
 Reißt der schöne Wahn entzwei.
 Die Leidenschaft flieht,
-Die Liebe muß bleiben,
+Die Liebe muss bleiben,
 Die Blume verblüht,
-Die Frucht muß treiben.
-Der Mann muß hinaus
+Die Frucht muss treiben.
+Der Mann muss hinaus
 Ins feindliche Leben,
-Muß wirken und streben
+Muss wirken und streben
 Und pflanzen und schaffen,
 Erlisten, erraffen,
-Muß wetten und wagen
+Muss wetten und wagen
 Das Glück zu erjagen.
 Da strömet herbei die unendliche Gabe,
 Es füllt sich der Speicher mit köstlicher Habe,
@@ -171,7 +171,7 @@ Doch mit des Geschickes Mächten
 Ist kein ew'ger Bund zu flechten,
 Und das Unglück schreitet schnell.
 
-Wohl! Nun kann der Guß beginnen,
+Wohl! Nun kann der Guss beginnen,
 Schön gezacket ist der Bruch.
 Doch, bevor wir's lassen rinnen,
 Betet einen frommen Spruch!
@@ -222,7 +222,7 @@ Taghell ist die Nacht gelichtet,
 Durch der Hände lange Kette
 Um die Wette
 Fliegt der Eimer, hoch im Bogen
-Sprützen Quellen, Wasserwogen.
+Spritzen Quellen, Wasserwogen.
 Heulend kommt der Sturm geflogen,
 Der die Flamme brausend sucht,
 Prasselnd in die dürre Frucht
@@ -257,8 +257,8 @@ Und sieh! ihm fehlt kein teures Haupt.
 In die Erd ist's aufgenommen,
 Glücklich ist die Form gefüllt,
 Wirds auch schön zu Tage kommen,
-Daß es Fleiß und Kunst vergilt?
-Wenn der Guß mißlang?
+Dass es Fleiß und Kunst vergilt?
+Wenn der Guss misslang?
 Wenn die Form zersprang?
 Ach, vielleicht indem wir hoffen
 Hat uns Unheil schon getroffen.
@@ -267,11 +267,11 @@ Hat uns Unheil schon getroffen.
 Dem dunkeln Schoß der heilgen Erde
 Vertrauen wir der Hände Tat,
 Vertraut der Sämann seine Saat
-Und hofft, daß sie entkeimen werde
+Und hofft, dass sie entkeimen werde
 Zum Segen, nach des Himmels Rat.
 Noch köstlicheren Samen bergen
 Wir traurend in der Erde Schoß,
-Und hoffen, daß er aus den Särgen
+Und hoffen, dass er aus den Särgen
 Erblühen soll zu schönerm Los.
 Von dem Dome
 Schwer und bang
@@ -297,13 +297,13 @@ An verwaister Stätte schalten
 Wird die Fremde, liebeleer.
 
 Bis die Glocke sich verkühlet
-Laßt die strenge Arbeit ruhn,
+Lasst die strenge Arbeit ruhn,
 Wie im Laub der Vogel spielet
 Mag sich jeder gütlich tun.
 Winkt der Sterne Licht,
 Ledig aller Pflicht
 Hört der Bursch die Vesper schlagen,
-Meister muß sich immer plagen.
+Meister muss sich immer plagen.
 
 <!-- lint: long -->
 Munter fördert seine Schritte
@@ -373,12 +373,12 @@ Wildem Brande schrecklich strahlt!
 
 Nun zerbrecht mir das Gebäude,
 Seine Absicht hats erfüllt,
-Daß sich Herz und Auge weide
+Dass sich Herz und Auge weide
 An dem wohlgelungnen Bild.
 Schwingt den Hammer, schwingt,
 Bis der Mantel springt,
 Wenn die Glock soll auferstehen
-Muß die Form in Stücken gehen.
+Muss die Form in Stücken gehen.
 
 <!-- lint: long -->
 Der Meister kann die Form zerbrechen
@@ -399,7 +399,7 @@ Der Feuerzunder still gehäuft,
 Das Volk, zerreißend seine Kette,
 Zur Eigenhilfe schrecklich greift!
 Da zerret an der Glocke Strängen
-Der Aufruhr, daß sie heulend schallt,
+Der Aufruhr, dass sie heulend schallt,
 Und nur geweiht zu Friedensklängen
 Die Losung anstimmt zur Gewalt.
 
@@ -437,7 +437,7 @@ Loben den erfahrnen Bilder.
 <!-- lint: long -->
 Herein! herein!
 Gesellen alle, schließt den Reihen,
-Daß wir die Glocke taufend weihen,
+Dass wir die Glocke taufend weihen,
 Concordia soll ihr Name sein,
 Zur Eintracht, zu herzinnigem Vereine
 Versammle sie die liebende Gemeine.
@@ -461,12 +461,12 @@ Begleite sie mit ihrem Schwunge
 Des Lebens wechselvolles Spiel.
 Und wie der Klang im Ohr vergehet,
 Der mächtig tönend ihr entschallt,
-So lehre sie, daß nichts bestehet,
-Daß alles Irdische verhallt.
+So lehre sie, dass nichts bestehet,
+Dass alles Irdische verhallt.
 
 Jetzo mit der Kraft des Stranges
 Wiegt die Glock mir aus der Gruft,
-Daß sie in das Reich des Klanges
+Dass sie in das Reich des Klanges
 Steige, in die Himmelsluft.
 Ziehet, ziehet, hebt!
 Sie bewegt sich, schwebt,

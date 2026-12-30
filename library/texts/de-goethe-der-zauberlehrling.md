@@ -44,11 +44,11 @@ Wasser fließe,
 Und mit reichem vollem Schwalle
 Zu dem Bade sich ergieße.
 
-Seht, er läuft zum Ufer njeder;
+Seht, er läuft zum Ufer nieder;
 Wahrlich! ist schon an dem Flusse,
-Und mit Blitzesschnelle wjeder
+Und mit Blitzesschnelle wieder
 Ist er hier mit raschem Gusse.
-Schon zum zweitenmale!
+Schon zum zweiten Male!
 Wie das Becken schwillt!
 Wie sich jede Schale
 Voll mit Wasser füllt!
@@ -83,7 +83,7 @@ Doch schon Wasserströme laufen.
 Ein verruchter Besen,
 Der nicht hören will!
 Stock, der du gewesen,
-Steh doch wjeder still!
+Steh doch wieder still!
 
 Willst's am Ende
 Gar nicht lassen?
@@ -92,9 +92,9 @@ Will dich halten,
 Und das alte Holz behende
 Mit dem scharfen Beile spalten.
 
-Seht, da kommt er schleppend wjeder!
+Seht, da kommt er schleppend wieder!
 Wie ich mich nun auf dich werfe,
-Gleich, o Kobold, liegst du njeder;
+Gleich, o Kobold, liegst du nieder;
 Krachend trifft die glatte Schärfe.
 Wahrlich! brav getroffen!
 Seht, er ist entzwei!

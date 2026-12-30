@@ -39,7 +39,7 @@ cover: en-psalms
 
 6. “Aber ich habe meinen König eingesetzt auf meinem heiligen Berg Zion.”
 
-7. Ich will von der Weisheit predigen, daß der HERR zu mir gesagt hat: “Du bist mein Sohn, heute habe ich dich gezeuget:
+7. Ich will von der Weisheit predigen, dass der HERR zu mir gesagt hat: “Du bist mein Sohn, heute habe ich dich gezeuget:
 
 8. heische von mir, so will ich dir Heiden zum Erbe geben und der Welt Enden zum Eigentum.
 
@@ -49,7 +49,7 @@ cover: en-psalms
 
 11. Dient dem HERRN mit Furcht und freut euch mit Zittern!
 
-12. Küßt den Sohn, daß er nicht zürne und ihr umkommt auf dem Wege; denn sein Zorn wird bald entbrennen. Aber wohl allen, die auf ihn trauen!
+12. Küsst den Sohn, dass er nicht zürne und ihr umkommt auf dem Wege; denn sein Zorn wird bald entbrennen. Aber wohl allen, die auf ihn trauen!
 
 # Psalm 3
 
@@ -75,7 +75,7 @@ cover: en-psalms
 
 2. Liebe Herren, wie lange soll meine Ehre geschändet werden? Wie habt ihr das Eitle so lieb und die Lüge so gern! (Sela.)
 
-3. Erkennet doch, daß der HERR seine Heiligen wunderbar führt; der HERR hört, wenn ich ihn anrufe.
+3. Erkennet doch, dass der HERR seine Heiligen wunderbar führt; der HERR hört, wenn ich ihn anrufe.
 
 4. Zürnet ihr, so sündiget nicht. Redet mit eurem Herzen auf dem Lager und harret. (Sela.)
 
@@ -85,7 +85,7 @@ cover: en-psalms
 
 7. Du erfreuest mein Herz, ob jene gleich viel Wein und Korn haben.
 
-8. Ich liege und schlafe ganz mit Frieden; denn allein du, HERR, hilfst mir, daß ich sicher wohne.
+8. Ich liege und schlafe ganz mit Frieden; denn allein du, HERR, hilfst mir, dass ich sicher wohne.
 
 # Psalm 5
 
@@ -107,9 +107,9 @@ cover: en-psalms
 
 9. Denn in ihrem Munde ist nichts Gewisses; ihr Inwendiges ist Herzeleid. Ihr Rachen ist ein offenes Grab; denn mit ihren Zungen heucheln sie.
 
-10. Sprich sie schuldig, Gott, daß sie fallen von ihrem Vornehmen. Stoße sie aus um ihrer großen Übertretungen willen; denn sie sind widerspenstig.
+10. Sprich sie schuldig, Gott, dass sie fallen von ihrem Vornehmen. Stoße sie aus um ihrer großen Übertretungen willen; denn sie sind widerspenstig.
 
-11. Laß sich freuen alle, die auf dich trauen; ewiglich laß sie rühmen, denn du beschirmst sie; fröhlich laß sein in dir, die deinen Namen lieben.
+11. Lass sich freuen alle, die auf dich trauen; ewiglich lass sie rühmen, denn du beschirmst sie; fröhlich lass sein in dir, die deinen Namen lieben.
 
 12. Denn du, HERR, segnest die Gerechten; du krönest sie mit Gnade wie mit einem Schild.
 
@@ -139,7 +139,7 @@ cover: en-psalms
 
 1. Auf dich, HERR, traue ich, mein Gott. Hilf mir von allen meinen Verfolgern und errette mich,
 
-2. daß sie nicht wie Löwen meine Seele erhaschen und zerreißen, weil kein Erretter da ist.
+2. dass sie nicht wie Löwen meine Seele erhaschen und zerreißen, weil kein Erretter da ist.
 
 3. HERR, mein Gott, habe ich solches getan und ist Unrecht in meinen Händen;
 
@@ -149,11 +149,11 @@ cover: en-psalms
 
 6. Stehe auf, HERR, in deinem Zorn, erhebe dich über den Grimm meiner Feinde und wache auf zu mir, der du Gericht verordnet hast,
 
-7. daß sich die Völker um dich sammeln; und über ihnen kehre wieder zur Höhe.
+7. dass sich die Völker um dich sammeln; und über ihnen kehre wieder zur Höhe.
 
 8. Der HERR ist Richter über die Völker. Richte mich, HERR, nach deiner Gerechtigkeit und Frömmigkeit!
 
-9. Laß der Gottlosen Bosheit ein Ende werden und fördere die Gerechten; denn du prüfst Herzen und Nieren.
+9. Lass der Gottlosen Bosheit ein Ende werden und fördere die Gerechten; denn du prüfst Herzen und Nieren.
 
 10. Mein Schild ist bei Gott, der den frommen Herzen hilft.
 
@@ -175,11 +175,11 @@ cover: en-psalms
 
 1. HERR, unser Herrscher, wie herrlich ist dein Name in allen Landen, du, den man lobt im Himmel!
 
-2. Aus dem Munde der jungen Kinder und Säuglinge hast du eine Macht zugerichtet um deiner Feinde willen, daß du vertilgest den Feind und den Rachgierigen.
+2. Aus dem Munde der jungen Kinder und Säuglinge hast du eine Macht zugerichtet um deiner Feinde willen, dass du vertilgest den Feind und den Rachgierigen.
 
 3. Wenn ich sehe die Himmel, deiner Finger Werk, den Mond und die Sterne, die du bereitet hast:
 
-4. was ist der Mensch, daß du seiner gedenkst, und des Menschenkind, daß du sich seiner annimmst?
+4. was ist der Mensch, dass du seiner gedenkst, und des Menschenkind, dass du sich seiner annimmst?
 
 5. Du hast ihn wenig niedriger gemacht denn Gott, und mit Ehre und Schmuck hast du ihn gekrönt.
 
@@ -197,7 +197,7 @@ cover: en-psalms
 
 2. Ich freue mich und bin fröhlich in dir und lobe deinen Namen, du Allerhöchster,
 
-3. daß du meine Feinde hinter sich getrieben hast; sie sind gefallen und umgekommen vor dir.
+3. dass du meine Feinde hinter sich getrieben hast; sie sind gefallen und umgekommen vor dir.
 
 4. Denn du führest mein Recht und meine Sache aus; du sitzest auf dem Stuhl, ein rechter Richter.
 
@@ -215,29 +215,29 @@ cover: en-psalms
 
 11. Lobet den HERRN, der zu Zion wohnt; verkündiget unter den Völkern sein Tun!
 
-12. Denn er gedenkt und fragt nach ihrem Blut; er vergißt nicht des Schreiens der Armen.
+12. Denn er gedenkt und fragt nach ihrem Blut; er vergisst nicht des Schreiens der Armen.
 
 13. HERR, sei mir gnädig; siehe an mein Elend unter den Feinden, der du mich erhebst aus den Toren des Todes,
 
-14. auf daß ich erzähle all deinen Preis in den Toren der Tochter Zion, daß ich fröhlich sei über deine Hilfe.
+14. auf dass ich erzähle all deinen Preis in den Toren der Tochter Zion, dass ich fröhlich sei über deine Hilfe.
 
 15. Die Heiden sind versunken in der Grube, die sie zugerichtet hatten; ihr Fuß ist gefangen in dem Netz, das sie gestellt hatten.
 
-16. So erkennt man, daß der HERR Recht schafft. Der Gottlose ist verstrickt in dem Werk seiner Hände. (Zwischenspiel. Sela.)
+16. So erkennt man, dass der HERR Recht schafft. Der Gottlose ist verstrickt in dem Werk seiner Hände. (Zwischenspiel. Sela.)
 
-17. Ach daß die Gottlosen müßten zur Hölle gekehrt werden, alle Heiden, die Gottes vergessen!
+17. Ach dass die Gottlosen müssten zur Hölle gekehrt werden, alle Heiden, die Gottes vergessen!
 
 18. Denn er wird des Armen nicht so ganz vergessen, und die Hoffnung der Elenden wird nicht verloren sein ewiglich.
 
-19. HERR, stehe auf, daß die Menschen nicht Oberhand haben; laß alle Heiden vor dir gerichtet werden!
+19. HERR, stehe auf, dass die Menschen nicht Oberhand haben; lass alle Heiden vor dir gerichtet werden!
 
-20. Gib ihnen, HERR, einen Meister, daß die Heiden erkennen, daß sie Menschen sind. (Sela.)
+20. Gib ihnen, HERR, einen Meister, dass die Heiden erkennen, dass sie Menschen sind. (Sela.)
 
 # Psalm 10
 
 1. HERR, warum trittst du so ferne, verbirgst dich zur Zeit der Not?
 
-2. Weil der Gottlose Übermut treibt, muß der Elende leiden; sie hängen sich aneinander und erdenken böse Tücke.
+2. Weil der Gottlose Übermut treibt, muss der Elende leiden; sie hängen sich aneinander und erdenken böse Tücke.
 
 3. Denn der Gottlose rühmt sich seines Mutwillens, und der Geizige sagt dem Herrn ab und lästert ihn.
 
@@ -251,13 +251,13 @@ cover: en-psalms
 
 8. Er sitzt und lauert in den Dörfern; er erwürgt die Unschuldigen heimlich; seine Augen spähen nach dem Armen.
 
-9. Er lauert im Verborgenen wie ein Löwe in der Höhle; er lauert, daß er den Elenden erhasche, und er hascht ihn, wenn er ihn in sein Netz zieht.
+9. Er lauert im Verborgenen wie ein Löwe in der Höhle; er lauert, dass er den Elenden erhasche, und er hascht ihn, wenn er ihn in sein Netz zieht.
 
 10. Er zerschlägt und drückt nieder und stößt zu Boden den Armen mit Gewalt.
 
 11. Er spricht in seinem Herzen: Gott hat's vergessen; er hat sein Antlitz verborgen, er wird's nimmermehr sehen.
 
-12. Stehe auf, HERR; Gott, erhebe deine Hand; vergiß der Elenden nicht!
+12. Stehe auf, HERR; Gott, erhebe deine Hand; vergiss der Elenden nicht!
 
 13. Warum soll der Gottlose Gott lästern und in seinem Herzen sprechen: Du fragest nicht darnach?
 
@@ -267,9 +267,9 @@ cover: en-psalms
 
 16. Der HERR ist König immer und ewiglich; die Heiden müssen aus seinem Land umkommen.
 
-17. Das Verlangen der Elenden hörst du, HERR; ihr Herz ist gewiß, daß dein Ohr darauf merket,
+17. Das Verlangen der Elenden hörst du, HERR; ihr Herz ist gewiss, dass dein Ohr darauf merket,
 
-18. daß du Recht schaffest dem Waisen und Armen, daß der Mensch nicht mehr trotze auf Erden.
+18. dass du Recht schaffest dem Waisen und Armen, dass der Mensch nicht mehr trotze auf Erden.
 
 # Psalm 11
 
@@ -281,7 +281,7 @@ cover: en-psalms
 
 4. Der HERR ist in seinem heiligen Tempel, des HERRN Stuhl ist im Himmel; seine Augen sehen darauf, seine Augenlider prüfen die Menschenkinder.
 
-5. Der HERR prüft den Gerechten; seine Seele haßt den Gottlosen und die gerne freveln.
+5. Der HERR prüft den Gerechten; seine Seele hasst den Gottlosen und die gerne freveln.
 
 6. Er wird regnen lassen über die Gottlosen Blitze, Feuer und Schwefel und wird ihnen ein Wetter zum Lohn geben.
 
@@ -311,29 +311,29 @@ cover: en-psalms
 
 2. Wie lange soll ich sorgen in meiner Seele und mich ängsten in meinem Herzen täglich? Wie lange soll sich mein Feind über mich erheben?
 
-3. Schaue doch und erhöre mich, HERR, mein Gott! Erleuchte meine Augen, daß ich nicht dem Tode entschlafe,
+3. Schaue doch und erhöre mich, HERR, mein Gott! Erleuchte meine Augen, dass ich nicht dem Tode entschlafe,
 
-4. daß nicht mein Feind rühme, er sei mein mächtig geworden, und meine Widersacher sich nicht freuen, daß ich niederlage.
+4. dass nicht mein Feind rühme, er sei mein mächtig geworden, und meine Widersacher sich nicht freuen, dass ich niederlage.
 
-5. Ich hoffe aber darauf, daß du so gnädig bist; mein Herz freut sich, daß du so gerne hilfst.
+5. Ich hoffe aber darauf, dass du so gnädig bist; mein Herz freut sich, dass du so gerne hilfst.
 
-6. Ich will dem HERRN singen, daß er so wohl an mir tut.
+6. Ich will dem HERRN singen, dass er so wohl an mir tut.
 
 # Psalm 14
 
 1. Die Toren sprechen in ihrem Herzen: Es ist kein Gott. Sie taugen nichts und sind ein Greuel mit ihrem Wesen; da ist keiner, der Gutes tue.
 
-2. Der HERR schaut vom Himmel auf der Menschen Kinder, daß er sehe, ob jemand klug sei und nach Gott frage.
+2. Der HERR schaut vom Himmel auf der Menschen Kinder, dass er sehe, ob jemand klug sei und nach Gott frage.
 
 3. Aber sie sind alle abgewichen und allesamt untüchtig; da ist keiner, der Gutes tue, auch nicht einer.
 
-4. Will denn der Übeltäter keiner das merken, die mein Volk fressen, daß sie sich nähren; aber den HERRN rufen sie nicht an?
+4. Will denn der Übeltäter keiner das merken, die mein Volk fressen, dass sie sich nähren; aber den HERRN rufen sie nicht an?
 
 5. Da fürchten sie sich; denn Gott ist bei dem Geschlecht der Gerechten.
 
 6. Ihr schändet des Armen Rat; aber Gott ist seine Zuversicht.
 
-7. Ach daß die Hilfe aus Zion über Israel käme und der HERR sein gefangen Volk erlösete! So würde Jakob fröhlich sein und Israel sich freuen.
+7. Ach dass die Hilfe aus Zion über Israel käme und der HERR sein gefangen Volk erlösete! So würde Jakob fröhlich sein und Israel sich freuen.
 
 # Psalm 15
 
@@ -367,7 +367,7 @@ cover: en-psalms
 
 9. Darum freut sich mein Herz, und meine Ehre ist fröhlich; auch mein Fleisch wird sicher liegen.
 
-10. Denn du wirst meine Seele nicht dem Tode lassen und nicht zugeben, daß dein Heiliger verwese.
+10. Denn du wirst meine Seele nicht dem Tode lassen und nicht zugeben, dass dein Heiliger verwese.
 
 11. Du tust mir kund den Weg zum Leben; vor dir ist Freude die Fülle und liebliches Wesen zu deiner Rechten ewiglich.
 
@@ -377,13 +377,13 @@ cover: en-psalms
 
 2. Sprich du in meiner Sache und schaue du aufs Recht.
 
-3. Du prüfst mein Herz und siehst nach ihm des Nachts und läuterst mich, und findest nichts. Ich habe mir vorgesetzt, daß mein Mund nicht soll übertreten.
+3. Du prüfst mein Herz und siehst nach ihm des Nachts und läuterst mich, und findest nichts. Ich habe mir vorgesetzt, dass mein Mund nicht soll übertreten.
 
 4. Ich bewahre mich in dem Wort deiner Lippen vor Menschenwerk, vor dem Wege des Mörders.
 
-5. Erhalte meinen Gang auf deinen Fußsteigen, daß meine Tritte nicht gleiten.
+5. Erhalte meinen Gang auf deinen Fußsteigen, dass meine Tritte nicht gleiten.
 
-6. Ich rufe zu dir, daß du, Gott, wollest mich erhören; neige deine Ohren zu mir, höre meine Rede.
+6. Ich rufe zu dir, dass du, Gott, wollest mich erhören; neige deine Ohren zu mir, höre meine Rede.
 
 7. Beweise deine wunderbare Güte, du Heiland derer, die dir vertrauen, wider die, so sich gegen deine rechte Hand setzen.
 
@@ -393,7 +393,7 @@ cover: en-psalms
 
 10. Ihr Herz schließen sie zu; mit ihrem Munde reden sie stolz.
 
-11. Wo wir gehen, so umgeben sie uns; ihre Augen richten sie dahin, daß sie uns zur Erde stürzen;
+11. Wo wir gehen, so umgeben sie uns; ihre Augen richten sie dahin, dass sie uns zur Erde stürzen;
 
 12. gleichwie ein Löwe, der des Raubes begehrt, wie ein junger Löwe, der in der Höhle sitzt.
 
@@ -419,7 +419,7 @@ cover: en-psalms
 
 7. Die Erde bebte und ward bewegt, und die Grundfesten der Berge regten sich und bebten, da er zornig war.
 
-8. Dampf ging von seiner Nase und verzehrend Feuer von seinem Munde, daß es davon blitzte.
+8. Dampf ging von seiner Nase und verzehrend Feuer von seinem Munde, dass es davon blitzte.
 
 9. Er neigte den Himmel und fuhr herab, und Dunkel war unter seinen Füßen.
 
@@ -431,7 +431,7 @@ cover: en-psalms
 
 13. Und der HERR donnerte im Himmel, und der Höchste ließ seinen Donner aus mit Hagel und Blitzen.
 
-14. Er schoß seine Strahlen und zerstreute sie; er ließ sehr blitzen und schreckte sie.
+14. Er schoss seine Strahlen und zerstreute sie; er ließ sehr blitzen und schreckte sie.
 
 15. Da sah man das Bett der Wasser, und des Erdbodens Grund ward aufgedeckt, HERR, von deinem Schelten, von dem Odem und Schnauben deiner Nase.
 
@@ -441,7 +441,7 @@ cover: en-psalms
 
 18. die mich überwältigten zur Zeit meines Unglücks; und der HERR ward meine Zuversicht.
 
-19. Und er führte mich aus ins Weite. Er riß mich heraus; denn er hatte Lust zu mir.
+19. Und er führte mich aus ins Weite. Er riss mich heraus; denn er hatte Lust zu mir.
 
 20. Der HERR tut wohl an mir nach meiner Gerechtigkeit; er vergilt mir nach der Reinigkeit meiner Hände.
 
@@ -475,7 +475,7 @@ cover: en-psalms
 
 35. Du gibst mir den Schild deines Heils, und deine Rechte stärkt mich; und wenn du mich demütigst, machst du mich groß.
 
-36. Du machst unter mir Raum zu gehen, daß meine Knöchel nicht wanken.
+36. Du machst unter mir Raum zu gehen, dass meine Knöchel nicht wanken.
 
 37. Ich will meinen Feinden nachjagen und sie ergreifen, und nicht umkehren, bis ich sie umgebracht habe.
 
@@ -483,7 +483,7 @@ cover: en-psalms
 
 39. Du kannst mich rüsten mit Stärke zum Streit; du kannst unter mich werfen, die sich wider mich setzen.
 
-40. Du gibst mir meine Feinde in die Flucht, daß ich meine Hasser verstöre.
+40. Du gibst mir meine Feinde in die Flucht, dass ich meine Hasser verstöre.
 
 41. Sie rufen-aber da ist kein Helfer-zum HERRN; aber er antwortet ihnen nicht.
 
@@ -519,7 +519,7 @@ cover: en-psalms
 
 6. Sie geht auf an einem Ende des Himmels und läuft um bis wieder an sein Ende, und bleibt nichts vor ihrer Hitze verborgen.
 
-7. Das Gesetz des HERRN ist vollkommen und erquickt die Seele; das Zeugnis des HERRN ist gewiß und macht die Unverständigen weise.
+7. Das Gesetz des HERRN ist vollkommen und erquickt die Seele; das Zeugnis des HERRN ist gewiss und macht die Unverständigen weise.
 
 8. Die Befehle des HERRN sind richtig und erfreuen das Herz; die Gebote des HERRN sind lauter und erleuchten die Augen.
 
@@ -531,9 +531,9 @@ cover: en-psalms
 
 12. Wer kann merken, wie oft er fehlet? Verzeihe mir die verborgenen Fehle!
 
-13. Bewahre auch deinen Knecht vor den Stolzen, daß sie nicht über mich herrschen, so werde ich ohne Tadel sein und unschuldig bleiben großer Missetat.
+13. Bewahre auch deinen Knecht vor den Stolzen, dass sie nicht über mich herrschen, so werde ich ohne Tadel sein und unschuldig bleiben großer Missetat.
 
-14. Laß dir wohl gefallen die Rede meines Mundes und das Gespräch meines Herzens vor dir, HERR, mein Hort und mein Erlöser.
+14. Lass dir wohl gefallen die Rede meines Mundes und das Gespräch meines Herzens vor dir, HERR, mein Hort und mein Erlöser.
 
 # Psalm 20
 
@@ -545,9 +545,9 @@ cover: en-psalms
 
 4. Er gebe dir was dein Herz begehrt, und erfülle alle deine Anschläge.
 
-5. Wir rühmen, daß du uns hilfst, und im Namen unsres Gottes werfen wir Panier auf. Der HERR gewähre dir alle deine Bitten!
+5. Wir rühmen, dass du uns hilfst, und im Namen unsres Gottes werfen wir Panier auf. Der HERR gewähre dir alle deine Bitten!
 
-6. Nun merke ich, daß der HERR seinem Gesalbten hilft und erhöht ihn in seinen heiligen Himmel; seine rechte Hand hilft mit Macht.
+6. Nun merke ich, dass der HERR seinem Gesalbten hilft und erhöht ihn in seinen heiligen Himmel; seine rechte Hand hilft mit Macht.
 
 7. Jene verlassen sich auf Wagen und Rosse; wir aber denken an den Namen des HERRN, unsers Gottes.
 
@@ -579,7 +579,7 @@ cover: en-psalms
 
 11. Denn sie gedachten dir Übles zu tun und machten Anschläge, die sie nicht konnten ausführen.
 
-12. Denn du wirst machen, daß sie den Rücken kehren; mit deiner Sehne wirst du gegen ihr Antlitz zielen.
+12. Denn du wirst machen, dass sie den Rücken kehren; mit deiner Sehne wirst du gegen ihr Antlitz zielen.
 
 13. HERR, erhebe dich in deiner Kraft, so wollen wir singen und loben deine Macht.
 
@@ -593,7 +593,7 @@ cover: en-psalms
 
 4. Unsre Väter hofften auf dich; und da sie hofften, halfst du ihnen aus.
 
-5. Zu dir schrieen sie und wurden errettet; sie hofften auf dich und wurden nicht zu Schanden.
+5. Zu dir schrien sie und wurden errettet; sie hofften auf dich und wurden nicht zu Schanden.
 
 6. Ich aber bin ein Wurm und kein Mensch, ein Spott der Leute und Verachtung des Volks.
 
@@ -635,17 +635,17 @@ cover: en-psalms
 
 25. Dich will ich preisen in der großen Gemeinde; ich will mein Gelübde bezahlen vor denen, die ihn fürchten.
 
-26. Die Elenden sollen essen, daß sie satt werden; und die nach dem HERRN fragen, werden ihn preisen; euer Herz soll ewiglich leben.
+26. Die Elenden sollen essen, dass sie satt werden; und die nach dem HERRN fragen, werden ihn preisen; euer Herz soll ewiglich leben.
 
 27. Es werden gedenken und sich zum HERRN bekehren aller Welt Enden und vor ihm anbeten alle Geschlechter der Heiden.
 
 28. Denn des HERRN ist das Reich, und er herrscht unter den Heiden.
 
-29. Alle Fetten auf Erden werden essen und anbeten; vor ihm werden die Kniee beugen alle, die im Staub liegen, und die, so kümmerlich leben.
+29. Alle Fetten auf Erden werden essen und anbeten; vor ihm werden die Knie beugen alle, die im Staub liegen, und die, so kümmerlich leben.
 
 30. Er wird einen Samen haben, der ihm dient; vom Herrn wird man verkündigen zu Kindeskind.
 
-31. Sie werden kommen und seine Gerechtigkeit predigen dem Volk, das geboren wird, daß er's getan hat.
+31. Sie werden kommen und seine Gerechtigkeit predigen dem Volk, das geboren wird, dass er's getan hat.
 
 # Psalm 23
 
@@ -675,11 +675,11 @@ cover: en-psalms
 
 6. Das ist das Geschlecht, das nach ihm fragt, das da sucht dein Antlitz, Gott Jakobs. (Sela.)
 
-7. Machet die Tore weit und die Türen in der Welt hoch, daß der König der Ehren einziehe!
+7. Machet die Tore weit und die Türen in der Welt hoch, dass der König der Ehren einziehe!
 
 8. Wer ist derselbe König der Ehren? Es ist der HERR, stark und mächtig, der HERR, mächtig im Streit.
 
-9. Machet die Tore weit und die Türen in der Welt hoch, daß der König der Ehren einziehe!
+9. Machet die Tore weit und die Türen in der Welt hoch, dass der König der Ehren einziehe!
 
 10. Wer ist derselbe König der Ehren? Es ist der HERR Zebaoth; er ist der König der Ehren. (Sela.)
 
@@ -687,7 +687,7 @@ cover: en-psalms
 
 1. Nach dir, HERR, verlangt mich.
 
-2. Mein Gott, ich hoffe auf dich; laß mich nicht zu Schanden werden, daß sich meine Feinde nicht freuen über mich.
+2. Mein Gott, ich hoffe auf dich; lass mich nicht zu Schanden werden, dass sich meine Feinde nicht freuen über mich.
 
 3. Denn keiner wird zu Schanden, der dein harret; aber zu Schanden müssen sie werden, die leichtfertigen Verächter.
 
@@ -711,7 +711,7 @@ cover: en-psalms
 
 13. Seine Seele wird im Guten wohnen, und sein Same wird das Land besitzen.
 
-14. Das Geheimnis des HERRN ist unter denen, die ihn fürchten; und seinen Bund läßt er sie wissen.
+14. Das Geheimnis des HERRN ist unter denen, die ihn fürchten; und seinen Bund lässt er sie wissen.
 
 15. Meine Augen sehen stets zu dem HERRN; denn er wird meinen Fuß aus dem Netze ziehen.
 
@@ -721,9 +721,9 @@ cover: en-psalms
 
 18. Siehe an meinen Jammer und mein Elend und vergib mir alle meine Sünden!
 
-19. Siehe, daß meiner Feinde so viel sind und hassen mich aus Frevel.
+19. Siehe, dass meiner Feinde so viel sind und hassen mich aus Frevel.
 
-20. Bewahre meine Seele und errette mich, laß mich nicht zu Schanden werden; denn ich traue auf dich.
+20. Bewahre meine Seele und errette mich, lass mich nicht zu Schanden werden; denn ich traue auf dich.
 
 21. Schlecht und Recht, das behüte mich; denn ich harre dein.
 
@@ -763,7 +763,7 @@ cover: en-psalms
 
 3. Wenn sich schon ein Heer wider mich legt, so fürchtet sich dennoch mein Herz nicht; wenn sich Krieg wider mich erhebt, so verlasse ich mich auf ihn.
 
-4. Eins bitte ich vom HERRN, das hätte ich gerne: daß ich im Hause des HERRN bleiben möge mein Leben lang, zu schauen die schönen Gottesdienste des HERRN und seinen Tempel zu betrachten.
+4. Eins bitte ich vom HERRN, das hätte ich gerne: dass ich im Hause des HERRN bleiben möge mein Leben lang, zu schauen die schönen Gottesdienste des HERRN und seinen Tempel zu betrachten.
 
 5. Denn er deckt mich in seiner Hütte zur bösen Zeit, er verbirgt mich heimlich in seinem Gezelt und erhöht mich auf einem Felsen,
 
@@ -773,7 +773,7 @@ cover: en-psalms
 
 8. Mein Herz hält dir vor dein Wort: “Ihr sollt mein Antlitz suchen.” Darum suche ich auch, HERR, dein Antlitz.
 
-9. Verbirg dein Antlitz nicht vor mir und verstoße nicht im Zorn deinen Knecht; denn du bist meine Hilfe. Laß mich nicht und tue nicht von mir die Hand ab, Gott, mein Heil!
+9. Verbirg dein Antlitz nicht vor mir und verstoße nicht im Zorn deinen Knecht; denn du bist meine Hilfe. Lass mich nicht und tue nicht von mir die Hand ab, Gott, mein Heil!
 
 10. Denn mein Vater und meine Mutter verlassen mich; aber der HERR nimmt mich auf.
 
@@ -781,13 +781,13 @@ cover: en-psalms
 
 12. Gib mich nicht in den Willen meiner Feinde; denn es stehen falsche Zeugen gegen mich und tun mir Unrecht ohne Scheu.
 
-13. Ich glaube aber doch, daß ich sehen werde das Gute des HERRN im Lande der Lebendigen.
+13. Ich glaube aber doch, dass ich sehen werde das Gute des HERRN im Lande der Lebendigen.
 
 14. Harre des HERRN! Sei getrost und unverzagt und harre des HERRN!
 
 # Psalm 28
 
-1. Wenn ich rufe zu dir, HERR, mein Hort, so schweige mir nicht, auf daß nicht, wo du schweigst, ich gleich werde denen, die in die Grube fahren.
+1. Wenn ich rufe zu dir, HERR, mein Hort, so schweige mir nicht, auf dass nicht, wo du schweigst, ich gleich werde denen, die in die Grube fahren.
 
 2. Höre die Stimme meines Flehens, wenn ich zu dir schreie, wenn ich meine Hände aufhebe zu deinem heiligen Chor.
 
@@ -853,13 +853,13 @@ cover: en-psalms
 
 11. Du hast meine Klage verwandelt in einen Reigen; du hast mir meinen Sack ausgezogen und mich mit Freude gegürtet,
 
-12. auf daß dir lobsinge meine Ehre und nicht stille werde. HERR, mein Gott, ich will dir danken in Ewigkeit.
+12. auf dass dir lobsinge meine Ehre und nicht stille werde. HERR, mein Gott, ich will dir danken in Ewigkeit.
 
 # Psalm 31
 
-1. HERR, auf dich traue ich, laß mich nimmermehr zu Schanden werden; errette mich durch deine Gerechtigkeit!
+1. HERR, auf dich traue ich, lass mich nimmermehr zu Schanden werden; errette mich durch deine Gerechtigkeit!
 
-2. Neige deine Ohren zu mir, eilend hilf mir! Sei mir ein starker Fels und eine Burg, daß du mir helfest!
+2. Neige deine Ohren zu mir, eilend hilf mir! Sei mir ein starker Fels und eine Burg, dass du mir helfest!
 
 3. Denn du bist mein Fels und meine Burg, und um deines Namens willen wolltest du mich leiten und führen.
 
@@ -869,7 +869,7 @@ cover: en-psalms
 
 6. Ich hasse, die da halten auf eitle Götzen; ich aber hoffe auf den HERRN.
 
-7. Ich freue mich und bin fröhlich über deine Güte, daß du mein Elend ansiehst und erkennst meine Seele in der Not
+7. Ich freue mich und bin fröhlich über deine Güte, dass du mein Elend ansiehst und erkennst meine Seele in der Not
 
 8. und übergibst mich nicht in die Hände des Feindes; du stellst meine Füße auf weiten Raum.
 
@@ -877,7 +877,7 @@ cover: en-psalms
 
 10. Denn mein Leben hat abgenommen vor Betrübnis und meine Zeit vor Seufzen; meine Kraft ist verfallen vor meiner Missetat, und meine Gebeine sind verschmachtet.
 
-11. Es geht mir so übel, daß ich bin eine große Schmach geworden meinen Nachbarn und eine Scheu meinen Verwandten; die mich sehen auf der Gasse, fliehen vor mir.
+11. Es geht mir so übel, dass ich bin eine große Schmach geworden meinen Nachbarn und eine Scheu meinen Verwandten; die mich sehen auf der Gasse, fliehen vor mir.
 
 12. Mein ist vergessen im Herzen wie eines Toten; ich bin geworden wie ein zerbrochenes Gefäß.
 
@@ -887,9 +887,9 @@ cover: en-psalms
 
 15. Meine Zeit steht in deinen Händen. Errette mich von der Hand meiner Feinde und von denen, die mich verfolgen.
 
-16. Laß leuchten dein Antlitz über deinen Knecht; hilf mir durch deine Güte!
+16. Lass leuchten dein Antlitz über deinen Knecht; hilf mir durch deine Güte!
 
-17. HERR, laß mich nicht zu Schanden werden; denn ich rufe dich an. Die Gottlosen müssen zu Schanden werden und schweigen in der Hölle.
+17. HERR, lass mich nicht zu Schanden werden; denn ich rufe dich an. Die Gottlosen müssen zu Schanden werden und schweigen in der Hölle.
 
 18. Verstummen müssen falsche Mäuler, die da reden gegen den Gerechten frech, stolz und höhnisch.
 
@@ -897,7 +897,7 @@ cover: en-psalms
 
 20. Du verbirgst sie heimlich bei dir vor jedermanns Trotz; du verdeckst sie in der Hütte vor den zänkischen Zungen.
 
-21. Gelobt sei der HERR, daß er hat eine wunderbare Güte mir bewiesen in einer festen Stadt.
+21. Gelobt sei der HERR, dass er hat eine wunderbare Güte mir bewiesen in einer festen Stadt.
 
 22. Denn ich sprach zu meinem Zagen: Ich bin von deinen Augen verstoßen. Dennoch hörtest du meines Flehens Stimme, da ich zu dir schrie.
 
@@ -913,17 +913,17 @@ cover: en-psalms
 
 3. Denn da ich's wollte verschweigen, verschmachteten meine Gebeine durch mein täglich Heulen.
 
-4. Denn deine Hand war Tag und Nacht schwer auf mir, daß mein Saft vertrocknete, wie es im Sommer dürre wird. (Sela.)
+4. Denn deine Hand war Tag und Nacht schwer auf mir, dass mein Saft vertrocknete, wie es im Sommer dürre wird. (Sela.)
 
 5. Darum bekannte ich dir meine Sünde und verhehlte meine Missetat nicht. Ich sprach: Ich will dem HERRN meine Übertretungen bekennen. Da vergabst du mir die Missetat meiner Sünde. (Sela.)
 
 6. Um deswillen werden die Heiligen zu dir beten zur rechten Zeit; darum, wenn große Wasserfluten kommen, werden sie nicht an dieselben gelangen.
 
-7. Du bist mein Schirm; du wirst mich vor Angst behüten, daß ich errettet gar fröhlich rühmen kann. (Sela.)
+7. Du bist mein Schirm; du wirst mich vor Angst behüten, dass ich errettet gar fröhlich rühmen kann. (Sela.)
 
 8. “Ich will dich unterweisen und dir den Weg zeigen, den du wandeln sollst; ich will dich mit meinen Augen leiten.”
 
-9. Seid nicht wie Rosse und Maultiere, die nicht verständig sind, welchen man Zaum und Gebiß muß ins Maul legen, wenn sie nicht zu dir wollen.
+9. Seid nicht wie Rosse und Maultiere, die nicht verständig sind, welchen man Zaum und Gebiss muss ins Maul legen, wenn sie nicht zu dir wollen.
 
 10. Der Gottlose hat viel Plage; wer aber auf den HERRN hofft, den wird die Güte umfangen.
 
@@ -937,7 +937,7 @@ cover: en-psalms
 
 3. Singet ihm ein neues Lied; machet's gut auf Saitenspiel mit Schall.
 
-4. Denn des HERRN Wort ist wahrhaftig; und was er zusagt, das hält er gewiß.
+4. Denn des HERRN Wort ist wahrhaftig; und was er zusagt, das hält er gewiss.
 
 5. Er liebt die Gerechtigkeit und Gericht; die Erde ist voll der Güte des Herrn.
 
@@ -967,7 +967,7 @@ cover: en-psalms
 
 18. Siehe, des HERRN Auge sieht auf die, so ihn fürchten, die auf seine Güte hoffen,
 
-19. daß er ihre Seele errette vom Tode und ernähre sie in der Teuerung.
+19. dass er ihre Seele errette vom Tode und ernähre sie in der Teuerung.
 
 20. Unsre Seele harrt auf den HERRN; er ist unsre Hilfe und Schild.
 
@@ -979,9 +979,9 @@ cover: en-psalms
 
 1. Ich will den HERRN loben allezeit; sein Lob soll immerdar in meinem Munde sein.
 
-2. Meine Seele soll sich rühmen des HERRN, daß es die Elenden hören und sich freuen.
+2. Meine Seele soll sich rühmen des HERRN, dass es die Elenden hören und sich freuen.
 
-3. Preiset mit mir den HERRN und laßt uns miteinander seinen Namen erhöhen.
+3. Preiset mit mir den HERRN und lasst uns miteinander seinen Namen erhöhen.
 
 4. Da ich den HERRN suchte, antwortete er mir und errettete mich aus aller meiner Furcht.
 
@@ -995,27 +995,27 @@ cover: en-psalms
 
 9. Fürchtet den HERRN, ihr seine Heiligen! denn die ihn fürchten, haben keinen Mangel.
 
-10. Reiche müssen darben und hungern; aber die den HERRN suchen, haben keinen Mangel an irgend einem Gut.
+10. Reiche müssen darben und hungern; aber die den HERRN suchen, haben keinen Mangel an irgendeinem Gut.
 
 11. Kommt her, Kinder, höret mir zu; ich will euch die Furcht des HERRN lehren:
 
 12. Wer ist, der Leben begehrt und gerne gute Tage hätte?
 
-13. Behüte deine Zunge vor Bösem und deine Lippen, daß sie nicht Trug reden.
+13. Behüte deine Zunge vor Bösem und deine Lippen, dass sie nicht Trug reden.
 
-14. Laß vom Bösen und tue Gutes; suche Frieden und jage ihm nach.
+14. Lass vom Bösen und tue Gutes; suche Frieden und jage ihm nach.
 
 15. Die Augen des HERRN merken auf die Gerechten und seine Ohren auf ihr Schreien;
 
-16. das Antlitz aber des HERRN steht gegen die, so Böses tun, daß er ihr Gedächtnis ausrotte von der Erde.
+16. das Antlitz aber des HERRN steht gegen die, so Böses tun, dass er ihr Gedächtnis ausrotte von der Erde.
 
 17. Wenn die Gerechten schreien, so hört der HERR und errettet sie aus all ihrer Not.
 
 18. Der HERR ist nahe bei denen, die zerbrochnes Herzens sind, und hilft denen, die ein zerschlagen Gemüt haben.
 
-19. Der Gerechte muß viel Leiden; aber der HERR hilft ihm aus dem allem.
+19. Der Gerechte muss viel Leiden; aber der HERR hilft ihm aus dem allem.
 
-20. Er bewahrt ihm alle seine Gebeine, daß deren nicht eins zerbrochen wird.
+20. Er bewahrt ihm alle seine Gebeine, dass deren nicht eins zerbrochen wird.
 
 21. Den Gottlosen wird das Unglück töten; und die den Gerechten hassen, werden Schuld haben.
 
@@ -1059,7 +1059,7 @@ cover: en-psalms
 
 18. Ich will dir danken in der großen Gemeinde, und unter vielem Volk will ich dich rühmen.
 
-19. Laß sich nicht über mich freuen, die mir unbillig feind sind, noch mit Augen spotten, die mich ohne Ursache hassen!
+19. Lass sich nicht über mich freuen, die mir unbillig feind sind, noch mit Augen spotten, die mich ohne Ursache hassen!
 
 20. Denn sie trachten Schaden zu tun und suchen falsche Anklagen gegen die Stillen im Lande
 
@@ -1069,23 +1069,23 @@ cover: en-psalms
 
 23. Erwecke dich und wache auf zu meinem Recht und zu meiner Sache, mein Gott und Herr!
 
-24. HERR, mein Gott, richte mich nach deiner Gerechtigkeit, daß sie sich über mich nicht freuen.
+24. HERR, mein Gott, richte mich nach deiner Gerechtigkeit, dass sie sich über mich nicht freuen.
 
-25. Laß sie nicht sagen in ihrem Herzen: “Da, da! das wollten wir.” Laß sie nicht sagen: “Wir haben ihn verschlungen.”
+25. Lass sie nicht sagen in ihrem Herzen: “Da, da! das wollten wir.” Lass sie nicht sagen: “Wir haben ihn verschlungen.”
 
 26. Sie müssen sich schämen und zu Schanden werden alle, die sich meines Übels freuen; sie müssen mit Schande und Scham gekleidet werden, die sich gegen mich rühmen.
 
-27. Rühmen und freuen müssen sich, die mir gönnen, daß ich recht behalte, und immer sagen: Der HERR sei hoch gelobt, der seinem Knechte wohlwill.
+27. Rühmen und freuen müssen sich, die mir gönnen, dass ich recht behalte, und immer sagen: Der HERR sei hoch gelobt, der seinem Knechte wohlwill.
 
 28. Und meine Zunge soll reden von deiner Gerechtigkeit und dich täglich preisen.
 
 # Psalm 36
 
-1. Es ist aus Grund meines Herzens von der Gottlosen Wesen gesprochen, daß keine Gottesfurcht bei ihnen ist.
+1. Es ist aus Grund meines Herzens von der Gottlosen Wesen gesprochen, dass keine Gottesfurcht bei ihnen ist.
 
-2. Sie schmücken sich untereinander selbst, daß sie ihre böse Sache fördern und andere verunglimpfem.
+2. Sie schmücken sich untereinander selbst, dass sie ihre böse Sache fördern und andere verunglimpfem.
 
-3. Alle ihre Worte sind schädlich und erlogen; sie lassen sich auch nicht weisen, daß sie Gutes täten;
+3. Alle ihre Worte sind schädlich und erlogen; sie lassen sich auch nicht weisen, dass sie Gutes täten;
 
 4. sondern sie trachten auf ihrem Lager nach Schaden und stehen fest auf dem bösen Weg und scheuen kein Arges.
 
@@ -1093,7 +1093,7 @@ cover: en-psalms
 
 6. Deine Gerechtigkeit steht wie die Berge Gottes und dein Recht wie eine große Tiefe. HERR, du hilfst Menschen und Vieh.
 
-7. Wie teuer ist deine Güte, Gott, daß Menschenkinder unter dem Schatten deiner Flügel Zuflucht haben!
+7. Wie teuer ist deine Güte, Gott, dass Menschenkinder unter dem Schatten deiner Flügel Zuflucht haben!
 
 8. Sie werden trunken von den reichen Gütern deines Hauses, und du tränkest sie mit Wonne als mit einem Strom.
 
@@ -1101,9 +1101,9 @@ cover: en-psalms
 
 10. Breite deine Güte über die, die dich kennen, und deine Gerechtigkeit über die Frommen.
 
-11. Laß mich nicht von den Stolzen untertreten werden, und die Hand der Gottlosen stürze mich nicht;
+11. Lass mich nicht von den Stolzen untertreten werden, und die Hand der Gottlosen stürze mich nicht;
 
-12. sondern laß sie, die Übeltäter, daselbst fallen, daß sie verstoßen werden und nicht bleiben mögen.
+12. sondern lass sie, die Übeltäter, daselbst fallen, dass sie verstoßen werden und nicht bleiben mögen.
 
 # Psalm 37
 
@@ -1121,7 +1121,7 @@ cover: en-psalms
 
 7. Sei stille dem HERRN und warte auf ihn; erzürne dich nicht über den, dem sein Mutwille glücklich fortgeht.
 
-8. Steh ab vom Zorn und laß den Grimm, erzürne dich nicht, daß du nicht auch übel tust.
+8. Steh ab vom Zorn und lass den Grimm, erzürne dich nicht, dass du nicht auch übel tust.
 
 9. Denn die Bösen werden ausgerottet; die aber des HERRN harren, werden das Land erben.
 
@@ -1131,9 +1131,9 @@ cover: en-psalms
 
 12. Der Gottlose droht dem Gerechten und beißt seine Zähne zusammen über ihn.
 
-13. Aber der Herr lacht sein; denn er sieht, daß sein Tag kommt.
+13. Aber der Herr lacht sein; denn er sieht, dass sein Tag kommt.
 
-14. Die Gottlosen ziehen das Schwert aus und spannen ihren Bogen, daß sie fällen den Elenden und Armen und schlachten die Frommen.
+14. Die Gottlosen ziehen das Schwert aus und spannen ihren Bogen, dass sie fällen den Elenden und Armen und schlachten die Frommen.
 
 15. Aber ihr Schwert wird in ihr Herz gehen, und ihr Bogen wird zerbrechen.
 
@@ -1159,9 +1159,9 @@ cover: en-psalms
 
 26. Er ist allezeit barmherzig und leihet gerne, und sein Same wird gesegnet sein.
 
-27. Laß vom Bösen und tue Gutes und bleibe wohnen immerdar.
+27. Lass vom Bösen und tue Gutes und bleibe wohnen immerdar.
 
-28. Denn der HERR hat das Recht lieb und verläßt seine Heiligen nicht; ewiglich werden sie bewahrt; aber der Gottlosen Same wird ausgerottet.
+28. Denn der HERR hat das Recht lieb und verlässt seine Heiligen nicht; ewiglich werden sie bewahrt; aber der Gottlosen Same wird ausgerottet.
 
 29. Die Gerechten erben das Land und bleiben ewiglich darin.
 
@@ -1171,9 +1171,9 @@ cover: en-psalms
 
 32. Der Gottlose lauert auf den Gerechten und gedenkt ihn zu töten.
 
-33. Aber der HERR läßt ihn nicht in seinen Händen und verdammt ihn nicht, wenn er verurteilt wird.
+33. Aber der HERR lässt ihn nicht in seinen Händen und verdammt ihn nicht, wenn er verurteilt wird.
 
-34. Harre auf den HERRN und halte seinen Weg, so wird er dich erhöhen, daß du das Land erbest; du wirst es sehen, daß die Gottlosen ausgerottet werden.
+34. Harre auf den HERRN und halte seinen Weg, so wird er dich erhöhen, dass du das Land erbest; du wirst es sehen, dass die Gottlosen ausgerottet werden.
 
 35. Ich habe gesehen einen Gottlosen, der war trotzig und breitete sich aus und grünte wie ein Lorbeerbaum.
 
@@ -1213,13 +1213,13 @@ cover: en-psalms
 
 12. Und die mir nach dem Leben trachten, stellen mir nach; und die mir übelwollen, reden, wie sie Schaden tun wollen, und gehen mit eitel Listen um.
 
-13. Ich aber muß sein wie ein Tauber und nicht hören, und wie ein Stummer, der seinen Mund nicht auftut,
+13. Ich aber muss sein wie ein Tauber und nicht hören, und wie ein Stummer, der seinen Mund nicht auftut,
 
-14. und muß sein wie einer, der nicht hört und der keine Widerrede in seinem Munde hat.
+14. und muss sein wie einer, der nicht hört und der keine Widerrede in seinem Munde hat.
 
 15. Aber ich harre, HERR, auf dich; du, Herr, mein Gott, wirst erhören.
 
-16. Denn ich denke: Daß sie sich ja nicht über mich freuen! Wenn mein Fuß wankte, würden sie sich hoch rühmen wider mich.
+16. Denn ich denke: Dass sie sich ja nicht über mich freuen! Wenn mein Fuß wankte, würden sie sich hoch rühmen wider mich.
 
 17. Denn ich bin zu Leiden gemacht, und mein Schmerz ist immer vor mir.
 
@@ -1227,21 +1227,21 @@ cover: en-psalms
 
 19. Aber meine Feinde leben und sind mächtig; die mich unbillig hassen, derer ist viel.
 
-20. Und die mir Arges tun um Gutes, setzen sich wider mich, darum daß ich an dem Guten halte.
+20. Und die mir Arges tun um Gutes, setzen sich wider mich, darum dass ich an dem Guten halte.
 
-21. Verlaß mich nicht, HERR! Mein Gott, sei nicht ferne von mir!
+21. Verlass mich nicht, HERR! Mein Gott, sei nicht ferne von mir!
 
 22. Eile, mir beizustehen, Herr, meine Hilfe.
 
 # Psalm 39
 
-1. Ich habe mir vorgesetzt: Ich will mich hüten, daß ich nicht sündige mit meiner Zunge. Ich will meinen Mund zäumen, weil ich muß den Gottlosen vor mir sehen.
+1. Ich habe mir vorgesetzt: Ich will mich hüten, dass ich nicht sündige mit meiner Zunge. Ich will meinen Mund zäumen, weil ich muss den Gottlosen vor mir sehen.
 
-2. Ich bin verstummt und still und schweige der Freuden und muß mein Leid in mich fressen.
+2. Ich bin verstummt und still und schweige der Freuden und muss mein Leid in mich fressen.
 
 3. Mein Herz ist entbrannt in meinem Leibe, und wenn ich daran gedenke, werde ich entzündet; ich rede mit meiner Zunge.
 
-4. Aber, HERR, lehre mich doch, daß es ein Ende mit mir haben muß und mein Leben ein Ziel hat und ich davon muß.
+4. Aber, HERR, lehre mich doch, dass es ein Ende mit mir haben muss und mein Leben ein Ziel hat und ich davon muss.
 
 5. Siehe, meiner Tage sind einer Hand breit bei dir, und mein Leben ist wie nichts vor dir. Wie gar nichts sind alle Menschen, die doch so sicher leben! (Sela.)
 
@@ -1249,7 +1249,7 @@ cover: en-psalms
 
 7. Nun, Herr, wes soll ich mich trösten? Ich hoffe auf dich.
 
-8. Errette mich von aller meiner Sünde und laß mich nicht den Narren ein Spott werden.
+8. Errette mich von aller meiner Sünde und lass mich nicht den Narren ein Spott werden.
 
 9. Ich will schweigen und meinen Mund nicht auftun; denn du hast's getan.
 
@@ -1259,13 +1259,13 @@ cover: en-psalms
 
 12. Höre mein Gebet, HERR, und vernimm mein Schreien und schweige nicht über meine Tränen; denn ich bin dein Pilger und dein Bürger wie alle meine Väter.
 
-13. Laß ab von mir, daß ich mich erquicke, ehe ich den hinfahre und nicht mehr hier sei.
+13. Lass ab von mir, dass ich mich erquicke, ehe ich den hinfahre und nicht mehr hier sei.
 
 # Psalm 40
 
 1. Ich harrte des HERRN; und er neigte sich zu mir und hörte mein Schreien
 
-2. und zog mich aus der grausamen Grube und aus dem Schlamm und stellte meine Füße auf einen Fels, daß ich gewiß treten kann;
+2. und zog mich aus der grausamen Grube und aus dem Schlamm und stellte meine Füße auf einen Fels, dass ich gewiss treten kann;
 
 3. und hat mir ein neues Lied in meinen Mund gegeben, zu loben unsern Gott. Das werden viele sehen und den HERRN fürchten und auf ihn hoffen.
 
@@ -1283,13 +1283,13 @@ cover: en-psalms
 
 10. Deine Gerechtigkeit verberge ich nicht in meinem Herzen; von deiner Wahrheit und von deinem Heil rede ich; ich verhehle deine Güte und Treue nicht vor der großen Gemeinde.
 
-11. Du aber, HERR, wollest deine Barmherzigkeit von mir nicht wenden; laß deine Güte und Treue allewege mich behüten.
+11. Du aber, HERR, wollest deine Barmherzigkeit von mir nicht wenden; lass deine Güte und Treue allewege mich behüten.
 
-12. Denn es hat mich umgeben Leiden ohne Zahl; es haben mich meine Sünden ergriffen, daß ich nicht sehen kann; ihrer ist mehr denn der Haare auf meinem Haupt, und mein Herz hat mich verlassen.
+12. Denn es hat mich umgeben Leiden ohne Zahl; es haben mich meine Sünden ergriffen, dass ich nicht sehen kann; ihrer ist mehr denn der Haare auf meinem Haupt, und mein Herz hat mich verlassen.
 
-13. Laß dir's gefallen, HERR, daß du mich errettest; eile, HERR, mir zu helfen!
+13. Lass dir's gefallen, HERR, dass du mich errettest; eile, HERR, mir zu helfen!
 
-14. Schämen müssen sich und zu Schanden werden, die mir nach meiner Seele stehen, daß sie die umbringen; zurück müssen sie fallen und zu Schanden werden, die mir Übles gönnen.
+14. Schämen müssen sich und zu Schanden werden, die mir nach meiner Seele stehen, dass sie die umbringen; zurück müssen sie fallen und zu Schanden werden, die mir Übles gönnen.
 
 15. Sie müssen in ihrer Schande erschrecken, die über mich schreien: “Da, da!”
 
@@ -1309,7 +1309,7 @@ cover: en-psalms
 
 5. Meine Feinde reden Arges gegen mich: “Wann wird er sterben und sein Name vergehen?”
 
-6. Sie kommen, daß sie schauen, und meinen's doch nicht von Herzen; sondern suchen etwas, das sie lästern mögen, gehen hin und tragen's aus.
+6. Sie kommen, dass sie schauen, und meinen's doch nicht von Herzen; sondern suchen etwas, das sie lästern mögen, gehen hin und tragen's aus.
 
 7. Alle, die mich hassen, raunen miteinander wider mich und denken Böses über mich.
 
@@ -1319,7 +1319,7 @@ cover: en-psalms
 
 10. Du aber, HERR, sei mir gnädig und hilf mir auf, so will ich sie bezahlen.
 
-11. Dabei merke ich, daß du Gefallen an mir hast, daß mein Feind über mich nicht jauchzen wird.
+11. Dabei merke ich, dass du Gefallen an mir hast, dass mein Feind über mich nicht jauchzen wird.
 
 12. Mich aber erhältst du um meiner Frömmigkeit willen und stellst mich vor dein Angesicht ewiglich.
 
@@ -1329,25 +1329,25 @@ cover: en-psalms
 
 1. Wie der Hirsch schreit nach frischem Wasser, so schreit meine Seele, Gott, zu dir.
 
-2. Meine Seele dürstet nach Gott, nach dem lebendigen Gott. Wann werde ich dahin kommen, daß ich Gottes Angesicht schaue?
+2. Meine Seele dürstet nach Gott, nach dem lebendigen Gott. Wann werde ich dahin kommen, dass ich Gottes Angesicht schaue?
 
 3. Meine Tränen sind meine Speise Tag und Nacht, weil man täglich zu mir sagt: Wo ist nun dein Gott?
 
 4. Wenn ich des innewerde, so schütte ich mein Herz aus bei mir selbst; denn ich wollte gerne hingehen mit dem Haufen und mit ihnen wallen zum Hause Gottes mit Frohlocken und Danken unter dem Haufen derer, die da feiern.
 
-5. Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott! denn ich werde ihm noch danken, daß er mir hilft mit seinem Angesicht.
+5. Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott! denn ich werde ihm noch danken, dass er mir hilft mit seinem Angesicht.
 
 6. Mein Gott, betrübt ist meine Seele in mir; darum gedenke ich an dich im Lande am Jordan und Hermonim, auf dem kleinen Berg.
 
-7. Deine Fluten rauschen daher, daß hier eine Tiefe und da eine Tiefe brausen; alle deine Wasserwogen und Wellen gehen über mich.
+7. Deine Fluten rauschen daher, dass hier eine Tiefe und da eine Tiefe brausen; alle deine Wasserwogen und Wellen gehen über mich.
 
 8. Der HERR hat des Tages verheißen seine Güte, und des Nachts singe ich ihm und bete zu dem Gott meines Lebens.
 
-9. Ich sage zu Gott, meinem Fels: Warum hast du mein vergessen? Warum muß ich so traurig gehen, wenn mein Feind mich drängt?
+9. Ich sage zu Gott, meinem Fels: Warum hast du mein vergessen? Warum muss ich so traurig gehen, wenn mein Feind mich drängt?
 
-10. Es ist als ein Mord in meinen Gebeinen, daß mich meine Feinde schmähen, wenn sie täglich zu mir sagen: Wo ist nun dein Gott?
+10. Es ist als ein Mord in meinen Gebeinen, dass mich meine Feinde schmähen, wenn sie täglich zu mir sagen: Wo ist nun dein Gott?
 
-11. Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott! denn ich werde ihm noch danken, daß er meines Angesichts Hilfe und mein Gott ist.
+11. Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott! denn ich werde ihm noch danken, dass er meines Angesichts Hilfe und mein Gott ist.
 
 # Psalm 43
 
@@ -1355,11 +1355,11 @@ cover: en-psalms
 
 2. Denn du bist der Gott meine Stärke; warum verstößest du mich? Warum lässest du mich so traurig gehen, wenn mich mein Feind drängt?
 
-3. Sende dein Licht und deine Wahrheit, daß sie mich leiten und bringen zu deinem heiligen Berg und zu deiner Wohnung,
+3. Sende dein Licht und deine Wahrheit, dass sie mich leiten und bringen zu deinem heiligen Berg und zu deiner Wohnung,
 
-4. daß ich hineingehe zum Altar Gottes, zu dem Gott, der meine Freude und Wonne ist, und dir, Gott, auf der Harfe danke, mein Gott.
+4. dass ich hineingehe zum Altar Gottes, zu dem Gott, der meine Freude und Wonne ist, und dir, Gott, auf der Harfe danke, mein Gott.
 
-5. Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott! denn ich werde ihm noch danken, daß er meines Angesichts Hilfe und mein Gott ist.
+5. Was betrübst du dich, meine Seele, und bist so unruhig in mir? Harre auf Gott! denn ich werde ihm noch danken, dass er meines Angesichts Hilfe und mein Gott ist.
 
 # Psalm 44
 
@@ -1381,7 +1381,7 @@ cover: en-psalms
 
 9. Warum verstößest du uns denn nun und lässest uns zu Schanden werden und ziehst nicht aus unter unserm Heer?
 
-10. Du lässest uns fliehen vor unserm Feind, daß uns berauben, die uns hassen.
+10. Du lässest uns fliehen vor unserm Feind, dass uns berauben, die uns hassen.
 
 11. Du lässest uns auffressen wie Schafe und zerstreuest uns unter die Heiden.
 
@@ -1389,17 +1389,17 @@ cover: en-psalms
 
 13. Du machst uns zur Schmach unsern Nachbarn, zum Spott und Hohn denen, die um uns her sind.
 
-14. Du machst uns zum Beispiel unter den Heiden und daß die Völker das Haupt über uns schütteln.
+14. Du machst uns zum Beispiel unter den Heiden und dass die Völker das Haupt über uns schütteln.
 
 15. Täglich ist meine Schmach vor mir, und mein Antlitz ist voller Scham,
 
-16. daß ich die Schänder und Lästerer hören und die Feinde und Rachgierigen sehen muß.
+16. dass ich die Schänder und Lästerer hören und die Feinde und Rachgierigen sehen muss.
 
 17. Dies alles ist über uns gekommen; und wir haben doch dein nicht vergessen noch untreu in deinem Bund gehandelt.
 
 18. Unser Herz ist nicht abgefallen noch unser Gang gewichen von deinem Weg,
 
-19. daß du uns so zerschlägst am Ort der Schakale und bedeckst uns mit Finsternis.
+19. dass du uns so zerschlägst am Ort der Schakale und bedeckst uns mit Finsternis.
 
 20. Wenn wir des Namens unsers Gottes vergessen hätten und unsre Hände aufgehoben zum fremden Gott,
 
@@ -1425,7 +1425,7 @@ cover: en-psalms
 
 4. Es müsse dir gelingen in deinem Schmuck. Zieh einher der Wahrheit zugut, und die Elenden bei Recht zu erhalten, so wird deine rechte Hand Wunder vollbringen.
 
-5. Scharf sind deine Pfeile, daß die Völker vor dir niederfallen; sie dringen ins Herz der Feinde des Königs.
+5. Scharf sind deine Pfeile, dass die Völker vor dir niederfallen; sie dringen ins Herz der Feinde des Königs.
 
 6. Gott, dein Stuhl bleibt immer und ewig; das Zepter deines Reiches ist ein gerades Zepter.
 
@@ -1435,7 +1435,7 @@ cover: en-psalms
 
 9. In deinem Schmuck gehen der Könige Töchter; die Braut steht zu deiner Rechten in eitel köstlichem Gold.
 
-10. Höre, Tochter, sieh und neige deine Ohren; vergiß deines Volkes und Vaterhauses,
+10. Höre, Tochter, sieh und neige deine Ohren; vergiss deines Volkes und Vaterhauses,
 
 11. so wird der König Lust an deiner Schöne haben; denn er ist dein HERR, und ihn sollst du anbeten.
 
@@ -1463,7 +1463,7 @@ cover: en-psalms
 
 5. Gott ist bei ihr drinnen, darum wird sie fest bleiben; Gott hilft ihr früh am Morgen.
 
-6. Die Heiden müssen verzagen und die Königreiche fallen; das Erdreich muß vergehen, wenn er sich hören läßt.
+6. Die Heiden müssen verzagen und die Königreiche fallen; das Erdreich muss vergehen, wenn er sich hören lässt.
 
 7. Der HERR Zebaoth ist mit uns; der Gott Jakobs ist unser Schutz. (Sela.)
 
@@ -1471,7 +1471,7 @@ cover: en-psalms
 
 9. der den Kriegen steuert in aller Welt, den Bogen zerbricht, Spieße zerschlägt und Wagen mit Feuer verbrennt.
 
-10. Seid stille und erkennet, daß ich GOTT bin. Ich will Ehre einlegen unter den Heiden; ich will Ehre einlegen auf Erden.
+10. Seid stille und erkennet, dass ich GOTT bin. Ich will Ehre einlegen unter den Heiden; ich will Ehre einlegen auf Erden.
 
 11. Der HERR Zebaoth ist mit uns; der Gott Jakobs ist unser Schutz. (Sela.)
 
@@ -1501,7 +1501,7 @@ cover: en-psalms
 
 2. Schön ragt empor der Berg Zion, des sich das ganze Land tröstet; an der Seite gegen Mitternacht liegt die Stadt des großen Königs.
 
-3. Gott ist in ihren Palästen bekannt, daß er der Schutz sei.
+3. Gott ist in ihren Palästen bekannt, dass er der Schutz sei.
 
 4. Denn siehe, Könige waren versammelt und sind miteinander vorübergezogen.
 
@@ -1521,9 +1521,9 @@ cover: en-psalms
 
 12. Machet euch um Zion und umfanget sie, zählet ihre Türme;
 
-13. achtet mit Fleiß auf ihre Mauern, durchwandelt ihre Paläste, auf daß ihr davon verkündiget den Nachkommen,
+13. achtet mit Fleiß auf ihre Mauern, durchwandelt ihre Paläste, auf dass ihr davon verkündiget den Nachkommen,
 
-14. daß dieser Gott sei unser Gott immer und ewiglich. Er führt uns wie die Jugend.
+14. dass dieser Gott sei unser Gott immer und ewiglich. Er führt uns wie die Jugend.
 
 # Psalm 49
 
@@ -1541,23 +1541,23 @@ cover: en-psalms
 
 7. Kann doch einen Bruder niemand erlösen noch ihn Gott versöhnen
 
-8. (denn es kostet zuviel, eine Seele zu erlösen; man muß es anstehen lassen ewiglich),
+8. (denn es kostet zuviel, eine Seele zu erlösen; man muss es anstehen lassen ewiglich),
 
-9. daß er fortlebe immerdar und die Grube nicht sehe.
+9. dass er fortlebe immerdar und die Grube nicht sehe.
 
-10. Denn man wird sehen, daß die Weisen sterben sowohl als die Toren und Narren umkommen und müssen ihr Gut andern lassen.
+10. Denn man wird sehen, dass die Weisen sterben sowohl als die Toren und Narren umkommen und müssen ihr Gut andern lassen.
 
-11. Das ist ihr Herz, daß ihre Häuser währen immerdar, ihre Wohnungen bleiben für und für; und haben große Ehre auf Erden.
+11. Das ist ihr Herz, dass ihre Häuser währen immerdar, ihre Wohnungen bleiben für und für; und haben große Ehre auf Erden.
 
-12. Dennoch kann ein Mensch nicht bleiben in solchem Ansehen, sondern muß davon wie ein Vieh.
+12. Dennoch kann ein Mensch nicht bleiben in solchem Ansehen, sondern muss davon wie ein Vieh.
 
 13. Dies ihr Tun ist eitel Torheit; doch loben's ihre Nachkommen mit ihrem Munde. (Sela.)
 
-14. Sie liegen in der Hölle wie Schafe, der Tod weidet sie; aber die Frommen werden gar bald über sie herrschen, und ihr Trotz muß vergehen; in der Hölle müssen sie bleiben.
+14. Sie liegen in der Hölle wie Schafe, der Tod weidet sie; aber die Frommen werden gar bald über sie herrschen, und ihr Trotz muss vergehen; in der Hölle müssen sie bleiben.
 
 15. Aber Gott wird meine Seele erlösen aus der Hölle Gewalt; denn er hat mich angenommen. (Sela.)
 
-16. Laß dich's nicht irren, ob einer reich wird, ob die Herrlichkeit seines Hauses groß wird.
+16. Lass dich's nicht irren, ob einer reich wird, ob die Herrlichkeit seines Hauses groß wird.
 
 17. Denn er wird nichts in seinem Sterben mitnehmen, und seine Herrlichkeit wird ihm nicht nachfahren.
 
@@ -1575,13 +1575,13 @@ cover: en-psalms
 
 3. Unser Gott kommt und schweigt nicht. Fressend Feuer geht vor ihm her und um ihn her ist ein großes Wetter.
 
-4. Er ruft Himmel und Erde, daß er sein Volk richte:
+4. Er ruft Himmel und Erde, dass er sein Volk richte:
 
 5. “Versammelt mir meine Heiligen, die den Bund mit mir gemacht haben beim Opfer.”
 
 6. Und die Himmel werden seine Gerechtigkeit verkündigen; denn Gott ist Richter. (Sela.)
 
-7. “Höre, mein Volk, laß mich reden; Israel, laß mich unter dir zeugen: Ich, Gott, bin dein Gott.
+7. “Höre, mein Volk, lass mich reden; Israel, lass mich unter dir zeugen: Ich, Gott, bin dein Gott.
 
 8. Deines Opfers halber strafe ich dich nicht, sind doch deine Brandopfer immer vor mir.
 
@@ -1593,7 +1593,7 @@ cover: en-psalms
 
 12. Wo mich hungerte, wollte ich dir nicht davon sagen; denn der Erdboden ist mein und alles, was darinnen ist.
 
-13. Meinst du, daß ich Ochsenfleisch essen wolle oder Bocksblut trinken?
+13. Meinst du, dass ich Ochsenfleisch essen wolle oder Bocksblut trinken?
 
 14. Opfere Gott Dank und bezahle dem Höchsten deine Gelübde
 
@@ -1611,9 +1611,9 @@ cover: en-psalms
 
 21. Das tust du, und ich schweige; da meinst du, ich werde sein gleichwie du. Aber ich will dich strafen und will dir's unter Augen stellen.
 
-22. Merket doch das, die ihr Gottes vergesset, daß ich nicht einmal hinraffe und sei kein Retter da.
+22. Merket doch das, die ihr Gottes vergesset, dass ich nicht einmal hinraffe und sei kein Retter da.
 
-23. Wer Dank opfert, der preiset mich; und da ist der Weg, daß ich ihm zeige das Heil Gottes.”
+23. Wer Dank opfert, der preiset mich; und da ist der Weg, dass ich ihm zeige das Heil Gottes.”
 
 # Psalm 51
 
@@ -1623,15 +1623,15 @@ cover: en-psalms
 
 3. Denn ich erkenne meine Missetat, und meine Sünde ist immer vor mir.
 
-4. An dir allein habe ich gesündigt und übel vor dir getan, auf daß du recht behaltest in deinen Worten und rein bleibest, wenn du gerichtet wirst.
+4. An dir allein habe ich gesündigt und übel vor dir getan, auf dass du recht behaltest in deinen Worten und rein bleibest, wenn du gerichtet wirst.
 
 5. Siehe, ich bin in sündlichem Wesen geboren, und meine Mutter hat mich in Sünden empfangen.
 
 6. Siehe, du hast Lust zur Wahrheit, die im Verborgenen liegt; du lässest mich wissen die heimliche Weisheit.
 
-7. Entsündige mich mit Isop, daß ich rein werde; wasche mich, daß ich schneeweiß werde.
+7. Entsündige mich mit Ysop, dass ich rein werde; wasche mich, dass ich schneeweiß werde.
 
-8. Laß mich hören Freude und Wonne, daß die Gebeine fröhlich werden, die du zerschlagen hast.
+8. Lass mich hören Freude und Wonne, dass die Gebeine fröhlich werden, die du zerschlagen hast.
 
 9. Verbirg dein Antlitz von meinen Sünden und tilge alle meine Missetaten.
 
@@ -1641,11 +1641,11 @@ cover: en-psalms
 
 12. Tröste mich wieder mit deiner Hilfe, und mit einem freudigen Geist rüste mich aus.
 
-13. Ich will die Übertreter deine Wege lehren, daß sich die Sünder zu dir bekehren.
+13. Ich will die Übertreter deine Wege lehren, dass sich die Sünder zu dir bekehren.
 
-14. Errette mich von den Blutschulden, Gott, der du mein Gott und Heiland bist, daß meine Zunge deine Gerechtigkeit rühme.
+14. Errette mich von den Blutschulden, Gott, der du mein Gott und Heiland bist, dass meine Zunge deine Gerechtigkeit rühme.
 
-15. Herr, tue meine Lippen auf, daß mein Mund deinen Ruhm verkündige.
+15. Herr, tue meine Lippen auf, dass mein Mund deinen Ruhm verkündige.
 
 16. Denn du hast nicht Lust zum Opfer, ich wollte dir's sonst wohl geben, und Brandopfer gefallen dir nicht.
 
@@ -1657,7 +1657,7 @@ cover: en-psalms
 
 # Psalm 52
 
-1. Was trotzest du denn, du Tyrann, daß du kannst Schaden tun; so doch Gottes Güte täglich währet?
+1. Was trotzest du denn, du Tyrann, dass du kannst Schaden tun; so doch Gottes Güte täglich währet?
 
 2. Deine Zunge trachtet nach Schaden und schneidet mit Lügen wie ein scharfes Schermesser.
 
@@ -1679,15 +1679,15 @@ cover: en-psalms
 
 1. Die Toren sprechen in ihrem Herzen: Es ist kein Gott. Sie taugen nichts und sind ein Greuel geworden in ihrem bösen Wesen; das ist keiner, der Gutes tut.
 
-2. Gott schaut vom Himmel auf der Menschen Kinder, daß er sehe, ob jemand klug sei, der nach Gott frage.
+2. Gott schaut vom Himmel auf der Menschen Kinder, dass er sehe, ob jemand klug sei, der nach Gott frage.
 
 3. Aber sie sind alle abgefallen und allesamt untüchtig; da ist keiner, der Gutes tue, auch nicht einer.
 
-4. Wollen denn die Übeltäter sich nicht sagen lassen, die mein Volk fressen, daß sie sich nähren? Gott rufen sie nicht an.
+4. Wollen denn die Übeltäter sich nicht sagen lassen, die mein Volk fressen, dass sie sich nähren? Gott rufen sie nicht an.
 
 5. Da fürchten sie sich aber, wo nichts zu fürchten ist; denn Gott zerstreut die Gebeine derer, die dich belagern. Du machst sie zu Schanden; denn Gott verschmäht sie.
 
-6. Ach daß Hilfe aus Zion über Israel käme und Gott sein gefangen Volk erlösete! So würde sich Jakob freuen und Israel fröhlich sein.
+6. Ach dass Hilfe aus Zion über Israel käme und Gott sein gefangen Volk erlösete! So würde sich Jakob freuen und Israel fröhlich sein.
 
 # Psalm 54
 
@@ -1701,9 +1701,9 @@ cover: en-psalms
 
 5. Er wird die Bosheit meinen Feinden bezahlen. Verstöre sie durch deine Treue!
 
-6. So will ich dir ein Freudenopfer tun und deinen Namen, HERR, danken, daß er so tröstlich ist.
+6. So will ich dir ein Freudenopfer tun und deinen Namen, HERR, danken, dass er so tröstlich ist.
 
-7. Denn du errettest mich aus aller meiner Not, daß mein Auge an meinen Feinden Lust sieht.
+7. Denn du errettest mich aus aller meiner Not, dass mein Auge an meinen Feinden Lust sieht.
 
 # Psalm 55
 
@@ -1711,7 +1711,7 @@ cover: en-psalms
 
 2. Merke auf mich und erhöre mich, wie ich so kläglich zage und heule,
 
-3. daß der Feind so schreit und der Gottlose drängt; denn sie wollen mir eine Tücke beweisen und sind mir heftig gram.
+3. dass der Feind so schreit und der Gottlose drängt; denn sie wollen mir eine Tücke beweisen und sind mir heftig gram.
 
 4. Mein Herz ängstet sich in meinem Leibe, und des Todes Furcht ist auf mich gefallen.
 
@@ -1721,13 +1721,13 @@ cover: en-psalms
 
 7. Siehe, so wollt ich ferne wegfliehen und in der Wüste bleiben. (Sela.)
 
-8. Ich wollte eilen, daß ich entrönne vor dem Sturmwind und Wetter.
+8. Ich wollte eilen, dass ich entrönne vor dem Sturmwind und Wetter.
 
-9. Mache ihre Zunge uneins, Herr, und laß sie untergehen; denn ich sehe Frevel und Hader in der Stadt.
+9. Mache ihre Zunge uneins, Herr, und lass sie untergehen; denn ich sehe Frevel und Hader in der Stadt.
 
 10. Solches geht Tag und Nacht um und um auf ihren Mauern, und Mühe und Arbeit ist drinnen.
 
-11. Schadentun regieret drinnen; Lügen und Trügen läßt nicht von ihrer Gasse.
+11. Schadentun regieret drinnen; Lügen und Trügen lässt nicht von ihrer Gasse.
 
 12. Wenn mich doch mein Feind schändete, wollte ich's leiden; und wenn mein Hasser wider mich pochte, wollte ich mich vor ihm verbergen.
 
@@ -1735,7 +1735,7 @@ cover: en-psalms
 
 14. die wir freundlich miteinander waren unter uns; wir wandelten im Hause Gottes unter der Menge.
 
-15. Der Tod übereile sie, daß sie lebendig in die Hölle fahren; denn es ist eitel Bosheit unter ihrem Haufen.
+15. Der Tod übereile sie, dass sie lebendig in die Hölle fahren; denn es ist eitel Bosheit unter ihrem Haufen.
 
 16. Ich aber will zu Gott rufen, und der HERR wird mir helfen.
 
@@ -1763,7 +1763,7 @@ cover: en-psalms
 
 4. Ich will Gottes Namen rühmen; auf Gott will ich hoffen und mich nicht fürchten; was sollte mir Fleisch tun?
 
-5. Täglich fechten sie meine Worte an; all ihre Gedanken sind, daß sie mir Übel tun.
+5. Täglich fechten sie meine Worte an; all ihre Gedanken sind, dass sie mir Übel tun.
 
 6. Sie halten zuhauf und lauern und haben acht auf meine Fersen, wie sie meine Seele erhaschen.
 
@@ -1771,19 +1771,19 @@ cover: en-psalms
 
 8. Zähle die Wege meiner Flucht; fasse meine Tränen in deinen Krug. Ohne Zweifel, du zählst sie.
 
-9. Dann werden sich meine Feinde müssen zurückkehren, wenn ich rufe; so werde ich inne, daß du mein Gott bist.
+9. Dann werden sich meine Feinde müssen zurückkehren, wenn ich rufe; so werde ich inne, dass du mein Gott bist.
 
 10. Ich will rühmen Gottes Wort; ich will rühmen des HERRN Wort.
 
 11. Auf Gott hoffe ich und fürchte mich nicht; was können mir die Menschen tun?
 
-12. Ich habe dir, Gott, gelobt, daß ich dir danken will;
+12. Ich habe dir, Gott, gelobt, dass ich dir danken will;
 
-13. denn du hast meine Seele vom Tode errettet, meine Füße vom Gleiten, daß ich wandle vor Gott im Licht der Lebendigen.
+13. denn du hast meine Seele vom Tode errettet, meine Füße vom Gleiten, dass ich wandle vor Gott im Licht der Lebendigen.
 
 # Psalm 57
 
-1. Sei mir gnädig, Gott, sei mir gnädig! denn auf dich traut meine Seele, und unter dem Schatten deiner Flügel habe ich Zuflucht, bis daß das Unglück vorübergehe.
+1. Sei mir gnädig, Gott, sei mir gnädig! denn auf dich traut meine Seele, und unter dem Schatten deiner Flügel habe ich Zuflucht, bis dass das Unglück vorübergehe.
 
 2. Ich rufe zu Gott, dem Allerhöchsten, zu Gott, der meines Jammers ein Ende macht.
 
@@ -1795,7 +1795,7 @@ cover: en-psalms
 
 6. Sie stellen meinem Gang Netze und drücken meine Seele nieder; sie graben vor mir eine Grube, und fallen selbst hinein. (Sela.)
 
-7. Mein Herz ist bereit, Gott, mein Herz ist bereit, daß ich singe und lobe.
+7. Mein Herz ist bereit, Gott, mein Herz ist bereit, dass ich singe und lobe.
 
 8. Wache auf, meine Ehre, wache auf, Psalter und Harfe! Mit der Frühe will ich aufwachen.
 
@@ -1807,7 +1807,7 @@ cover: en-psalms
 
 # Psalm 58
 
-1. Seid ihr denn stumm, daß ihr nicht reden wollt, was recht ist, und richten, was gleich ist, ihr Menschenkinder?
+1. Seid ihr denn stumm, dass ihr nicht reden wollt, was recht ist, und richten, was gleich ist, ihr Menschenkinder?
 
 2. Ja, mutwillig tut ihr Unrecht im Lande und gehet stracks durch, mit euren Händen zu freveln.
 
@@ -1815,9 +1815,9 @@ cover: en-psalms
 
 4. Ihr Wüten ist gleichwie das Wüten einer Schlange, wie die taube Otter, die ihr Ohr zustopft,
 
-5. daß sie nicht höre die Stimme des Zauberers, des Beschwörers, der wohl beschwören kann.
+5. dass sie nicht höre die Stimme des Zauberers, des Beschwörers, der wohl beschwören kann.
 
-6. Gott, zerbrich ihre Zähne in ihrem Maul; zerstoße, HERR, das Gebiß der jungen Löwen!
+6. Gott, zerbrich ihre Zähne in ihrem Maul; zerstoße, HERR, das Gebiss der jungen Löwen!
 
 7. Sie werden zergehen wie Wasser, das dahinfließt. Sie zielen mit ihren Pfeilen; aber dieselben zerbrechen.
 
@@ -1827,7 +1827,7 @@ cover: en-psalms
 
 10. Der Gerechte wird sich freuen, wenn er solche Rache sieht, und wird seine Füße baden in des Gottlosen Blut,
 
-11. daß die Leute werden sagen: Der Gerechte wird ja seiner Frucht genießen; es ist ja noch Gott Richter auf Erden.
+11. dass die Leute werden sagen: Der Gerechte wird ja seiner Frucht genießen; es ist ja noch Gott Richter auf Erden.
 
 # Psalm 59
 
@@ -1849,13 +1849,13 @@ cover: en-psalms
 
 9. Vor ihrer Macht halte ich mich zu dir; denn Gott ist mein Schutz.
 
-10. Gott erzeigt mir reichlich seine Güte; Gott läßt mich meine Lust sehen an meinen Feinden.
+10. Gott erzeigt mir reichlich seine Güte; Gott lässt mich meine Lust sehen an meinen Feinden.
 
-11. Erwürge sie nicht, daß es mein Volk nicht vergesse; zerstreue sie aber mit deiner Macht, Herr, unser Schild, und stoße sie hinunter!
+11. Erwürge sie nicht, dass es mein Volk nicht vergesse; zerstreue sie aber mit deiner Macht, Herr, unser Schild, und stoße sie hinunter!
 
 12. Das Wort ihrer Lippen ist eitel Sünde, darum müssen sie gefangen werden in ihrer Hoffart; denn sie reden eitel Fluchen und Lügen.
 
-13. Vertilge sie ohne alle Gnade; vertilge sie, daß sie nichts seien und innewerden, daß Gott Herrscher sei in Jakob, in aller Welt. (Sela.)
+13. Vertilge sie ohne alle Gnade; vertilge sie, dass sie nichts seien und innewerden, dass Gott Herrscher sei in Jakob, in aller Welt. (Sela.)
 
 14. Des Abends heulen sie wiederum wie die Hunde und laufen in der Stadt umher.
 
@@ -1871,11 +1871,11 @@ cover: en-psalms
 
 2. Der du die Erde bewegt und zerrissen hast, heile ihre Brüche, die so zerschellt ist.
 
-3. Denn du hast deinem Volk Hartes erzeigt; du hast uns einen Trunk Weins gegeben, daß wir taumelten;
+3. Denn du hast deinem Volk Hartes erzeigt; du hast uns einen Trunk Weins gegeben, dass wir taumelten;
 
 4. du hast aber doch ein Panier gegeben denen, die dich fürchten, welches sie aufwarfen und das sie sicher machte. (Sela.)
 
-5. Auf daß deine Lieben erledigt werden, hilf mit deiner Rechten und erhöre uns.
+5. Auf dass deine Lieben erledigt werden, hilf mit deiner Rechten und erhöre uns.
 
 6. Gott redete in seinem Heiligtum, des bin ich froh, und will teilen Sichem und abmessen das Tal Sukkoth.
 
@@ -1899,29 +1899,29 @@ cover: en-psalms
 
 3. Denn du bist meine Zuversicht, ein starker Turm vor meinen Feinden.
 
-4. Laß mich wohnen in deiner Hütte ewiglich und Zuflucht haben unter deinen Fittichen. (Sela.)
+4. Lass mich wohnen in deiner Hütte ewiglich und Zuflucht haben unter deinen Fittichen. (Sela.)
 
 5. Denn du, Gott, hörst mein Gelübde; du belohnst die wohl, die deinen Namen fürchten.
 
-6. Du wollest dem König langes Leben geben, daß seine Jahre währen immer für und für,
+6. Du wollest dem König langes Leben geben, dass seine Jahre währen immer für und für,
 
-7. daß er immer bleibe vor Gott. Erzeige ihm Güte und Treue, die ihn behüten.
+7. dass er immer bleibe vor Gott. Erzeige ihm Güte und Treue, die ihn behüten.
 
-8. So will ich deinem Namen lobsingen ewiglich, daß ich meine Gelübde bezahle täglich.
+8. So will ich deinem Namen lobsingen ewiglich, dass ich meine Gelübde bezahle täglich.
 
 # Psalm 62
 
 1. Meine Seele sei stille zu Gott, der mir hilft.
 
-2. Denn er ist mein Hort, meine Hilfe, meine Schutz, daß mich kein Fall stürzen wird, wie groß er ist.
+2. Denn er ist mein Hort, meine Hilfe, meine Schutz, dass mich kein Fall stürzen wird, wie groß er ist.
 
-3. Wie lange stellt ihr alle einem nach, daß ihr ihn erwürget-als eine hängende Wand und zerrissene Mauer?
+3. Wie lange stellt ihr alle einem nach, dass ihr ihn erwürget-als eine hängende Wand und zerrissene Mauer?
 
 4. Sie denken nur, wie sie ihn dämpfen, fleißigen sich der Lüge; geben gute Worte, aber im Herzen fluchen sie. (Sela.)
 
 5. Aber sei nur stille zu Gott, meine Seele; denn er ist meine Hoffnung.
 
-6. Er ist mein Hort, meine Hilfe und mein Schutz, daß ich nicht fallen werde.
+6. Er ist mein Hort, meine Hilfe und mein Schutz, dass ich nicht fallen werde.
 
 7. Bei Gott ist mein Heil, meine Ehre, der Fels meiner Stärke; meine Zuversicht ist auf Gott.
 
@@ -1931,7 +1931,7 @@ cover: en-psalms
 
 10. Verlasset euch nicht auf Unrecht und Frevel, haltet euch nicht zu solchem, das eitel ist; fällt euch Reichtum zu, so hänget das Herz nicht daran.
 
-11. Gott hat ein Wort geredet, das habe ich etlichemal gehört: daß Gott allein mächtig ist.
+11. Gott hat ein Wort geredet, das habe ich etlichemal gehört: dass Gott allein mächtig ist.
 
 12. Und du, Herr, bist gnädig und bezahlst einem jeglichen, wie er's verdient.
 
@@ -1967,17 +1967,17 @@ cover: en-psalms
 
 3. welche ihre Zunge schärfen wie ein Schwert, die mit giftigen Worten zielen wie mit Pfeilen,
 
-4. daß sie heimlich schießen die Frommen; plötzlich schießen sie auf ihn ohne alle Scheu.
+4. dass sie heimlich schießen die Frommen; plötzlich schießen sie auf ihn ohne alle Scheu.
 
 5. Sie sind kühn mit ihren bösen Anschlägen und sagen, wie sie Stricke legen wollen, und sprechen: Wer kann sie sehen?
 
 6. Sie erdichten Schalkheit und halten's heimlich, sind verschlagen und haben geschwinde Ränke.
 
-7. Aber Gott wird sie plötzlich schießen, daß es ihnen wehe tun wird.
+7. Aber Gott wird sie plötzlich schießen, dass es ihnen wehe tun wird.
 
-8. Ihre eigene Zunge wird sie fällen, daß ihrer spotten wird, wer sie sieht.
+8. Ihre eigene Zunge wird sie fällen, dass ihrer spotten wird, wer sie sieht.
 
-9. Und alle Menschen werden sich fürchten und sagen: “Das hat Gott getan!” und merken, daß es sein Werk sei.
+9. Und alle Menschen werden sich fürchten und sagen: “Das hat Gott getan!” und merken, dass es sein Werk sei.
 
 10. Die Gerechten werden sich des HERRN freuen und auf ihn trauen, und alle frommen Herzen werden sich des rühmen.
 
@@ -1989,7 +1989,7 @@ cover: en-psalms
 
 3. Unsre Missetat drückt uns hart; du wollest unsre Sünden vergeben.
 
-4. Wohl dem, den du erwählst und zu dir lässest, daß er wohne in deinen Höfen; der hat reichen Trost von deinem Hause, deinem heiligen Tempel.
+4. Wohl dem, den du erwählst und zu dir lässest, dass er wohne in deinen Höfen; der hat reichen Trost von deinem Hause, deinem heiligen Tempel.
 
 5. Erhöre uns nach der wunderbaren Gerechtigkeit, Gott, unser Heil, der du bist Zuversicht aller auf Erden und ferne am Meer;
 
@@ -1997,17 +1997,17 @@ cover: en-psalms
 
 7. der du stillest das Brausen des Meers, das Brausen seiner Wellen und das Toben der Völker,
 
-8. daß sich entsetzen, die an den Enden wohnen, vor deinen Zeichen. Du machst fröhlich, was da webet, gegen Morgen und gegen Abend.
+8. dass sich entsetzen, die an den Enden wohnen, vor deinen Zeichen. Du machst fröhlich, was da webet, gegen Morgen und gegen Abend.
 
-9. Du suchst das Land heim und wässerst es und machst es sehr reich. Gottes Brünnlein hat Wassers die Fülle. Du läßt ihr Getreide wohl geraten; denn also bauest du das Land.
+9. Du suchst das Land heim und wässerst es und machst es sehr reich. Gottes Brünnlein hat Wassers die Fülle. Du lässt ihr Getreide wohl geraten; denn also bauest du das Land.
 
 10. Du tränkest seine Furchen und feuchtest sein Gepflügtes; mit Regen machst du es weich und segnest sein Gewächs.
 
 11. Du krönst das Jahr mit deinem Gut, und deine Fußtapfen triefen von Fett.
 
-12. Die Weiden in der Wüste sind auch fett, daß sie triefen, und die Hügel sind umher lustig.
+12. Die Weiden in der Wüste sind auch fett, dass sie triefen, und die Hügel sind umher lustig.
 
-13. Die Anger sind voll Schafe, und die Auen stehen dick mit Korn, daß man jauchzet und singet.
+13. Die Anger sind voll Schafe, und die Auen stehen dick mit Korn, dass man jauchzet und singet.
 
 # Psalm 66
 
@@ -2021,13 +2021,13 @@ cover: en-psalms
 
 5. Kommet her und sehet an die Werke Gottes, der so wunderbar ist in seinem Tun unter den Menschenkindern.
 
-6. Er verwandelt das Meer ins Trockene, daß man zu Fuß über das Wasser ging; dort freuten wir uns sein.
+6. Er verwandelt das Meer ins Trockene, dass man zu Fuß über das Wasser ging; dort freuten wir uns sein.
 
 7. Er herrscht mit seiner Gewalt ewiglich; seine Augen schauen auf die Völker. Die Abtrünnigen werden sich nicht erhöhen können. (Sela.)
 
 8. Lobet, ihr Völker, unsern Gott; lasset seinen Ruhm weit erschallen,
 
-9. der unsre Seelen im Leben erhält und läßt unsre Füße nicht gleiten.
+9. der unsre Seelen im Leben erhält und lässt unsre Füße nicht gleiten.
 
 10. Denn, Gott, du hast uns versucht und geläutert wie das Silber geläutert wird;
 
@@ -2055,11 +2055,11 @@ cover: en-psalms
 
 1. Gott sei uns gnädig und segne uns; er lasse uns sein Antlitz leuchten (Sela),
 
-2. daß man auf Erden erkenne seinen Weg, unter allen Heiden sein Heil.
+2. dass man auf Erden erkenne seinen Weg, unter allen Heiden sein Heil.
 
 3. Es danken dir, Gott, die Völker; es danken dir alle Völker.
 
-4. Die Völker freuen sich und jauchzen, daß du die Leute recht richtest und regierest die Leute auf Erden. (Sela.)
+4. Die Völker freuen sich und jauchzen, dass du die Leute recht richtest und regierest die Leute auf Erden. (Sela.)
 
 5. Es danken dir, Gott, die Völker; es danken dir alle Völker.
 
@@ -2069,7 +2069,7 @@ cover: en-psalms
 
 # Psalm 68
 
-1. Es stehe Gott auf, daß seine Feinde zerstreut werden, und die ihn hassen, vor ihm fliehen.
+1. Es stehe Gott auf, dass seine Feinde zerstreut werden, und die ihn hassen, vor ihm fliehen.
 
 2. Vertreibe sie, wie der Rauch vertrieben wird; wie das Wachs zerschmilzt vom Feuer, so müssen umkommen die Gottlosen vor Gott.
 
@@ -2079,7 +2079,7 @@ cover: en-psalms
 
 5. der ein Vater ist der Waisen und ein Richter der Witwen. Er ist Gott in seiner heiligen Wohnung,
 
-6. ein Gott, der den Einsamen das Haus voll Kinder gibt, der die Gefangenen ausführt zu rechter Zeit und läßt die Abtrünnigen bleiben in der Dürre.
+6. ein Gott, der den Einsamen das Haus voll Kinder gibt, der die Gefangenen ausführt zu rechter Zeit und lässt die Abtrünnigen bleiben in der Dürre.
 
 7. Gott, da du vor deinem Volk her zogst, da du einhergingst in der Wüste (Sela),
 
@@ -2087,7 +2087,7 @@ cover: en-psalms
 
 9. Du gabst, Gott, einen gnädigen Regen; und dein Erbe, das dürre war, erquicktest du,
 
-10. daß deine Herde darin wohnen könne. Gott, du labtest die Elenden mit deinen Gütern.
+10. dass deine Herde darin wohnen könne. Gott, du labtest die Elenden mit deinen Gütern.
 
 11. Der Herr gab das Wort mit großen Scharen Evangelisten:
 
@@ -2103,7 +2103,7 @@ cover: en-psalms
 
 17. Der Wagen Gottes sind vieltausendmal tausend; der Herr ist unter ihnen am heiligen Sinai.
 
-18. Du bist in die Höhe gefahren und hast das Gefängnis gefangen; du hast Gaben empfangen für die Menschen, auch die Abtrünnigen, auf daß Gott der HERR daselbst wohne.
+18. Du bist in die Höhe gefahren und hast das Gefängnis gefangen; du hast Gaben empfangen für die Menschen, auch die Abtrünnigen, auf dass Gott der HERR daselbst wohne.
 
 19. Gelobet sei der Herr täglich. Gott legt uns eine Last auf; aber er hilft uns auch. (Sela.)
 
@@ -2113,7 +2113,7 @@ cover: en-psalms
 
 22. Der Herr hat gesagt: “Aus Basan will ich dich wieder holen, aus der Tiefe des Meeres will ich sie holen,
 
-23. daß dein Fuß in der Feinde Blut gefärbt werde und deine Hunde es lecken.”
+23. dass dein Fuß in der Feinde Blut gefärbt werde und deine Hunde es lecken.”
 
 24. Man sieht, Gott, wie du einherziehst, wie du, mein Gott und König, einherziehst im Heiligtum.
 
@@ -2145,13 +2145,13 @@ cover: en-psalms
 
 2. Ich versinke im tiefen Schlamm, da kein Grund ist; ich bin im tiefen Wasser, und die Flut will mich ersäufen.
 
-3. Ich habe mich müde geschrieen, mein Hals ist heiser; das Gesicht vergeht mir, daß ich so lange muß harren auf meinen Gott.
+3. Ich habe mich müde geschrien, mein Hals ist heiser; das Gesicht vergeht mir, dass ich so lange muss harren auf meinen Gott.
 
-4. Die mich ohne Ursache hassen, deren ist mehr, denn ich Haare auf dem Haupt habe. Die mir unbillig feind sind und mich verderben, sind mächtig. Ich muß bezahlen, was ich nicht geraubt habe.
+4. Die mich ohne Ursache hassen, deren ist mehr, denn ich Haare auf dem Haupt habe. Die mir unbillig feind sind und mich verderben, sind mächtig. Ich muss bezahlen, was ich nicht geraubt habe.
 
 5. Gott, du weißt meine Torheit, und meine Schulden sind nicht verborgen.
 
-6. Laß nicht zu Schanden werden an mir, die dein harren, Herr HERR Zebaoth! Laß nicht schamrot werden an mir, die dich suchen, Gott Israels!
+6. Lass nicht zu Schanden werden an mir, die dein harren, Herr HERR Zebaoth! Lass nicht schamrot werden an mir, die dich suchen, Gott Israels!
 
 7. Denn um deinetwillen trage ich Schmach; mein Angesicht ist voller Schande.
 
@@ -2167,9 +2167,9 @@ cover: en-psalms
 
 13. Ich aber bete, HERR, zu dir zur angenehmen Zeit; Gott durch deine große Güte erhöre mich mit deiner treuen Hilfe.
 
-14. Errette mich aus dem Kot, daß ich nicht versinke; daß ich errettet werde von meinen Hassern und aus dem tiefen Wasser;
+14. Errette mich aus dem Kot, dass ich nicht versinke; dass ich errettet werde von meinen Hassern und aus dem tiefen Wasser;
 
-15. daß mich die Wasserflut nicht ersäufe und die Tiefe nicht verschlinge und das Loch der Grube nicht über mich zusammengehe.
+15. dass mich die Wasserflut nicht ersäufe und die Tiefe nicht verschlinge und das Loch der Grube nicht über mich zusammengehe.
 
 16. Erhöre mich, HERR, denn dein Güte ist tröstlich; wende dich zu mir nach deiner großen Barmherzigkeit
 
@@ -2185,17 +2185,17 @@ cover: en-psalms
 
 22. Ihr Tisch werde vor ihnen zum Strick, zur Vergeltung und zu einer Falle.
 
-23. Ihre Augen müssen finster werden, daß sie nicht sehen, und ihre Lenden laß immer wanken.
+23. Ihre Augen müssen finster werden, dass sie nicht sehen, und ihre Lenden lass immer wanken.
 
 24. Gieße deine Ungnade auf sie, und dein grimmiger Zorn ergreife sie.
 
 25. Ihre Wohnung müsse wüst werden, und sei niemand, der in ihren Hütten wohne.
 
-26. Denn sie verfolgen, den du geschlagen hast, und rühmen, daß du die Deinen übel schlagest.
+26. Denn sie verfolgen, den du geschlagen hast, und rühmen, dass du die Deinen übel schlagest.
 
-27. Laß sie in eine Sünde über die andere fallen, daß sie nicht kommen zu deiner Gerechtigkeit.
+27. Lass sie in eine Sünde über die andere fallen, dass sie nicht kommen zu deiner Gerechtigkeit.
 
-28. Tilge sie aus dem Buch der Lebendigen, daß sie mit den Gerechten nicht angeschrieben werden.
+28. Tilge sie aus dem Buch der Lebendigen, dass sie mit den Gerechten nicht angeschrieben werden.
 
 29. Ich aber bin elend, und mir ist wehe. Gott, deine Hilfe schütze mich!
 
@@ -2209,7 +2209,7 @@ cover: en-psalms
 
 34. Es lobe ihn Himmel, Erde und Meer und alles, was sich darin regt.
 
-35. Denn Gott wird Zion helfen und die Städte Juda's bauen, daß man daselbst wohne und sie besitze.
+35. Denn Gott wird Zion helfen und die Städte Juda's bauen, dass man daselbst wohne und sie besitze.
 
 36. Und der Same seiner Knechte wird sie ererben, und die seinen Namen lieben, werden darin bleiben.
 
@@ -2219,7 +2219,7 @@ cover: en-psalms
 
 2. Es müssen sich schämen und zu Schanden werden, die nach meiner Seele stehen; sie müssen zurückkehren und gehöhnt werden, die mir Übles wünschen,
 
-3. daß sie müssen wiederum zu Schanden werden, die da über mich schreien: “Da, da!”
+3. dass sie müssen wiederum zu Schanden werden, die da über mich schreien: “Da, da!”
 
 4. Sich freuen und fröhlich müssen sein an dir, die nach dir fragen, und die dein Heil lieben, immer sagen: Hoch gelobt sei Gott!
 
@@ -2227,7 +2227,7 @@ cover: en-psalms
 
 # Psalm 71
 
-1. HERR, ich traue auf dich; laß mich nimmermehr zu Schanden werden.
+1. HERR, ich traue auf dich; lass mich nimmermehr zu Schanden werden.
 
 2. Errette mich durch deine Gerechtigkeit und hilf mir aus; neige deine Ohren zu mir und hilf mir!
 
@@ -2241,9 +2241,9 @@ cover: en-psalms
 
 7. Ich bin vor vielen wie ein Wunder; aber du bist meine starke Zuversicht.
 
-8. Laß meinen Mund deines Ruhmes und deines Preises voll sein täglich.
+8. Lass meinen Mund deines Ruhmes und deines Preises voll sein täglich.
 
-9. Verwirf mich nicht in meinem Alter; verlaß mich nicht, wenn ich schwach werde.
+9. Verwirf mich nicht in meinem Alter; verlass mich nicht, wenn ich schwach werde.
 
 10. Denn meine Feinde reden wider mich, und die auf meine Seele lauern, beraten sich miteinander
 
@@ -2261,7 +2261,7 @@ cover: en-psalms
 
 17. Gott, du hast mich von Jugend auf gelehrt, und bis hierher verkündige ich deine Wunder.
 
-18. Auch verlaß mich nicht, Gott, im Alter, wenn ich grau werde, bis ich deinen Arm verkündige Kindeskindern und deine Kraft allen, die noch kommen sollen.
+18. Auch verlass mich nicht, Gott, im Alter, wenn ich grau werde, bis ich deinen Arm verkündige Kindeskindern und deine Kraft allen, die noch kommen sollen.
 
 19. Gott, deine Gerechtigkeit ist hoch, der du große Dinge tust. Gott, wer ist dir gleich?
 
@@ -2279,9 +2279,9 @@ cover: en-psalms
 
 1. Gott, gib dein Gericht dem König und deine Gerechtigkeit des Königs Sohne,
 
-2. daß er dein Volk richte mit Gerechtigkeit und deine Elenden rette.
+2. dass er dein Volk richte mit Gerechtigkeit und deine Elenden rette.
 
-3. Laß die Berge den Frieden bringen unter das Volk und die Hügel die Gerechtigkeit.
+3. Lass die Berge den Frieden bringen unter das Volk und die Hügel die Gerechtigkeit.
 
 4. Er wird das elende Volk bei Recht erhalten und den Armen helfen und die Lästerer zermalmen.
 
@@ -2289,7 +2289,7 @@ cover: en-psalms
 
 6. Er wird herabfahren wie der Regen auf die Aue, wie die Tropfen, die das Land feuchten.
 
-7. Zu seinen Zeiten wird erblühen der Gerechte und großer Friede, bis daß der Mond nimmer sei.
+7. Zu seinen Zeiten wird erblühen der Gerechte und großer Friede, bis dass der Mond nimmer sei.
 
 8. Er wird herrschen von einem Meer bis ans andere und von dem Strom an bis zu der Welt Enden.
 
@@ -2323,19 +2323,19 @@ cover: en-psalms
 
 2. Ich aber hätte schier gestrauchelt mit meinen Füßen; mein Tritt wäre beinahe geglitten.
 
-3. Denn es verdroß mich der Ruhmredigen, da ich sah, daß es den Gottlosen so wohl ging.
+3. Denn es verdross mich der Ruhmredigen, da ich sah, dass es den Gottlosen so wohl ging.
 
 4. Denn sie sind in keiner Gefahr des Todes, sondern stehen fest wie ein Palast.
 
 5. Sie sind nicht in Unglück wie andere Leute und werden nicht wie andere Menschen geplagt.
 
-6. Darum muß ihr Trotzen köstlich Ding sein, und ihr Frevel muß wohl getan heißen.
+6. Darum muss ihr Trotzen köstlich Ding sein, und ihr Frevel muss wohl getan heißen.
 
 7. Ihre Person brüstet sich wie ein fetter Wanst; sie tun, was sie nur gedenken.
 
 8. Sie achten alles für nichts und reden übel davon und reden und lästern hoch her.
 
-9. Was sie reden, daß muß vom Himmel herab geredet sein; was sie sagen, das muß gelten auf Erden.
+9. Was sie reden, dass muss vom Himmel herab geredet sein; was sie sagen, das muss gelten auf Erden.
 
 10. Darum fällt ihnen ihr Pöbel zu und laufen ihnen zu mit Haufen wie Wasser
 
@@ -2343,15 +2343,15 @@ cover: en-psalms
 
 12. Siehe, das sind die Gottlosen; die sind glücklich in der Welt und werden reich.
 
-13. Soll es denn umsonst sein, daß mein Herz unsträflich lebt und ich meine Hände in Unschuld wasche,
+13. Soll es denn umsonst sein, dass mein Herz unsträflich lebt und ich meine Hände in Unschuld wasche,
 
 14. ich bin geplagt täglich, und meine Strafe ist alle Morgen da?
 
 15. Ich hätte auch schier so gesagt wie sie; aber siehe, damit hätte ich verdammt alle meine Kinder, die je gewesen sind.
 
-16. Ich dachte ihm nach, daß ich's begreifen möchte; aber es war mir zu schwer,
+16. Ich dachte ihm nach, dass ich's begreifen möchte; aber es war mir zu schwer,
 
-17. bis daß ich ging in das Heiligtum Gottes und merkte auf ihr Ende.
+17. bis dass ich ging in das Heiligtum Gottes und merkte auf ihr Ende.
 
 18. Ja, du setzest sie aufs Schlüpfrige und stürzest sie zu Boden.
 
@@ -2361,7 +2361,7 @@ cover: en-psalms
 
 21. Da es mir wehe tat im Herzen und mich stach in meine Nieren,
 
-22. da war ich ein Narr und wußte nichts; ich war wie ein Tier vor dir.
+22. da war ich ein Narr und wusste nichts; ich war wie ein Tier vor dir.
 
 23. Dennoch bleibe ich stets an dir; denn du hältst mich bei meiner rechten Hand,
 
@@ -2373,7 +2373,7 @@ cover: en-psalms
 
 27. Denn siehe, die von dir weichen, werden umkommen; du bringest um, alle die von dir abfallen.
 
-28. Aber das ist meine Freude, daß ich mich zu Gott halte und meine Zuversicht setzte auf den Herrn HERRN, daß ich verkündige all dein Tun.
+28. Aber das ist meine Freude, dass ich mich zu Gott halte und meine Zuversicht setzte auf den Herrn HERRN, dass ich verkündige all dein Tun.
 
 # Psalm 74
 
@@ -2391,7 +2391,7 @@ cover: en-psalms
 
 7. Sie verbrennen dein Heiligtum; sie entweihen und werfen zu Boden die Wohnung deines Namens.
 
-8. Sie sprechen in ihrem Herzen; “Laßt uns sie plündern!” Sie verbrennen alle Häuser Gottes im Lande.
+8. Sie sprechen in ihrem Herzen; “Lasst uns sie plündern!” Sie verbrennen alle Häuser Gottes im Lande.
 
 9. Unsere Zeichen sehen wir nicht, und kein Prophet predigt mehr, und keiner ist bei uns, der weiß, wie lange.
 
@@ -2405,27 +2405,27 @@ cover: en-psalms
 
 14. Du zerschlägst die Köpfe der Walfische und gibst sie zur Speise dem Volk in der Einöde.
 
-15. Du lässest quellen Brunnen und Bäche; du läßt versiegen starke Ströme.
+15. Du lässest quellen Brunnen und Bäche; du lässt versiegen starke Ströme.
 
-16. Tag und Nacht ist dein; du machst, daß Sonne und Gestirn ihren gewissen Lauf haben.
+16. Tag und Nacht ist dein; du machst, dass Sonne und Gestirn ihren gewissen Lauf haben.
 
 17. Du setzest einem jeglichen Lande seine Grenze; Sommer und Winter machst du.
 
-18. So gedenke doch des, daß der Feind den HERRN schmäht und ein töricht Volk lästert deinen Namen.
+18. So gedenke doch des, dass der Feind den HERRN schmäht und ein töricht Volk lästert deinen Namen.
 
 19. Du wollest nicht dem Tier geben die Seele deiner Turteltaube, und der Herde deiner Elenden nicht so gar vergessen.
 
 20. Gedenke an den Bund; denn das Land ist allenthalben jämmerlich verheert, und die Häuser sind zerrissen.
 
-21. Laß den Geringen nicht in Schanden davongehen; laß die Armen und Elenden rühmen deinen Namen.
+21. Lass den Geringen nicht in Schanden davongehen; lass die Armen und Elenden rühmen deinen Namen.
 
 22. Mache dich auf, Gott, und führe aus deine Sache; gedenke an die Schmach, die dir täglich von den Toren widerfährt.
 
-23. Vergiß nicht des Geschreis deiner Feinde; das Toben deiner Widersacher wird je länger, je größer.
+23. Vergiss nicht des Geschreis deiner Feinde; das Toben deiner Widersacher wird je länger, je größer.
 
 # Psalm 75
 
-1. Wir danken dir, Gott, wir danken dir und verkündigen deine Wunder, daß dein Name so nahe ist.
+1. Wir danken dir, Gott, wir danken dir und verkündigen deine Wunder, dass dein Name so nahe ist.
 
 2. “Denn zu seiner Zeit, so werde ich recht richten.
 
@@ -2443,7 +2443,7 @@ cover: en-psalms
 
 9. Ich aber will verkündigen ewiglich und lobsingen dem Gott Jakobs.
 
-10. “Und will alle Gewalt der Gottlosen zerbrechen, daß die Gewalt des Gerechten erhöht werde.”
+10. “Und will alle Gewalt der Gottlosen zerbrechen, dass die Gewalt des Gerechten erhöht werde.”
 
 # Psalm 76
 
@@ -2457,13 +2457,13 @@ cover: en-psalms
 
 5. Die Stolzen müssen beraubt werden und entschlafen, und alle Krieger müssen die Hand lassen sinken.
 
-6. Von deinem Schelten, Gott Jakobs, sinkt in Schlaf Roß und Wagen.
+6. Von deinem Schelten, Gott Jakobs, sinkt in Schlaf Ross und Wagen.
 
 7. Du bist erschrecklich. Wer kann vor dir stehen, wenn du zürnest?
 
 8. Wenn du das Urteil lässest hören vom Himmel, so erschrickt das Erdreich und wird still,
 
-9. wenn Gott sich aufmacht zu richten, daß er helfe allen Elenden auf Erden. (Sela.)
+9. wenn Gott sich aufmacht zu richten, dass er helfe allen Elenden auf Erden. (Sela.)
 
 10. Wenn Menschen wider dich wüten, bist du auch noch gerüstet.
 
@@ -2475,15 +2475,15 @@ cover: en-psalms
 
 1. Ich schreie mit meiner Stimme zu Gott; zu Gott schreie ich, und er erhört mich.
 
-2. In der Zeit der Not suche ich den Herrn; meine Hand ist des Nachts ausgereckt und läßt nicht ab; denn meine Seele will sich nicht trösten lassen.
+2. In der Zeit der Not suche ich den Herrn; meine Hand ist des Nachts ausgereckt und lässt nicht ab; denn meine Seele will sich nicht trösten lassen.
 
 3. Wenn ich betrübt bin, so denke ich an Gott; wenn mein Herz in ängsten ist, so rede ich. (Sela.)
 
-4. Meine Augen hältst du, daß sie wachen; ich bin so ohnmächtig, daß ich nicht reden kann.
+4. Meine Augen hältst du, dass sie wachen; ich bin so ohnmächtig, dass ich nicht reden kann.
 
 5. Ich denke der alten Zeit, der vorigen Jahre.
 
-6. Ich denke des Nachts an mein Saitenspiel und rede mit meinem Herzen; mein Geist muß forschen.
+6. Ich denke des Nachts an mein Saitenspiel und rede mit meinem Herzen; mein Geist muss forschen.
 
 7. Wird denn der Herr ewiglich verstoßen und keine Gnade mehr erzeigen?
 
@@ -2491,7 +2491,7 @@ cover: en-psalms
 
 9. Hat Gott vergessen, gnädig zu sein, und seine Barmherzigkeit vor Zorn verschlossen? (Sela.)
 
-10. Aber doch sprach ich: Ich muß das leiden; die rechte Hand des Höchsten kann alles ändern.
+10. Aber doch sprach ich: Ich muss das leiden; die rechte Hand des Höchsten kann alles ändern.
 
 11. Darum gedenke ich an die Taten des HERRN; ja, ich gedenke an deine vorigen Wunder
 
@@ -2521,13 +2521,13 @@ cover: en-psalms
 
 3. die wir gehört haben und wissen und unsre Väter uns erzählt haben,
 
-4. daß wir's nicht verhalten sollten ihren Kindern, die hernach kommen, und verkündigten den Ruhm des HERRN und seine Macht und seine Wunder, die er getan hat.
+4. dass wir's nicht verhalten sollten ihren Kindern, die hernach kommen, und verkündigten den Ruhm des HERRN und seine Macht und seine Wunder, die er getan hat.
 
 5. Er richtete ein Zeugnis auf in Jakob und gab ein Gesetz in Israel, das er unsern Vätern gebot zu lehren ihre Kinder,
 
-6. auf daß es die Nachkommen lernten und die Kinder, die noch sollten geboren werden; wenn sie aufkämen, daß sie es auch ihren Kinder verkündigten,
+6. auf dass es die Nachkommen lernten und die Kinder, die noch sollten geboren werden; wenn sie aufkämen, dass sie es auch ihren Kinder verkündigten,
 
-7. daß sie setzten auf Gott ihre Hoffnung und nicht vergäßen der Taten Gottes und seine Gebote hielten
+7. dass sie setzten auf Gott ihre Hoffnung und nicht vergäßen der Taten Gottes und seine Gebote hielten
 
 8. und nicht würden wie ihre Väter, eine abtrünnige und ungehorsame Art, welchen ihr Herz nicht fest war und ihr Geist nicht treulich hielt an Gott,
 
@@ -2543,21 +2543,21 @@ cover: en-psalms
 
 14. Er leitete sie des Tages mit einer Wolke und des Nachts mit einem hellen Feuer.
 
-15. Er riß die Felsen in der Wüste und tränkte sie mit Wasser die Fülle
+15. Er riss die Felsen in der Wüste und tränkte sie mit Wasser die Fülle
 
-16. und ließ Bäche aus den Felsen fließen, daß sie hinabflossen wie Wasserströme.
+16. und ließ Bäche aus den Felsen fließen, dass sie hinabflossen wie Wasserströme.
 
 17. Dennoch sündigten sie weiter gegen ihn und erzürnten den Höchsten in der Wüste
 
-18. und versuchten Gott in ihrem Herzen, daß sie Speise forderten für ihre Seelen,
+18. und versuchten Gott in ihrem Herzen, dass sie Speise forderten für ihre Seelen,
 
 19. und redeten gegen Gott und sprachen: “Ja, Gott sollte wohl können einen Tisch bereiten in der Wüste?
 
-20. Siehe, er hat wohl den Felsen geschlagen, daß Wasser flossen und Bäche sich ergossen; aber wie kann er Brot geben und seinem Volke Fleisch verschaffen?”
+20. Siehe, er hat wohl den Felsen geschlagen, dass Wasser flossen und Bäche sich ergossen; aber wie kann er Brot geben und seinem Volke Fleisch verschaffen?”
 
 21. Da nun das der HERR hörte, entbrannte er, und Feuer ging an in Jakob, und Zorn kam über Israel,
 
-22. daß sie nicht glaubten an Gott und hofften nicht auf seine Hilfe.
+22. dass sie nicht glaubten an Gott und hofften nicht auf seine Hilfe.
 
 23. Und er gebot den Wolken droben und tat auf die Türen des Himmels
 
@@ -2579,11 +2579,11 @@ cover: en-psalms
 
 32. Aber über das alles sündigten sie noch mehr und glaubten nicht an seine Wunder.
 
-33. Darum ließ er sie dahinsterben, daß sie nichts erlangten und mußten ihr Leben lang geplagt sein.
+33. Darum ließ er sie dahinsterben, dass sie nichts erlangten und mussten ihr Leben lang geplagt sein.
 
 34. Wenn er sie erwürgte, suchten sie ihn und kehrten sich zu Gott
 
-35. und gedachten, daß Gott ihr Hort ist und Gott der Höchste ihr Erlöser ist,
+35. und gedachten, dass Gott ihr Hort ist und Gott der Höchste ihr Erlöser ist,
 
 36. und heuchelten mit ihrem Munde und logen ihm mit ihrer Zunge;
 
@@ -2591,7 +2591,7 @@ cover: en-psalms
 
 38. Er aber war barmherzig und vergab die Missetat und vertilgte sie nicht und wandte oft seinen Zorn ab und ließ nicht seinen ganzen Zorn gehen.
 
-39. Denn er gedachte, daß sie Fleisch sind, ein Wind, der dahinfährt und nicht wiederkommt.
+39. Denn er gedachte, dass sie Fleisch sind, ein Wind, der dahinfährt und nicht wiederkommt.
 
 40. Wie oft erzürnten sie ihn in der Wüste und entrüsteten ihn in der Einöde!
 
@@ -2601,9 +2601,9 @@ cover: en-psalms
 
 43. wie er denn seine Zeichen in Ägypten getan hatte und seine Wunder im Lande Zoan;
 
-44. da er ihr Wasser in Blut wandelte, daß sie ihre Bäche nicht trinken konnten;
+44. da er ihr Wasser in Blut wandelte, dass sie ihre Bäche nicht trinken konnten;
 
-45. da er Ungeziefer unter sie schickte, daß sie fraß, und Frösche, die sie verderbten,
+45. da er Ungeziefer unter sie schickte, dass sie fraß, und Frösche, die sie verderbten,
 
 46. und gab ihre Gewächse den Raupen und ihre Saat den Heuschrecken;
 
@@ -2619,7 +2619,7 @@ cover: en-psalms
 
 52. und ließ sein Volk ausziehen wie die Schafe und führte sie wie eine Herde in der Wüste.
 
-53. Und leitete sie sicher, daß sie sich nicht fürchteten; aber ihre Feinde bedeckte das Meer.
+53. Und leitete sie sicher, dass sie sich nicht fürchteten; aber ihre Feinde bedeckte das Meer.
 
 54. Und er brachte sie zu seiner heiligen Grenze, zu diesem Berge, den seine Rechte erworben hat,
 
@@ -2633,13 +2633,13 @@ cover: en-psalms
 
 59. Und da das Gott hörte, entbrannte er und verwarf Israel ganz,
 
-60. daß er seine Wohnung zu Silo ließ fahren, die Hütte, da er unter Menschen wohnte,
+60. dass er seine Wohnung zu Silo ließ fahren, die Hütte, da er unter Menschen wohnte,
 
 61. und gab seine Macht ins Gefängnis und seine Herrlichkeit in die Hand des Feindes
 
 62. und übergab sein Volk ins Schwert und entbrannte über sein Erbe.
 
-63. Ihre junge Mannschaft fraß das Feuer, und ihre Jungfrauen mußten ungefreit bleiben.
+63. Ihre junge Mannschaft fraß das Feuer, und ihre Jungfrauen mussten ungefreit bleiben.
 
 64. Ihre Priester fielen durchs Schwert, und waren keine Witwen, die da weinen sollten.
 
@@ -2655,7 +2655,7 @@ cover: en-psalms
 
 70. Und erwählte seinen Knecht David und nahm ihn von den Schafställen;
 
-71. von den säugenden Schafen holte er ihn, daß er sein Volk Jakob weiden sollte und sein Erbe Israel.
+71. von den säugenden Schafen holte er ihn, dass er sein Volk Jakob weiden sollte und sein Erbe Israel.
 
 72. Und er weidete sie auch mit aller Treue und regierte mit allem Fleiß.
 
@@ -2679,9 +2679,9 @@ cover: en-psalms
 
 9. Hilf du uns, Gott, unser Helfer, um deines Namens Ehre willen; errette uns und vergib uns unsre Sünden um deines Namens willen!
 
-10. Warum lässest du die Heiden sagen: “Wo ist nun ihr Gott?” Laß unter den Heiden vor unsern Augen kund werden die Rache des Blutes deiner Knechte, das vergossen ist.
+10. Warum lässest du die Heiden sagen: “Wo ist nun ihr Gott?” Lass unter den Heiden vor unsern Augen kund werden die Rache des Blutes deiner Knechte, das vergossen ist.
 
-11. Laß vor dich kommen das Seufzen der Gefangenen; nach deinem großen Arm erhalte die Kinder des Todes
+11. Lass vor dich kommen das Seufzen der Gefangenen; nach deinem großen Arm erhalte die Kinder des Todes
 
 12. und vergilt unsern Nachbarn siebenfältig in ihren Busen ihr Schmähen, damit sie dich, Herr, geschmäht haben.
 
@@ -2693,7 +2693,7 @@ cover: en-psalms
 
 2. Erwecke deine Gewalt, der du vor Ephraim, Benjamin und Manasse bist, und komm uns zu Hilfe!
 
-3. Gott, tröste uns und laß leuchten dein Antlitz; so genesen wir.
+3. Gott, tröste uns und lass leuchten dein Antlitz; so genesen wir.
 
 4. HERR, Gott Zebaoth, wie lange willst du zürnen bei dem Gebet deines Volkes?
 
@@ -2701,17 +2701,17 @@ cover: en-psalms
 
 6. Du setzest uns unsre Nachbarn zum Zank, und unsre Feinde spotten unser.
 
-7. Gott Zebaoth, tröste uns, laß leuchten dein Antlitz; so genesen wir.
+7. Gott Zebaoth, tröste uns, lass leuchten dein Antlitz; so genesen wir.
 
 8. Du hast einen Weinstock aus Ägypten geholt und hast vertrieben die Heiden und denselben gepflanzt.
 
-9. Du hast vor ihm die Bahn gemacht und hast ihn lassen einwurzeln, daß er das Land erfüllt hat.
+9. Du hast vor ihm die Bahn gemacht und hast ihn lassen einwurzeln, dass er das Land erfüllt hat.
 
 10. Berge sind mit seinem Schatten bedeckt und mit seinen Reben die Zedern Gottes.
 
 11. Du hast sein Gewächs ausgebreitet bis an das Meer und seine Zweige bis an den Strom.
 
-12. Warum hast du denn seinen Zaun zerbrochen, daß ihn zerreißt, alles, was vorübergeht?
+12. Warum hast du denn seinen Zaun zerbrochen, dass ihn zerreißt, alles, was vorübergeht?
 
 13. Es haben ihn zerwühlt die wilden Säue, und die wilden Tiere haben ihn verderbt.
 
@@ -2719,13 +2719,13 @@ cover: en-psalms
 
 15. und halt ihn im Bau, den deine Rechte gepflanzt hat und den du dir fest erwählt hast.
 
-16. Siehe drein und schilt, daß des Brennens und Reißens ein Ende werde.
+16. Siehe drein und schilt, dass des Brennens und Reißens ein Ende werde.
 
 17. Deine Hand schütze das Volk deiner Rechten und die Leute, die du dir fest erwählt hast;
 
-18. so wollen wir nicht von dir weichen. Laß uns leben, so wollen wir deinen Namen anrufen.
+18. so wollen wir nicht von dir weichen. Lass uns leben, so wollen wir deinen Namen anrufen.
 
-19. HERR, Gott Zebaoth, tröste uns, laß dein Antlitz leuchten; so genesen wir.
+19. HERR, Gott Zebaoth, tröste uns, lass dein Antlitz leuchten; so genesen wir.
 
 # Psalm 81
 
@@ -2745,19 +2745,19 @@ cover: en-psalms
 
 8. Höre, mein Volk, ich will unter dir zeugen; Israel, du sollst mich hören,
 
-9. daß unter dir kein anderer Gott sei und du keinen fremden Gott anbetest.
+9. dass unter dir kein anderer Gott sei und du keinen fremden Gott anbetest.
 
-10. Ich bin der HERR, dein Gott, der dich aus Ägyptenland geführt hat: Tue deinen Mund weit auf, laß mich ihn füllen!
+10. Ich bin der HERR, dein Gott, der dich aus Ägyptenland geführt hat: Tue deinen Mund weit auf, lass mich ihn füllen!
 
 11. Aber mein Volk gehorcht nicht meiner Stimme, und Israel will mich nicht.
 
-12. So habe ich sie gelassen in ihres Herzens Dünkel, daß sie wandeln nach ihrem Rat.
+12. So habe ich sie gelassen in ihres Herzens Dünkel, dass sie wandeln nach ihrem Rat.
 
 13. Wollte mein Volk mir gehorsam sein und Israel auf meinem Wege gehen,
 
 14. so wollte ich ihre Feinde bald dämpfen und meine Hand über ihre Widersacher wenden,
 
-15. und denen, die den HERRN hassen, müßte es wider sie fehlen; ihre Zeit aber würde ewiglich währen,
+15. und denen, die den HERRN hassen, müsste es wider sie fehlen; ihre Zeit aber würde ewiglich währen,
 
 16. und ich würde sie mit dem besten Weizen speisen und mit Honig aus dem Felsen sättigen.
 
@@ -2787,7 +2787,7 @@ cover: en-psalms
 
 3. Sie machen listige Anschläge gegen dein Volk und ratschlagen wider deine Verborgenen.
 
-4. “Wohl her!” sprechen sie; “laßt uns sie ausrotten, daß sie kein Volk seien, daß des Namens Israel nicht mehr gedacht werde!”
+4. “Wohl her!” sprechen sie; “lasst uns sie ausrotten, dass sie kein Volk seien, dass des Namens Israel nicht mehr gedacht werde!”
 
 5. Denn sie haben sich miteinander vereinigt und einen Bund wider dich gemacht,
 
@@ -2811,11 +2811,11 @@ cover: en-psalms
 
 15. also verfolge sie mit deinem Wetter und erschrecke sie mit deinem Ungewitter.
 
-16. Mache ihr Angesicht voll Schande, daß sie nach deinem Namen fragen müssen, o HERR.
+16. Mache ihr Angesicht voll Schande, dass sie nach deinem Namen fragen müssen, o HERR.
 
 17. Schämen müssen sie sich und erschrecken auf immer und zu Schanden werden und umkommen;
 
-18. so werden sie erkennen, daß du mit deinem Namen heißest HERR allein und der Höchste in aller Welt.
+18. so werden sie erkennen, dass du mit deinem Namen heißest HERR allein und der Höchste in aller Welt.
 
 # Psalm 84
 
@@ -2831,7 +2831,7 @@ cover: en-psalms
 
 6. die durch das Jammertal gehen und machen daselbst Brunnen; und die Lehrer werden mit viel Segen geschmückt.
 
-7. Sie erhalten einen Sieg nach dem andern, daß man sehen muß, der rechte Gott sei zu Zion.
+7. Sie erhalten einen Sieg nach dem andern, dass man sehen muss, der rechte Gott sei zu Zion.
 
 8. HERR, Gott Zebaoth, erhöre mein Gebet; vernimm's, Gott Jakobs! (Sela.)
 
@@ -2841,7 +2841,7 @@ cover: en-psalms
 
 11. Denn Gott der HERR ist Sonne und Schild; der HERR gibt Gnade und Ehre: er wird kein Gutes mangeln lassen den Frommen.
 
-12. HERR Zebaoth, wohl dem Menschen, der sich auf dich verläßt!
+12. HERR Zebaoth, wohl dem Menschen, der sich auf dich verlässt!
 
 # Psalm 85
 
@@ -2851,31 +2851,31 @@ cover: en-psalms
 
 3. der du vormals hast allen deinen Zorn aufgehoben und dich gewendet von dem Grimm deines Zorns:
 
-4. tröste uns, Gott, unser Heiland, und laß ab von deiner Ungnade über uns!
+4. tröste uns, Gott, unser Heiland, und lass ab von deiner Ungnade über uns!
 
 5. Willst du denn ewiglich über uns zürnen und deinen Zorn gehen lassen für und für?
 
-6. Willst du uns denn nicht wieder erquicken, daß sich dein Volk über dich freuen möge?
+6. Willst du uns denn nicht wieder erquicken, dass sich dein Volk über dich freuen möge?
 
 7. HERR, erzeige uns deine Gnade und hilf uns!
 
-8. Ach, daß ich hören sollte, was Gott der HERR redet; daß er Frieden zusagte seinem Volk und seinen Heiligen, auf daß sie nicht auf eine Torheit geraten!
+8. Ach, dass ich hören sollte, was Gott der HERR redet; dass er Frieden zusagte seinem Volk und seinen Heiligen, auf dass sie nicht auf eine Torheit geraten!
 
-9. Doch ist ja seine Hilfe nahe denen, die ihn fürchten, daß in unserm Lande Ehre wohne;
+9. Doch ist ja seine Hilfe nahe denen, die ihn fürchten, dass in unserm Lande Ehre wohne;
 
-10. daß Güte und Treue einander begegnen, Gerechtigkeit und Friede sich küssen;
+10. dass Güte und Treue einander begegnen, Gerechtigkeit und Friede sich küssen;
 
-11. daß Treue auf der Erde wachse und Gerechtigkeit vom Himmel schaue;
+11. dass Treue auf der Erde wachse und Gerechtigkeit vom Himmel schaue;
 
-12. daß uns auch der HERR Gutes tue und unser Land sein Gewächs gebe;
+12. dass uns auch der HERR Gutes tue und unser Land sein Gewächs gebe;
 
-13. daß Gerechtigkeit weiter vor ihm bleibe und im Schwange gehe.
+13. dass Gerechtigkeit weiter vor ihm bleibe und im Schwange gehe.
 
 # Psalm 86
 
 1. HERR, neige deine Ohren und erhöre mich; denn ich bin elend und arm.
 
-2. Bewahre meine Seele; denn ich bin heilig. Hilf du, mein Gott, deinem Knechte, der sich verläßt auf dich.
+2. Bewahre meine Seele; denn ich bin heilig. Hilf du, mein Gott, deinem Knechte, der sich verlässt auf dich.
 
 3. Herr, sei mir gnädig; denn ich rufe täglich zu dir!
 
@@ -2891,9 +2891,9 @@ cover: en-psalms
 
 9. Alle Heiden die du gemacht hast, werden kommen und vor dir anbeten, Herr, und deinen Namen ehren,
 
-10. daß du so groß bist und Wunder tust und allein Gott bist.
+10. dass du so groß bist und Wunder tust und allein Gott bist.
 
-11. Weise mir, HERR, deinen Weg, daß ich wandle in deiner Wahrheit; erhalte mein Herz bei dem einen, daß ich deinen Namen fürchte.
+11. Weise mir, HERR, deinen Weg, dass ich wandle in deiner Wahrheit; erhalte mein Herz bei dem einen, dass ich deinen Namen fürchte.
 
 12. Ich danke dir, Herr, mein Gott, von ganzem Herzen und ehre deinen Namen ewiglich.
 
@@ -2905,7 +2905,7 @@ cover: en-psalms
 
 16. Wende dich zu mir, sei mir gnädig; stärke deinen Knecht mit deiner Kraft und hilf dem Sohn deiner Magd!
 
-17. Tu ein Zeichen an mir, daß mir's wohl gehe, daß es sehen, die mich hassen, und sich schämen müssen, daß du mir beistehst, HERR, und tröstest mich.
+17. Tu ein Zeichen an mir, dass mir's wohl gehe, dass es sehen, die mich hassen, und sich schämen müssen, dass du mir beistehst, HERR, und tröstest mich.
 
 # Psalm 87
 
@@ -2915,9 +2915,9 @@ cover: en-psalms
 
 3. Herrliche Dinge werden in dir gepredigt, du Stadt Gottes. (Sela.)
 
-4. Ich will predigen lassen Rahab und Babel, daß sie mich kennen sollen. Siehe, die Philister und Tyrer samt den Mohren werden daselbst geboren.
+4. Ich will predigen lassen Rahab und Babel, dass sie mich kennen sollen. Siehe, die Philister und Tyrer samt den Mohren werden daselbst geboren.
 
-5. Man wird zu Zion sagen, daß allerlei Leute darin geboren werden und daß er, der Höchste, sie baue.
+5. Man wird zu Zion sagen, dass allerlei Leute darin geboren werden und dass er, der Höchste, sie baue.
 
 6. Der HERR wird zählen, wenn er aufschreibt die Völker: “Diese sind daselbst geboren.” (Sela.)
 
@@ -2927,7 +2927,7 @@ cover: en-psalms
 
 1. HERR, Gott, mein Heiland, ich schreie Tag und Nacht vor dir.
 
-2. Laß mein Gebet vor dich kommen; neige deine Ohren zu meinem Geschrei.
+2. Lass mein Gebet vor dich kommen; neige deine Ohren zu meinem Geschrei.
 
 3. Denn meine Seele ist voll Jammers, und mein Leben ist nahe dem Tode.
 
@@ -2953,19 +2953,19 @@ cover: en-psalms
 
 14. Warum verstößest du, HERR, meine Seele und verbirgst dein Antlitz vor mir?
 
-15. Ich bin elend und ohnmächtig, daß ich so verstoßen bin; ich leide deine Schrecken, daß ich fast verzage.
+15. Ich bin elend und ohnmächtig, dass ich so verstoßen bin; ich leide deine Schrecken, dass ich fast verzage.
 
 16. Dein Grimm geht über mich; dein Schrecken drückt mich.
 
 17. Sie umgeben mich täglich wie Wasser und umringen mich miteinander.
 
-18. Du machst, daß meine Freunde und Nächsten und meine Verwandten sich ferne von mir halten um solches Elends willen.
+18. Du machst, dass meine Freunde und Nächsten und meine Verwandten sich ferne von mir halten um solches Elends willen.
 
 # Psalm 89
 
 1. Ich will singen von der Gnade des HERRN ewiglich und seine Wahrheit verkündigen mit meinem Munde für und für
 
-2. und sage also: Daß eine ewige Gnade wird aufgehen, und du wirst deine Wahrheit treulich halten im Himmel.
+2. und sage also: Dass eine ewige Gnade wird aufgehen, und du wirst deine Wahrheit treulich halten im Himmel.
 
 3. “Ich habe einen Bund gemacht mit meinem Auserwählten; ich habe David, meinem Knechte, geschworen:
 
@@ -3035,7 +3035,7 @@ cover: en-psalms
 
 36. Sein Same soll ewig sein und sein Stuhl vor mir wie die Sonne;
 
-37. wie der Mond soll er ewiglich erhalten sein, und gleich wie der Zeuge in den Wolken gewiß sein.” (Sela.)
+37. wie der Mond soll er ewiglich erhalten sein, und gleich wie der Zeuge in den Wolken gewiss sein.” (Sela.)
 
 38. Aber nun verstößest du und verwirfst und zürnest mit deinem Gesalbten.
 
@@ -3081,7 +3081,7 @@ cover: en-psalms
 
 6. das da frühe blüht und bald welk wird und des Abends abgehauen wird und verdorrt.
 
-7. Das macht dein Zorn, daß wir so vergehen, und dein Grimm, daß wir so plötzlich dahinmüssen.
+7. Das macht dein Zorn, dass wir so vergehen, und dein Grimm, dass wir so plötzlich dahinmüssen.
 
 8. Denn unsere Missetaten stellst du vor dich, unsre unerkannte Sünde ins Licht vor deinem Angesicht.
 
@@ -3089,9 +3089,9 @@ cover: en-psalms
 
 10. Unser Leben währet siebzig Jahre, und wenn's hoch kommt, so sind's achtzig Jahre, und wenn's köstlich gewesen ist, so ist es Mühe und Arbeit gewesen; denn es fährt schnell dahin, als flögen wir davon.
 
-11. Wer glaubt aber, daß du so sehr zürnest, und wer fürchtet sich vor solchem deinem Grimm?
+11. Wer glaubt aber, dass du so sehr zürnest, und wer fürchtet sich vor solchem deinem Grimm?
 
-12. Lehre uns bedenken, daß wir sterben müssen, auf daß wir klug werden.
+12. Lehre uns bedenken, dass wir sterben müssen, auf dass wir klug werden.
 
 13. HERR, kehre doch wieder zu uns und sei deinen Knechten gnädig!
 
@@ -3113,7 +3113,7 @@ cover: en-psalms
 
 4. Er wird dich mit seinen Fittichen decken, und deine Zuversicht wird sein unter seinen Flügeln. Seine Wahrheit ist Schirm und Schild,
 
-5. daß du nicht erschrecken müssest vor dem Grauen der Nacht, vor den Pfeilen, die des Tages fliegen,
+5. dass du nicht erschrecken müssest vor dem Grauen der Nacht, vor den Pfeilen, die des Tages fliegen,
 
 6. vor der Pestilenz, die im Finstern schleicht, vor der Seuche, die im Mittage verderbt.
 
@@ -3125,9 +3125,9 @@ cover: en-psalms
 
 10. Es wird dir kein Übel begegnen, und keine Plage wird zu deiner Hütte sich nahen.
 
-11. Denn er hat seinen Engeln befohlen über dir, daß sie dich behüten auf allen deinen Wegen,
+11. Denn er hat seinen Engeln befohlen über dir, dass sie dich behüten auf allen deinen Wegen,
 
-12. daß sie dich auf Händen tragen und du deinen Fuß nicht an einen Stein stoßest.
+12. dass sie dich auf Händen tragen und du deinen Fuß nicht an einen Stein stoßest.
 
 13. Auf Löwen und Ottern wirst du gehen, und treten auf junge Löwen und Drachen.
 
@@ -3167,11 +3167,11 @@ cover: en-psalms
 
 14. Und wenn sie gleich alt werden, werden sie dennoch blühen, fruchtbar und frisch sein,
 
-15. daß sie verkündigen, daß der HERR so fromm ist, mein Hort, und ist kein Unrecht an ihm.
+15. dass sie verkündigen, dass der HERR so fromm ist, mein Hort, und ist kein Unrecht an ihm.
 
 # Psalm 93
 
-1. Der HERR ist König und herrlich geschmückt; der HERR ist geschmückt und hat ein Reich angefangen, soweit die Welt ist, und zugerichtet, daß es bleiben soll.
+1. Der HERR ist König und herrlich geschmückt; der HERR ist geschmückt und hat ein Reich angefangen, soweit die Welt ist, und zugerichtet, dass es bleiben soll.
 
 2. Von Anbeginn steht dein Stuhl fest; du bist ewig.
 
@@ -3203,15 +3203,15 @@ cover: en-psalms
 
 10. Der die Heiden züchtigt, sollte der nicht strafen, -der die Menschen lehrt, was sie wissen?
 
-11. Aber der HERR weiß die Gedanken der Menschen, daß sie eitel sind.
+11. Aber der HERR weiß die Gedanken der Menschen, dass sie eitel sind.
 
 12. Wohl dem, den du, HERR, züchtigst und lehrst ihn durch dein Gesetz,
 
-13. daß er Geduld habe, wenn's übel geht, bis dem Gottlosen die Grube bereitet werde!
+13. dass er Geduld habe, wenn's übel geht, bis dem Gottlosen die Grube bereitet werde!
 
 14. Denn der HERR wird sein Volk nicht verstoßen noch sein Erbe verlassen.
 
-15. Denn Recht muß doch Recht bleiben, und dem werden alle frommen Herzen zufallen.
+15. Denn Recht muss doch Recht bleiben, und dem werden alle frommen Herzen zufallen.
 
 16. Wer steht bei mir wider die Boshaften? Wer tritt zu mir wider die Übeltäter?
 
@@ -3231,7 +3231,7 @@ cover: en-psalms
 
 # Psalm 95
 
-1. Kommt herzu, laßt uns dem HERRN frohlocken und jauchzen dem Hort unsers Heils!
+1. Kommt herzu, lasst uns dem HERRN frohlocken und jauchzen dem Hort unsers Heils!
 
 2. Lasset uns mit Danken vor sein Angesicht kommen und mit Psalmen ihm jauchzen!
 
@@ -3241,7 +3241,7 @@ cover: en-psalms
 
 5. Denn sein ist das Meer, und er hat's gemacht; und seine Hände haben das Trockene bereitet.
 
-6. Kommt, laßt uns anbeten und knieen und niederfallen vor dem HERRN, der uns gemacht hat.
+6. Kommt, lasst uns anbeten und knien und niederfallen vor dem HERRN, der uns gemacht hat.
 
 7. Denn er ist unser Gott und wir das Volk seiner Weide und Schafe seiner Hand. Heute, so ihr seine Stimme höret,
 
@@ -3251,7 +3251,7 @@ cover: en-psalms
 
 10. Vierzig Jahre hatte ich Mühe mit diesem Volk und sprach: Es sind Leute, deren Herz immer den Irrweg will und die meine Wege nicht lernen wollen;
 
-11. daß ich schwur in meinem Zorn: Sie sollen nicht zu meiner Ruhe kommen.
+11. dass ich schwur in meinem Zorn: Sie sollen nicht zu meiner Ruhe kommen.
 
 # Psalm 96
 
@@ -3273,7 +3273,7 @@ cover: en-psalms
 
 9. Betet an den HERRN in heiligem Schmuck; es fürchte ihn alle Welt!
 
-10. Saget unter den Heiden, daß der HERR König sei und habe sein Reich, soweit die Welt ist, bereitet, daß es bleiben soll, und richtet die Völker recht.
+10. Saget unter den Heiden, dass der HERR König sei und habe sein Reich, soweit die Welt ist, bereitet, dass es bleiben soll, und richtet die Völker recht.
 
 11. Der Himmel freue sich, und die Erde sei fröhlich; das Meer brause und was darinnen ist;
 
@@ -3303,7 +3303,7 @@ cover: en-psalms
 
 10. Die ihr den HERRN liebet, hasset das Arge! Der HERR bewahret die Seelen seiner Heiligen; von der Gottlosen Hand wird er sie erretten.
 
-11. Dem Gerechten muß das Licht immer wieder aufgehen und Freude den frommen Herzen.
+11. Dem Gerechten muss das Licht immer wieder aufgehen und Freude den frommen Herzen.
 
 12. Ihr Gerechten freuet euch des HERRN und danket ihm und preiset seine Heiligkeit!
 
@@ -3311,7 +3311,7 @@ cover: en-psalms
 
 1. Singet dem HERRN ein neues Lied; denn er tut Wunder. Er siegt mit seiner Rechten und mit seinem heiligen Arm.
 
-2. Der HERR läßt sein Heil verkündigen; vor den Völkern läßt er seine Gerechtigkeit offenbaren.
+2. Der HERR lässt sein Heil verkündigen; vor den Völkern lässt er seine Gerechtigkeit offenbaren.
 
 3. Er gedenkt an seine Gnade und Wahrheit dem Hause Israel; aller Welt Enden sehen das Heil unsers Gottes.
 
@@ -3353,7 +3353,7 @@ cover: en-psalms
 
 2. Dient dem HERRN mit Freuden; kommt vor sein Angesicht mit Frohlocken!
 
-3. Erkennt, daß der HERR Gott ist! Er hat uns gemacht, und nicht wir selbst, zu seinem Volk und zu Schafen seiner Weide.
+3. Erkennt, dass der HERR Gott ist! Er hat uns gemacht, und nicht wir selbst, zu seinem Volk und zu Schafen seiner Weide.
 
 4. Geht zu seinen Toren ein mit Danken, zu seinen Vorhöfen mit Loben; danket ihm, lobet seinen Namen!
 
@@ -3367,25 +3367,25 @@ cover: en-psalms
 
 3. Ich nehme mir keine böse Sache vor; ich hasse den Übeltäter und lasse ihn nicht bei mir bleiben.
 
-4. Ein verkehrtes Herz muß von mir weichen; den Bösen leide ich nicht.
+4. Ein verkehrtes Herz muss von mir weichen; den Bösen leide ich nicht.
 
 5. Der seinen Nächsten heimlich verleumdet, den vertilge ich; ich mag den nicht, der stolze Gebärde und hohen Mut hat.
 
-6. Meine Augen sehen nach den Treuen im Lande, daß sie bei mir wohnen; und habe gerne fromme Diener.
+6. Meine Augen sehen nach den Treuen im Lande, dass sie bei mir wohnen; und habe gerne fromme Diener.
 
 7. Falsche Leute halte ich nicht in meinem Hause; die Lügner gedeihen bei mir nicht.
 
-8. Jeden Morgen will ich vertilgen alle Gottlosen im Lande, daß ich alle Übeltäter ausrotte aus der Stadt des HERRN.
+8. Jeden Morgen will ich vertilgen alle Gottlosen im Lande, dass ich alle Übeltäter ausrotte aus der Stadt des HERRN.
 
 # Psalm 102
 
-1. HERR, höre mein Gebet und laß mein Schreien zu dir kommen!
+1. HERR, höre mein Gebet und lass mein Schreien zu dir kommen!
 
 2. Verbirg dein Antlitz nicht vor mir in der Not, neige deine Ohren zu mir; wenn ich dich anrufe, so erhöre mich bald!
 
 3. Denn meine Tage sind vergangen wie ein Rauch, und meine Gebeine sind verbrannt wie ein Brand.
 
-4. Mein Herz ist geschlagen und verdorrt wie Gras, daß ich auch vergesse, mein Brot zu essen.
+4. Mein Herz ist geschlagen und verdorrt wie Gras, dass ich auch vergesse, mein Brot zu essen.
 
 5. Mein Gebein klebt an meinem Fleisch vor Heulen und Seufzen.
 
@@ -3397,19 +3397,19 @@ cover: en-psalms
 
 9. Denn ich esse Asche wie Brot und mische meinen Trank mit Weinen
 
-10. vor deinem Drohen und Zorn, daß du mich aufgehoben und zu Boden gestoßen hast.
+10. vor deinem Drohen und Zorn, dass du mich aufgehoben und zu Boden gestoßen hast.
 
 11. Meine Tage sind dahin wie Schatten, und ich verdorre wie Gras.
 
 12. Du aber, HERR, bleibst ewiglich und dein Gedächtnis für und für.
 
-13. Du wollest dich aufmachen und über Zion erbarmen; denn es ist Zeit, daß du ihr gnädig seist, und die Stunde ist gekommen.
+13. Du wollest dich aufmachen und über Zion erbarmen; denn es ist Zeit, dass du ihr gnädig seist, und die Stunde ist gekommen.
 
-14. Denn deine Knechte wollten gerne, daß sie gebaut würde, und sähen gerne, daß ihre Steine und Kalk zugerichtet würden,
+14. Denn deine Knechte wollten gerne, dass sie gebaut würde, und sähen gerne, dass ihre Steine und Kalk zugerichtet würden,
 
-15. daß die Heiden den Namen des HERRN fürchten und alle Könige auf Erden dein Ehre,
+15. dass die Heiden den Namen des HERRN fürchten und alle Könige auf Erden dein Ehre,
 
-16. daß der HERR Zion baut und erscheint in seiner Ehre.
+16. dass der HERR Zion baut und erscheint in seiner Ehre.
 
 17. Er wendet sich zum Gebet der Verlassenen und verschmäht ihr Gebet nicht.
 
@@ -3417,9 +3417,9 @@ cover: en-psalms
 
 19. Denn er schaut von seiner heiligen Höhe, und der HERR sieht vom Himmel auf die Erde,
 
-20. daß er das Seufzen des Gefangenen höre und losmache die Kinder des Todes,
+20. dass er das Seufzen des Gefangenen höre und losmache die Kinder des Todes,
 
-21. auf daß sie zu Zion predigen den Namen des HERRN und sein Lob zu Jerusalem,
+21. auf dass sie zu Zion predigen den Namen des HERRN und sein Lob zu Jerusalem,
 
 22. wenn die Völker zusammenkommen und die Königreiche, dem HERRN zu dienen.
 
@@ -3439,7 +3439,7 @@ cover: en-psalms
 
 1. Lobe den HERRN, meine Seele, und was in mir ist, seinen heiligen Namen!
 
-2. Lobe den HERRN, meine Seele, und vergiß nicht, was er dir Gutes getan hat:
+2. Lobe den HERRN, meine Seele, und vergiss nicht, was er dir Gutes getan hat:
 
 3. der dir alle deine Sünden vergibt und heilet alle deine Gebrechen,
 
@@ -3457,13 +3457,13 @@ cover: en-psalms
 
 10. Er handelt nicht mit uns nach unsern Sünden und vergilt uns nicht nach unsrer Missetat.
 
-11. Denn so hoch der Himmel über der Erde ist, läßt er seine Gnade walten über die, so ihn fürchten.
+11. Denn so hoch der Himmel über der Erde ist, lässt er seine Gnade walten über die, so ihn fürchten.
 
-12. So ferne der Morgen ist vom Abend, läßt er unsre Übertretungen von uns sein.
+12. So ferne der Morgen ist vom Abend, lässt er unsre Übertretungen von uns sein.
 
 13. Wie sich ein Vater über Kinder erbarmt, so erbarmt sich der HERR über die, so ihn fürchten.
 
-14. Denn er kennt, was für ein Gemächte wir sind; er gedenkt daran, daß wir Staub sind.
+14. Denn er kennt, was für ein Gemächte wir sind; er gedenkt daran, dass wir Staub sind.
 
 15. Ein Mensch ist in seinem Leben wie Gras, er blüht wie eine Blume auf dem Feld;
 
@@ -3471,11 +3471,11 @@ cover: en-psalms
 
 17. Die Gnade aber des HERRN währet von Ewigkeit zu Ewigkeit über die, so ihn fürchten, und seine Gerechtigkeit auf Kindeskind
 
-18. bei denen, die seinen Bund halten und gedenken an seine Gebote, daß sie darnach tun.
+18. bei denen, die seinen Bund halten und gedenken an seine Gebote, dass sie darnach tun.
 
 19. Der HERR hat seinen Stuhl im Himmel bereitet, und sein Reich herrscht über alles.
 
-20. Lobet den HERRN, ihr seine Engel, ihr starken Helden, die ihr seine Befehle ausrichtet, daß man höre auf die Stimme seines Wortes!
+20. Lobet den HERRN, ihr seine Engel, ihr starken Helden, die ihr seine Befehle ausrichtet, dass man höre auf die Stimme seines Wortes!
 
 21. Lobet den HERRN, alle seine Heerscharen, seine Diener, die ihr seinen Willen tut!
 
@@ -3491,7 +3491,7 @@ cover: en-psalms
 
 4. der du machst Winde zu deinen Engeln und zu deinen Dienern Feuerflammen;
 
-5. der du das Erdreich gegründet hast auf seinem Boden, daß es bleibt immer und ewiglich.
+5. der du das Erdreich gegründet hast auf seinem Boden, dass es bleibt immer und ewiglich.
 
 6. Mit der Tiefe deckst du es wie mit einem Kleide, und Wasser standen über den Bergen.
 
@@ -3501,19 +3501,19 @@ cover: en-psalms
 
 9. Du hast eine Grenze gesetzt, darüber kommen sie nicht und dürfen nicht wiederum das Erdreich bedecken.
 
-10. Du läßt Brunnen quellen in den Gründen, daß die Wasser zwischen den Bergen hinfließen,
+10. Du lässt Brunnen quellen in den Gründen, dass die Wasser zwischen den Bergen hinfließen,
 
-11. daß alle Tiere auf dem Felde trinken und das Wild seinen Durst lösche.
+11. dass alle Tiere auf dem Felde trinken und das Wild seinen Durst lösche.
 
 12. An denselben sitzen die Vögel des Himmels und singen unter den Zweigen.
 
 13. Du feuchtest die Berge von obenher; du machst das Land voll Früchte, die du schaffest;
 
-14. du lässest Gras wachsen für das Vieh und Saat zu Nutz den Menschen, daß du Brot aus der Erde bringest,
+14. du lässest Gras wachsen für das Vieh und Saat zu Nutz den Menschen, dass du Brot aus der Erde bringest,
 
-15. und daß der Wein erfreue des Menschen Herz, daß seine Gestalt schön werde vom Öl und das Brot des Menschen Herz stärke;
+15. und dass der Wein erfreue des Menschen Herz, dass seine Gestalt schön werde vom Öl und das Brot des Menschen Herz stärke;
 
-16. daß die Bäume des HERRN voll Saft stehen, die Zedern Libanons, die er gepflanzt hat.
+16. dass die Bäume des HERRN voll Saft stehen, die Zedern Libanons, die er gepflanzt hat.
 
 17. Daselbst nisten die Vögel, und die Reiher wohnen auf den Tannen.
 
@@ -3521,7 +3521,7 @@ cover: en-psalms
 
 19. Du hast den Mond gemacht, das Jahr darnach zu teilen; die Sonne weiß ihren Niedergang.
 
-20. Du machst Finsternis, daß es Nacht wird; da regen sich alle wilden Tiere,
+20. Du machst Finsternis, dass es Nacht wird; da regen sich alle wilden Tiere,
 
 21. die jungen Löwen, die da brüllen nach dem Raub und ihre Speise suchen von Gott.
 
@@ -3533,9 +3533,9 @@ cover: en-psalms
 
 25. Das Meer, das so groß und weit ist, da wimmelt's ohne Zahl, große und kleine Tiere.
 
-26. Daselbst gehen die Schiffe; da sind Walfische, die du gemacht hast, daß sie darin spielen.
+26. Daselbst gehen die Schiffe; da sind Walfische, die du gemacht hast, dass sie darin spielen.
 
-27. Es wartet alles auf dich, daß du ihnen Speise gebest zu seiner Zeit.
+27. Es wartet alles auf dich, dass du ihnen Speise gebest zu seiner Zeit.
 
 28. Wenn du ihnen gibst, so sammeln sie; wenn du deine Hand auftust, so werden sie mit Gut gesättigt.
 
@@ -3589,21 +3589,21 @@ cover: en-psalms
 
 17. Er sandte einen Mann vor ihnen hin; Joseph ward zum Knecht verkauft.
 
-18. Sie zwangen seine Füße in den Stock, sein Leib mußte in Eisen liegen,
+18. Sie zwangen seine Füße in den Stock, sein Leib musste in Eisen liegen,
 
-19. bis daß sein Wort kam und die Rede des HERRN ihn durchläuterte.
+19. bis dass sein Wort kam und die Rede des HERRN ihn durchläuterte.
 
 20. Da sandte der König hin und ließ ihn losgeben; der HERR über Völker hieß ihn herauslassen.
 
 21. Er setzte ihn zum Herrn über sein Haus, zum Herrscher über alle seine Güter,
 
-22. daß er seine Fürsten unterwiese nach seiner Weise und seine Ältesten Weisheit lehrte.
+22. dass er seine Fürsten unterwiese nach seiner Weise und seine Ältesten Weisheit lehrte.
 
 23. Und Israel zog nach Ägypten, und Jakob ward ein Fremdling im Lande Hams.
 
 24. Und er ließ sein Volk sehr wachsen und machte sie mächtiger denn ihre Feinde.
 
-25. Er verkehrte jener Herz, daß sie seinem Volk gram wurden und dachten, seine Knechte mit List zu dämpfen.
+25. Er verkehrte jener Herz, dass sie seinem Volk gram wurden und dachten, seine Knechte mit List zu dämpfen.
 
 26. Er sandte seinen Knecht Mose, Aaron, den er erwählt hatte.
 
@@ -3629,21 +3629,21 @@ cover: en-psalms
 
 37. Und er führte sie aus mit Silber und Gold; und war kein Gebrechlicher unter ihren Stämmen.
 
-38. Ägypten ward froh, daß sie auszogen; denn ihre Furcht war auf sie gefallen.
+38. Ägypten ward froh, dass sie auszogen; denn ihre Furcht war auf sie gefallen.
 
 39. Er breitete eine Wolke aus zur Decke und ein Feuer, des Nachts zu leuchten.
 
 40. Sie baten: da ließ er Wachteln kommen; und er sättigte sie mit Himmelsbrot.
 
-41. Er öffnete den Felsen: da floß Wasser heraus, daß Bäche liefen in der dürren Wüste.
+41. Er öffnete den Felsen: da floss Wasser heraus, dass Bäche liefen in der dürren Wüste.
 
 42. Denn er gedachte an sein heiliges Wort, das er Abraham, seinem Knecht, hatte geredet.
 
 43. Also führte er sein Volk in Freuden und seine Auserwählten in Wonne
 
-44. und gab ihnen die Länder der Heiden, daß sie die Güter der Völker einnahmen,
+44. und gab ihnen die Länder der Heiden, dass sie die Güter der Völker einnahmen,
 
-45. auf daß sie halten sollten seine Rechte und sein Gesetze bewahren. Halleluja!
+45. auf dass sie halten sollten seine Rechte und sein Gesetze bewahren. Halleluja!
 
 # Psalm 106
 
@@ -3655,19 +3655,19 @@ cover: en-psalms
 
 4. HERR, gedenke mein nach der Gnade, die du dem Volk verheißen hast; beweise uns deine Hilfe,
 
-5. daß wir sehen mögen die Wohlfahrt deiner Auserwählten und uns freuen, daß es deinem Volk wohl geht, und uns rühmen mit deinem Erbteil.
+5. dass wir sehen mögen die Wohlfahrt deiner Auserwählten und uns freuen, dass es deinem Volk wohl geht, und uns rühmen mit deinem Erbteil.
 
-6. Wir haben gesündigt samt unsern Vätern; wir haben mißgehandelt und sind gottlos gewesen.
+6. Wir haben gesündigt samt unsern Vätern; wir haben missgehandelt und sind gottlos gewesen.
 
 7. Unsre Väter in Ägypten wollten deine Wunder nicht verstehen; sie gedachten nicht an deine große Güte und waren ungehorsam am Meer, am Schilfmeer.
 
-8. Er half ihnen aber um seines Namens willen, daß er seine Macht bewiese.
+8. Er half ihnen aber um seines Namens willen, dass er seine Macht bewiese.
 
 9. Und er schalt das Schilfmeer: da ward's trocken, und führte sie durch die Tiefen wie in einer Wüste
 
-10. und half ihnen von der Hand des, der sie haßte, und erlöste sie von der Hand des Feindes;
+10. und half ihnen von der Hand des, der sie hasste, und erlöste sie von der Hand des Feindes;
 
-11. und die Wasser ersäuften ihre Widersacher, daß nicht einer übrig blieb.
+11. und die Wasser ersäuften ihre Widersacher, dass nicht einer übrig blieb.
 
 12. Da glaubten sie an seine Worte und sangen sein Lob.
 
@@ -3685,19 +3685,19 @@ cover: en-psalms
 
 19. Sie machten ein Kalb am Horeb und beteten an das gegossene Bild
 
-20. und verwandelten ihre Ehre in ein Gleichnis eines Ochsen, der Gras frißt.
+20. und verwandelten ihre Ehre in ein Gleichnis eines Ochsen, der Gras frisst.
 
 21. Sie vergaßen Gottes, ihres Heilands, der so große Dinge in Ägypten getan hatte,
 
 22. Wunder im Lande Hams und schreckliche Werke am Schilfmeer.
 
-23. Und er sprach, er wolle sie vertilgen, wo nicht Mose, sein Auserwählter, in den Riß getreten wäre vor ihm, seinen Grimm abzuwenden, auf daß er sie nicht gar verderbte.
+23. Und er sprach, er wolle sie vertilgen, wo nicht Mose, sein Auserwählter, in den Riss getreten wäre vor ihm, seinen Grimm abzuwenden, auf dass er sie nicht gar verderbte.
 
 24. und sie verachteten das liebe Land, sie glaubten seinem Wort nicht
 
 25. und murrten in ihren Hütten; sie gehorchten der Stimme des HERRN nicht.
 
-26. Und er hob auf seine Hand wider sie, daß er sie niederschlüge in der Wüste
+26. Und er hob auf seine Hand wider sie, dass er sie niederschlüge in der Wüste
 
 27. und würfe ihren Samen unter die Heiden und zerstreute sie in die Länder.
 
@@ -3711,7 +3711,7 @@ cover: en-psalms
 
 32. Und sie erzürnten ihn am Haderwasser, und Mose ging es übel um ihretwillen.
 
-33. Denn sie betrübten ihm sein Herz, daß ihm etliche Worte entfuhren.
+33. Denn sie betrübten ihm sein Herz, dass ihm etliche Worte entfuhren.
 
 34. Auch vertilgten sie die Völker nicht, wie sie doch der HERR geheißen hatte;
 
@@ -3721,13 +3721,13 @@ cover: en-psalms
 
 37. Und sie opferten ihre Söhne und ihre Töchter den Teufeln
 
-38. und vergossen unschuldig Blut, das Blut ihrer Söhne und ihrer Töchter, die sie opferten den Götzen Kanaans, daß das Land mit Blutschulden befleckt ward;
+38. und vergossen unschuldig Blut, das Blut ihrer Söhne und ihrer Töchter, die sie opferten den Götzen Kanaans, dass das Land mit Blutschulden befleckt ward;
 
 39. und verunreinigten sich mit ihren Werken und wurden abgöttisch mit ihrem Tun.
 
 40. Da ergrimmte der Zorn des HERRN über sein Volk, und er gewann einen Greuel an seinem Erbe
 
-41. und gab sie in die Hände der Heiden, daß über sie herrschten, die ihnen gram waren.
+41. und gab sie in die Hände der Heiden, dass über sie herrschten, die ihnen gram waren.
 
 42. Und ihre Feinde ängsteten sie; und sie wurden gedemütigt unter ihre Hände.
 
@@ -3739,7 +3739,7 @@ cover: en-psalms
 
 46. und er ließ sie zur Barmherzigkeit kommen vor allen, die sie gefangen hatten.
 
-47. Hilf uns, HERR, unser Gott, und bringe uns zusammen aus den Heiden, daß wir danken deinem heiligen Namen und rühmen dein Lob.
+47. Hilf uns, HERR, unser Gott, und bringe uns zusammen aus den Heiden, dass wir danken deinem heiligen Namen und rühmen dein Lob.
 
 48. Gelobet sei der HERR, der Gott Israels, von Ewigkeit zu Ewigkeit, und alles Volk spreche: Amen, halleluja!
 
@@ -3757,33 +3757,33 @@ cover: en-psalms
 
 6. die zum HERRN riefen in ihrer Not, und er errettete sie aus ihren Ängsten
 
-7. und führte sie einen richtigen Weg, daß sie gingen zur Stadt, da sie wohnen konnten:
+7. und führte sie einen richtigen Weg, dass sie gingen zur Stadt, da sie wohnen konnten:
 
 8. die sollen dem HERRN danken für seine Güte und für seine Wunder, die er an den Menschenkindern tut,
 
-9. daß er sättigt die durstige Seele und füllt die hungrige Seele mit Gutem.
+9. dass er sättigt die durstige Seele und füllt die hungrige Seele mit Gutem.
 
-10. Die da sitzen mußten in Finsternis und Dunkel, gefangen in Zwang und Eisen,
+10. Die da sitzen mussten in Finsternis und Dunkel, gefangen in Zwang und Eisen,
 
-11. darum daß sie Gottes Geboten ungehorsam gewesen waren und das Gesetz des Höchsten geschändet hatten,
+11. darum dass sie Gottes Geboten ungehorsam gewesen waren und das Gesetz des Höchsten geschändet hatten,
 
-12. dafür ihr Herz mit Unglück geplagt werden mußte, daß sie dalagen und ihnen niemand half;
+12. dafür ihr Herz mit Unglück geplagt werden musste, dass sie dalagen und ihnen niemand half;
 
 13. die zum HERRN riefen in ihrer Not, und er half ihnen aus ihren Ängsten
 
-14. und führte sie aus der Finsternis und Dunkel und zerriß ihre Bande:
+14. und führte sie aus der Finsternis und Dunkel und zerriss ihre Bande:
 
 15. die sollen dem HERRN danken für seine Güte und für seine Wunder, die an den Menschenkindern tut,
 
-16. daß er zerbricht eherne Türen und zerschlägt eiserne Riegel.
+16. dass er zerbricht eherne Türen und zerschlägt eiserne Riegel.
 
 17. Die Narren, so geplagt waren um ihrer Übertretung willen und um ihrer Sünden willen,
 
-18. daß ihnen ekelte vor aller Speise und sie todkrank wurden;
+18. dass ihnen ekelte vor aller Speise und sie todkrank wurden;
 
 19. die riefen zum HERRN in ihrer Not, und er half ihnen aus ihren Ängsten,
 
-20. er sandte sein Wort und machte sie gesund und errettete sie, daß sie nicht starben:
+20. er sandte sein Wort und machte sie gesund und errettete sie, dass sie nicht starben:
 
 21. die sollen dem HERRN danken für seine Güte und für seine Wunder, die er an den Menschenkindern tut,
 
@@ -3795,15 +3795,15 @@ cover: en-psalms
 
 25. wenn er sprach und einen Sturmwind erregte, der die Wellen erhob,
 
-26. und sie gen Himmel fuhren und in den Abgrund fuhren, daß ihre Seele vor Angst verzagte,
+26. und sie gen Himmel fuhren und in den Abgrund fuhren, dass ihre Seele vor Angst verzagte,
 
-27. daß sie taumelten und wankten wie ein Trunkener und wußten keinen Rat mehr;
+27. dass sie taumelten und wankten wie ein Trunkener und wussten keinen Rat mehr;
 
-28. die zum HERRN schrieen in ihrer Not, und er führte sie aus ihren Ängsten
+28. die zum HERRN schrien in ihrer Not, und er führte sie aus ihren Ängsten
 
-29. und stillte das Ungewitter, daß die Wellen sich legten
+29. und stillte das Ungewitter, dass die Wellen sich legten
 
-30. und sie froh wurden, daß es still geworden war und er sie zu Lande brachte nach ihrem Wunsch:
+30. und sie froh wurden, dass es still geworden war und er sie zu Lande brachte nach ihrem Wunsch:
 
 31. die sollen dem HERRN danken für seine Güte und für seine Wunder, die er an den Menschenkindern tut,
 
@@ -3811,15 +3811,15 @@ cover: en-psalms
 
 33. Er machte Bäche trocken und ließ Wasserquellen versiegen,
 
-34. daß ein fruchtbar Land zur Salzwüste wurde um der Bosheit willen derer, die darin wohnten.
+34. dass ein fruchtbar Land zur Salzwüste wurde um der Bosheit willen derer, die darin wohnten.
 
 35. Er machte das Trockene wiederum wasserreich und im dürren Lande Wasserquellen
 
-36. und hat die Hungrigen dahingesetzt, daß sie eine Stadt zurichten, da sie wohnen konnten,
+36. und hat die Hungrigen dahingesetzt, dass sie eine Stadt zurichten, da sie wohnen konnten,
 
 37. und Äcker besäen und Weinberge pflanzen möchten und die jährlichen Früchte gewönnen.
 
-38. Und er segnete sie, daß sie sich sehr mehrten, und gab ihnen viel Vieh.
+38. Und er segnete sie, dass sie sich sehr mehrten, und gab ihnen viel Vieh.
 
 39. Sie waren niedergedrückt und geschwächt von dem Bösen, das sie gezwungen und gedrungen hatte.
 
@@ -3843,7 +3843,7 @@ cover: en-psalms
 
 5. Erhebe dich, Gott, über den Himmel, und deine Ehre über alle Lande.
 
-6. Auf daß deine lieben Freunde erledigt werden, hilf mit deiner Rechten und erhöre mich!
+6. Auf dass deine lieben Freunde erledigt werden, hilf mit deiner Rechten und erhöre mich!
 
 7. Gott redete in seinem Heiligtum, des bin ich froh, und will Sichem teilen und das Tal Sukkoth abmessen.
 
@@ -3867,9 +3867,9 @@ cover: en-psalms
 
 3. und sie reden giftig wider mich allenthalben und streiten wider mich ohne Ursache.
 
-4. Dafür, daß ich sie liebe, sind sie wider mich; ich aber bete.
+4. Dafür, dass ich sie liebe, sind sie wider mich; ich aber bete.
 
-5. Sie beweisen mir Böses um Gutes und Haß um Liebe.
+5. Sie beweisen mir Böses um Gutes und Hass um Liebe.
 
 6. Setze Gottlose über ihn; und der Satan müsse stehen zu seiner Rechten.
 
@@ -3891,7 +3891,7 @@ cover: en-psalms
 
 15. Der HERR müsse sie nimmer aus den Augen lassen, und ihr Gedächtnis müsse ausgerottet werden auf Erden,
 
-16. darum daß er so gar keine Barmherzigkeit hatte, sondern verfolgte den Elenden und Armen und Betrübten, daß er ihn tötete.
+16. darum dass er so gar keine Barmherzigkeit hatte, sondern verfolgte den Elenden und Armen und Betrübten, dass er ihn tötete.
 
 17. Und er wollte den Fluch haben, der wird ihm auch kommen; er wollte den Segen nicht, so wird er auch ferne von ihm bleiben.
 
@@ -3907,13 +3907,13 @@ cover: en-psalms
 
 23. Ich fahre dahin wie ein Schatten, der vertrieben wird, und werde verjagt wie die Heuschrecken.
 
-24. Meine Kniee sind schwach von Fasten, und mein Fleisch ist mager und hat kein Fett.
+24. Meine Knie sind schwach von Fasten, und mein Fleisch ist mager und hat kein Fett.
 
-25. Und ich muß ihr Spott sein; wenn sie mich sehen, schütteln sie ihren Kopf.
+25. Und ich muss ihr Spott sein; wenn sie mich sehen, schütteln sie ihren Kopf.
 
 26. Stehe mir bei, HERR, mein Gott! hilf mir nach deiner Gnade,
 
-27. daß sie innewerden, daß dies sei deine Hand, daß du, HERR, solches tust.
+27. dass sie innewerden, dass dies sei deine Hand, dass du, HERR, solches tust.
 
 28. Fluchen sie, so segne du. Setzen sie sich wider mich, so sollen sie zu Schanden werden; aber dein Knecht müsse sich freuen.
 
@@ -3921,7 +3921,7 @@ cover: en-psalms
 
 30. Ich will dem HERRN sehr danken mit meinem Munde und ihn rühmen unter vielen.
 
-31. Denn er steht dem Armen zur Rechten, daß er ihm helfe von denen, die sein Leben verurteilen.
+31. Denn er steht dem Armen zur Rechten, dass er ihm helfe von denen, die sein Leben verurteilen.
 
 # Psalm 110
 
@@ -3951,13 +3951,13 @@ cover: en-psalms
 
 5. Er gibt Speise denen, die ihn fürchten; er gedenkt ewiglich an seinen Bund.
 
-6. Er läßt verkündigen seine gewaltigen Taten seinem Volk, daß er ihnen gebe das Erbe der Heiden.
+6. Er lässt verkündigen seine gewaltigen Taten seinem Volk, dass er ihnen gebe das Erbe der Heiden.
 
 7. Die Werke seiner Hände sind Wahrheit und Recht; alle seine Gebote sind rechtschaffen.
 
 8. Sie werden erhalten immer und ewiglich und geschehen treulich und redlich.
 
-9. Er sendet eine Erlösung seinem Volk; er verheizt, daß sein Bund ewiglich bleiben soll. Heilig und hehr ist sein Name.
+9. Er sendet eine Erlösung seinem Volk; er verheizt, dass sein Bund ewiglich bleiben soll. Heilig und hehr ist sein Name.
 
 10. Die Furcht des HERRN ist der Weisheit Anfang. Das ist eine feine Klugheit, wer darnach tut, des Lob bleibt ewiglich.
 
@@ -3971,7 +3971,7 @@ cover: en-psalms
 
 4. Den Frommen geht das Licht auf in der Finsternis von dem Gnädigen, Barmherzigen und Gerechten.
 
-5. Wohl dem, der barmherzig ist und gerne leidet und richtet seine Sachen aus, daß er niemand Unrecht tue!
+5. Wohl dem, der barmherzig ist und gerne leidet und richtet seine Sachen aus, dass er niemand Unrecht tue!
 
 6. Denn er wird ewiglich bleiben; des Gerechten wird nimmermehr vergessen.
 
@@ -3999,9 +3999,9 @@ cover: en-psalms
 
 7. der den Geringen aufrichtet aus dem Staube und erhöht den Armen aus dem Kot,
 
-8. daß er ihn setze neben die Fürsten, neben die Fürsten seines Volkes;
+8. dass er ihn setze neben die Fürsten, neben die Fürsten seines Volkes;
 
-9. der die Unfruchtbare im Hause wohnen macht, daß sie eine fröhliche Kindermutter wird. Halleluja!
+9. der die Unfruchtbare im Hause wohnen macht, dass sie eine fröhliche Kindermutter wird. Halleluja!
 
 # Psalm 114
 
@@ -4013,9 +4013,9 @@ cover: en-psalms
 
 4. die Berge hüpften wie die Lämmer, die Hügel wie die jungen Schafe.
 
-5. Was war dir, du Meer, daß du flohest, und du, Jordan, daß du dich zurückwandtest,
+5. Was war dir, du Meer, dass du flohest, und du, Jordan, dass du dich zurückwandtest,
 
-6. ihr Berge, daß ihr hüpftet wie die Lämmer, ihr Hügel wie die jungen Schafe?
+6. ihr Berge, dass ihr hüpftet wie die Lämmer, ihr Hügel wie die jungen Schafe?
 
 7. Vor dem HERRN bebte die Erde, vor dem Gott Jakobs,
 
@@ -4061,7 +4061,7 @@ cover: en-psalms
 
 # Psalm 116
 
-1. Das ist mir lieb, daß der HERR meine Stimme und mein Flehen hört.
+1. Das ist mir lieb, dass der HERR meine Stimme und mein Flehen hört.
 
 2. Denn er neigte sein Ohr zu mir; darum will ich mein Leben lang ihn anrufen.
 
@@ -4131,7 +4131,7 @@ cover: en-psalms
 
 12. Sie umgeben mich wie Bienen; aber sie erlöschen wie Feuer in Dornen; im Namen des HERRN will ich sie zerhauen.
 
-13. Man stößt mich, daß ich fallen soll; aber der HERR hilft mir.
+13. Man stößt mich, dass ich fallen soll; aber der HERR hilft mir.
 
 14. Der HERR ist meine Macht und mein Psalm und ist mein Heil.
 
@@ -4143,11 +4143,11 @@ cover: en-psalms
 
 18. Der HERR züchtigt mich wohl; aber er gibt mich dem Tode nicht.
 
-19. Tut mir auf die Tore der Gerechtigkeit, daß ich dahin eingehe und dem HERRN danke.
+19. Tut mir auf die Tore der Gerechtigkeit, dass ich dahin eingehe und dem HERRN danke.
 
 20. Das ist das Tor des HERRN; die Gerechten werden dahin eingehen.
 
-21. Ich danke dir, daß du mich demütigst und hilfst mir.
+21. Ich danke dir, dass du mich demütigst und hilfst mir.
 
 22. Der Stein, den die Bauleute verworfen haben, ist zum Eckstein geworden.
 
@@ -4155,7 +4155,7 @@ cover: en-psalms
 
 24. Dies ist der Tag, den der HERR macht; lasset uns freuen und fröhlich darinnen sein.
 
-25. O HERR, hilf! o HERR, laß wohl gelingen!
+25. O HERR, hilf! o HERR, lass wohl gelingen!
 
 26. Gelobt sei, der da kommt im Namen des HERRN! Wir segnen euch, die ihr vom Hause des HERRN seid.
 
@@ -4175,19 +4175,19 @@ cover: en-psalms
 
 4. Du hast geboten, fleißig zu halten deine Befehle.
 
-5. Oh daß mein Leben deine Rechte mit ganzem Ernst hielte!
+5. Oh dass mein Leben deine Rechte mit ganzem Ernst hielte!
 
 6. Wenn ich schaue allein auf deine Gebote, so werde ich nicht zu Schanden.
 
-7. Ich danke dir von Herzen, daß du mich lehrst die Rechte deiner Gerechtigkeit.
+7. Ich danke dir von Herzen, dass du mich lehrst die Rechte deiner Gerechtigkeit.
 
-8. Deine Rechte will ich halten; verlaß mich nimmermehr.
+8. Deine Rechte will ich halten; verlass mich nimmermehr.
 
 9. Wie wird ein Jüngling seinen Weg unsträflich gehen? Wenn er sich hält nach deinen Worten.
 
-10. Ich suche dich von ganzem Herzen; laß mich nicht abirren von deinen Geboten.
+10. Ich suche dich von ganzem Herzen; lass mich nicht abirren von deinen Geboten.
 
-11. Ich behalte dein Wort in meinem Herzen, auf daß ich nicht wieder dich sündige.
+11. Ich behalte dein Wort in meinem Herzen, auf dass ich nicht wieder dich sündige.
 
 12. Gelobt seist du, HERR! Lehre mich deine Rechte!
 
@@ -4199,9 +4199,9 @@ cover: en-psalms
 
 16. Ich habe Lust zu deinen Rechten und vergesse deiner Worte nicht.
 
-17. Tue wohl deinem Knecht, daß ich lebe und dein Wort halte.
+17. Tue wohl deinem Knecht, dass ich lebe und dein Wort halte.
 
-18. Öffne mir die Augen, daß ich sehe die Wunder an deinem Gesetz.
+18. Öffne mir die Augen, dass ich sehe die Wunder an deinem Gesetz.
 
 19. Ich bin ein Gast auf Erden; verbirg deine Gebote nicht vor mir.
 
@@ -4221,35 +4221,35 @@ cover: en-psalms
 
 27. Unterweise mich den Weg deiner Befehle, so will ich reden von deinen Wundern.
 
-28. Ich gräme mich, daß mir das Herz verschmachtet; stärke mich nach deinem Wort.
+28. Ich gräme mich, dass mir das Herz verschmachtet; stärke mich nach deinem Wort.
 
 29. Wende von mir den falschen Weg und gönne mir dein Gesetz.
 
 30. Ich habe den Weg der Wahrheit erwählt; deine Rechte habe ich vor mich gestellt.
 
-31. Ich hange an deinen Zeugnissen; HERR, laß mich nicht zu Schanden werden!
+31. Ich hange an deinen Zeugnissen; HERR, lass mich nicht zu Schanden werden!
 
 32. Wenn du mein Herz tröstest, so laufe ich den Weg deiner Gebote.
 
-33. Zeige mir, HERR, den Weg deiner Rechte, daß ich sie bewahre bis ans Ende.
+33. Zeige mir, HERR, den Weg deiner Rechte, dass ich sie bewahre bis ans Ende.
 
-34. Unterweise mich, daß ich bewahre dein Gesetz und halte es von ganzem Herzen.
+34. Unterweise mich, dass ich bewahre dein Gesetz und halte es von ganzem Herzen.
 
 35. Führe mich auf dem Steige deiner Gebote; denn ich habe Lust dazu.
 
 36. Neige mein Herz zu deinen Zeugnissen, und nicht zum Geiz.
 
-37. Wende meine Augen ab, daß sie nicht sehen nach unnützer Lehre; sondern erquicke mich auf deinem Wege.
+37. Wende meine Augen ab, dass sie nicht sehen nach unnützer Lehre; sondern erquicke mich auf deinem Wege.
 
-38. Laß deinen Knecht dein Gebot fest für dein Wort halten, daß ich mich nicht fürchte.
+38. Lass deinen Knecht dein Gebot fest für dein Wort halten, dass ich mich nicht fürchte.
 
 39. Wende von mir die Schmach, die ich scheue; denn deine Rechte sind lieblich.
 
 40. Siehe, ich begehre deiner Befehle; erquicke mich mit deiner Gerechtigkeit.
 
-41. HERR, laß mir deine Gnade widerfahren, deine Hilfe nach deinem Wort,
+41. HERR, lass mir deine Gnade widerfahren, deine Hilfe nach deinem Wort,
 
-42. daß ich antworten möge meinem Lästerer; denn ich verlasse mich auf dein Wort.
+42. dass ich antworten möge meinem Lästerer; denn ich verlasse mich auf dein Wort.
 
 43. Und nimm ja nicht von meinem Munde das Wort der Wahrheit; denn ich hoffe auf deine Rechte.
 
@@ -4277,9 +4277,9 @@ cover: en-psalms
 
 55. HERR, ich gedenke des Nachts an deinen Namen und halte dein Gesetz.
 
-56. Das ist mein Schatz, daß ich deine Befehle halte.
+56. Das ist mein Schatz, dass ich deine Befehle halte.
 
-57. Ich habe gesagt: “HERR, das soll mein Erbe sein, daß ich deine Worte halte.”
+57. Ich habe gesagt: “HERR, das soll mein Erbe sein, dass ich deine Worte halte.”
 
 58. Ich flehe vor deinem Angesicht von ganzem Herzen; sei mir gnädig nach deinem Wort.
 
@@ -4307,25 +4307,25 @@ cover: en-psalms
 
 70. Ihr Herz ist dick wie Schmer; ich aber habe Lust an deinem Gesetz.
 
-71. Es ist mir lieb, daß du mich gedemütigt hast, daß ich deine Rechte lerne.
+71. Es ist mir lieb, dass du mich gedemütigt hast, dass ich deine Rechte lerne.
 
 72. Das Gesetz deines Mundes ist mir lieber denn viel tausend Stück Gold und Silber.
 
-73. Deine Hand hat mich gemacht und bereitet; unterweise mich, daß ich deine Gebote lerne.
+73. Deine Hand hat mich gemacht und bereitet; unterweise mich, dass ich deine Gebote lerne.
 
 74. Die dich fürchten, sehen mich und freuen sich; denn ich hoffe auf dein Wort.
 
-75. HERR, ich weiß, daß deine Gerichte recht sind; du hast mich treulich gedemütigt.
+75. HERR, ich weiß, dass deine Gerichte recht sind; du hast mich treulich gedemütigt.
 
 76. Deine Gnade müsse mein Trost sein, wie du deinem Knecht zugesagt hast.
 
-77. Laß mir deine Barmherzigkeit widerfahren, daß ich lebe; denn ich habe Lust zu deinem Gesetz.
+77. Lass mir deine Barmherzigkeit widerfahren, dass ich lebe; denn ich habe Lust zu deinem Gesetz.
 
-78. Ach daß die Stolzen müßten zu Schanden werden, die mich mit Lügen niederdrücken! ich aber rede von deinen Befehlen.
+78. Ach dass die Stolzen müssten zu Schanden werden, die mich mit Lügen niederdrücken! ich aber rede von deinen Befehlen.
 
-79. Ach daß sich müßten zu mir halten, die dich fürchten und deine Zeugnisse kennen!
+79. Ach dass sich müssten zu mir halten, die dich fürchten und deine Zeugnisse kennen!
 
-80. Mein Herz bleibe rechtschaffen in deinen Rechten, daß ich nicht zu Schanden werde.
+80. Mein Herz bleibe rechtschaffen in deinen Rechten, dass ich nicht zu Schanden werde.
 
 81. Meine Seele verlangt nach deinem Heil; ich hoffe auf dein Wort.
 
@@ -4341,21 +4341,21 @@ cover: en-psalms
 
 87. Sie haben mich schier umgebracht auf Erden; ich aber lasse deine Befehle nicht.
 
-88. Erquicke mich durch deine Gnade, daß ich halte die Zeugnisse deines Mundes.
+88. Erquicke mich durch deine Gnade, dass ich halte die Zeugnisse deines Mundes.
 
 89. HERR, dein Wort bleibt ewiglich, soweit der Himmel ist;
 
 90. deine Wahrheit währet für und für. Du hast die Erde zugerichtet, und sie bleibt stehen.
 
-91. Es bleibt täglich nach deinem Wort; denn es muß dir alles dienen.
+91. Es bleibt täglich nach deinem Wort; denn es muss dir alles dienen.
 
 92. Wo dein Gesetz nicht mein Trost gewesen wäre, so wäre ich vergangen in meinem Elend.
 
-93. Ich will deine Befehle nimmermehr vergessen; denn du erqickest mich damit.
+93. Ich will deine Befehle nimmermehr vergessen; denn du erquickest mich damit.
 
 94. Ich bin dein, hilf mir! denn ich suche deine Befehle.
 
-95. Die Gottlosen lauern auf mich, daß sie mich umbringen; ich aber merke auf deine Zeugnisse.
+95. Die Gottlosen lauern auf mich, dass sie mich umbringen; ich aber merke auf deine Zeugnisse.
 
 96. Ich habe alles Dinges ein Ende gesehen; aber dein Gebot währet.
 
@@ -4367,7 +4367,7 @@ cover: en-psalms
 
 100. Ich bin klüger denn die Alten; denn ich halte deine Befehle.
 
-101. Ich wehre meinem Fuß alle bösen Wege, daß ich dein Wort halte.
+101. Ich wehre meinem Fuß alle bösen Wege, dass ich dein Wort halte.
 
 102. Ich weiche nicht von deinen Rechten; denn du lehrest mich.
 
@@ -4377,11 +4377,11 @@ cover: en-psalms
 
 105. Dein Wort ist meine Fußes Leuchte und ein Licht auf meinem Wege.
 
-106. Ich schwöre und will's halten, daß ich die Rechte deiner Gerechtigkeit halten will.
+106. Ich schwöre und will's halten, dass ich die Rechte deiner Gerechtigkeit halten will.
 
 107. Ich bin sehr gedemütigt; HERR, erquicke mich nach deinem Wort!
 
-108. Laß dir gefallen, HERR das willige Opfer meines Mundes und lehre mich deine Rechte.
+108. Lass dir gefallen, HERR das willige Opfer meines Mundes und lehre mich deine Rechte.
 
 109. Ich trage meine Seele immer in meinen Händen, und ich vergesse deines Gesetzes nicht.
 
@@ -4397,15 +4397,15 @@ cover: en-psalms
 
 115. Weichet von mir, ihr Boshaften! Ich will halten die Gebote meines Gottes.
 
-116. Erhalte mich durch dein Wort, daß ich lebe; und laß mich nicht zu Schanden werden über meiner Hoffnung.
+116. Erhalte mich durch dein Wort, dass ich lebe; und lass mich nicht zu Schanden werden über meiner Hoffnung.
 
-117. Stärke mich, daß ich genese, so will ich stets meine Lust haben an deinen Rechten.
+117. Stärke mich, dass ich genese, so will ich stets meine Lust haben an deinen Rechten.
 
 118. Du zertrittst alle, die von deinen Rechten abirren; denn ihre Trügerei ist eitel Lüge.
 
 119. Du wirfst alle Gottlosen auf Erden weg wie Schlacken; darum liebe ich deine Zeugnisse.
 
-120. Ich fürchte mich vor dir, daß mir die Haut schaudert, und entsetze mich vor deinen Gerichten.
+120. Ich fürchte mich vor dir, dass mir die Haut schaudert, und entsetze mich vor deinen Gerichten.
 
 121. Ich halte über Recht und Gerechtigkeit; übergib mich nicht denen, die mir wollen Gewalt tun.
 
@@ -4415,9 +4415,9 @@ cover: en-psalms
 
 124. Handle mit deinem Knecht nach deiner Gnade und lehre mich deine Rechte.
 
-125. Ich bin dein Knecht; unterweise mich, daß ich erkenne deine Zeugnisse.
+125. Ich bin dein Knecht; unterweise mich, dass ich erkenne deine Zeugnisse.
 
-126. Es ist Zeit, daß der HERR dazutue; sie haben dein Gesetz zerrissen.
+126. Es ist Zeit, dass der HERR dazutue; sie haben dein Gesetz zerrissen.
 
 127. Darum liebe ich dein Gebot über Gold und über feines Gold.
 
@@ -4431,19 +4431,19 @@ cover: en-psalms
 
 132. Wende dich zu mir und sei mir gnädig, wie du pflegst zu tun denen, die deinen Namen lieben.
 
-133. Laß meinen Gang gewiß sein in deinem Wort und laß kein Unrecht über mich herrschen.
+133. Lass meinen Gang gewiss sein in deinem Wort und lass kein Unrecht über mich herrschen.
 
 134. Erlöse mich von der Menschen Frevel, so will ich halten deine Befehle.
 
-135. Laß dein Antlitz leuchten über deinen Knecht und lehre mich deine Rechte.
+135. Lass dein Antlitz leuchten über deinen Knecht und lehre mich deine Rechte.
 
-136. Meine Augen fließen mit Wasser, daß man dein Gesetz nicht hält.
+136. Meine Augen fließen mit Wasser, dass man dein Gesetz nicht hält.
 
 137. HERR, du bist gerecht, und dein Wort ist recht.
 
 138. Du hast die Zeugnisse deiner Gerechtigkeit und die Wahrheit hart geboten.
 
-139. Ich habe mich schier zu Tode geeifert, daß meine Gegner deiner Worte vergessen.
+139. Ich habe mich schier zu Tode geeifert, dass meine Gegner deiner Worte vergessen.
 
 140. Dein Wort ist wohl geläutert, und dein Knecht hat es lieb.
 
@@ -4455,9 +4455,9 @@ cover: en-psalms
 
 144. Die Gerechtigkeit deiner Zeugnisse ist ewig; unterweise mich, so lebe ich.
 
-145. Ich rufe von ganzem Herzen; erhöre mich, HERR, daß ich dein Rechte halte.
+145. Ich rufe von ganzem Herzen; erhöre mich, HERR, dass ich dein Rechte halte.
 
-146. Ich rufe zu dir; hilf mir, daß ich deine Zeugnisse halte.
+146. Ich rufe zu dir; hilf mir, dass ich deine Zeugnisse halte.
 
 147. Ich komme in der Frühe und schreie; auf dein Wort hoffe ich.
 
@@ -4469,7 +4469,7 @@ cover: en-psalms
 
 151. HERR, du bist nahe, und deine Gebote sind eitel Wahrheit.
 
-152. Längst weiß ich, daß du deine Zeugnisse für ewig gegründet hast.
+152. Längst weiß ich, dass du deine Zeugnisse für ewig gegründet hast.
 
 153. Siehe mein Elend und errette mich; hilf mir aus, denn ich vergesse deines Gesetzes nicht.
 
@@ -4481,7 +4481,7 @@ cover: en-psalms
 
 157. Meiner Verfolger und Widersacher sind viele; ich weiche aber nicht von deinen Zeugnissen.
 
-158. Ich sehe die Verächter, und es tut mir wehe, daß sie dein Wort nicht halten.
+158. Ich sehe die Verächter, und es tut mir wehe, dass sie dein Wort nicht halten.
 
 159. Siehe, ich liebe deine Befehle; HERR, erquicke mich nach deiner Gnade.
 
@@ -4503,19 +4503,19 @@ cover: en-psalms
 
 168. Ich halte deine Befehle und deine Zeugnisse; denn alle meine Wege sind vor dir.
 
-169. HERR, laß meine Klage vor dich kommen; unterweise mich nach deinem Wort.
+169. HERR, lass meine Klage vor dich kommen; unterweise mich nach deinem Wort.
 
-170. Laß mein Flehen vor dich kommen; errette mich nach deinem Wort.
+170. Lass mein Flehen vor dich kommen; errette mich nach deinem Wort.
 
 171. Meine Lippen sollen loben, wenn du mich deine Rechte lehrest.
 
 172. Meine Zunge soll ihr Gespräch haben von deinem Wort; denn alle deine Gebote sind recht.
 
-173. Laß mir deine Hand beistehen; denn ich habe erwählt deine Befehle.
+173. Lass mir deine Hand beistehen; denn ich habe erwählt deine Befehle.
 
 174. HERR, mich verlangt nach deinem Heil, und ich habe Lust an deinem Gesetz.
 
-175. Laß meine Seele leben, daß sie dich lobe, und deine Rechte mir helfen.
+175. Lass meine Seele leben, dass sie dich lobe, und deine Rechte mir helfen.
 
 176. Ich bin ein verirrtes und verlorenes Schaf. Suche deinen Knecht; denn ich vergesse deiner Gebote nicht.
 
@@ -4527,9 +4527,9 @@ cover: en-psalms
 
 3. Was kann mir die falsche Zunge tun, was kann sie ausrichten?
 
-4. Sie ist wie scharfe Pfeile eines Starken, wie Feuer in Wachholdern.
+4. Sie ist wie scharfe Pfeile eines Starken, wie Feuer in Wacholdern.
 
-5. Wehe mir, daß ich ein Fremdling bin unter Mesech; ich muß wohnen unter den Hütten Kedars.
+5. Wehe mir, dass ich ein Fremdling bin unter Mesech; ich muss wohnen unter den Hütten Kedars.
 
 6. Es wird meiner Seele lang, zu wohnen bei denen, die den Frieden hassen.
 
@@ -4547,7 +4547,7 @@ cover: en-psalms
 
 5. Der HERR behütet dich; der HERR ist dein Schatten über deiner rechten Hand,
 
-6. daß dich des Tages die Sonne nicht steche noch der Mond des Nachts.
+6. dass dich des Tages die Sonne nicht steche noch der Mond des Nachts.
 
 7. Der HERR behüte dich vor allem Übel, er behüte deine Seele;
 
@@ -4555,11 +4555,11 @@ cover: en-psalms
 
 # Psalm 122
 
-1. Ich freute mich über die, so mir sagten: Laßt uns ins Haus des HERRN gehen!
+1. Ich freute mich über die, so mir sagten: Lasst uns ins Haus des HERRN gehen!
 
 2. Unsre Füße stehen in deinen Toren, Jerusalem.
 
-3. Jerusalem ist gebaut, daß es eine Stadt sei, da man zusammenkommen soll,
+3. Jerusalem ist gebaut, dass es eine Stadt sei, da man zusammenkommen soll,
 
 4. da die Stämme hinaufgehen, die Stämme des HERRN, wie geboten ist dem Volk Israel, zu danken dem Namen des Herrn.
 
@@ -4595,7 +4595,7 @@ cover: en-psalms
 
 5. es gingen Wasser allzu hoch über unsre Seele.
 
-6. Gelobet sei der HERR, daß er uns nicht gibt zum Raub in ihre Zähne!
+6. Gelobet sei der HERR, dass er uns nicht gibt zum Raub in ihre Zähne!
 
 7. Unsre Seele ist entronnen wie ein Vogel dem Stricke des Voglers; der Strick ist zerrissen, wir sind los.
 
@@ -4607,7 +4607,7 @@ cover: en-psalms
 
 2. Um Jerusalem her sind Berge, und der HERR ist um sein Volk her von nun an bis in Ewigkeit.
 
-3. Denn der Gottlosen Zepter wird nicht bleiben über dem Häuflein der Gerechten, auf daß die Gerechten ihre Hand nicht ausstrecken zur Ungerechtigkeit.
+3. Denn der Gottlosen Zepter wird nicht bleiben über dem Häuflein der Gerechten, auf dass die Gerechten ihre Hand nicht ausstrecken zur Ungerechtigkeit.
 
 4. HERR, tue wohl den guten und frommen Herzen!
 
@@ -4631,7 +4631,7 @@ cover: en-psalms
 
 1. Wo der HERR nicht das Haus baut, so arbeiten umsonst, die daran bauen. Wo der HERR nicht die Stadt behütet, so wacht der Wächter umsonst.
 
-2. Es ist umsonst, daß ihr früh aufstehet und hernach lange sitzet und esset euer Brot mit Sorgen; denn seinen Freunden gibt er's schlafend.
+2. Es ist umsonst, dass ihr früh aufstehet und hernach lange sitzet und esset euer Brot mit Sorgen; denn seinen Freunden gibt er's schlafend.
 
 3. Siehe, Kinder sind eine Gabe des HERRN, und Leibesfrucht ist ein Geschenk.
 
@@ -4649,7 +4649,7 @@ cover: en-psalms
 
 4. Siehe, also wird gesegnet der Mann, der den HERRN fürchtet.
 
-5. Der HERR wird dich segnen aus Zion, daß du sehest das Glück Jerusalems dein Leben lang
+5. Der HERR wird dich segnen aus Zion, dass du sehest das Glück Jerusalems dein Leben lang
 
 6. und sehest deiner Kinder Kinder. Friede über Israel!
 
@@ -4663,9 +4663,9 @@ cover: en-psalms
 
 4. Der HERR, der gerecht ist, hat der Gottlosen Seile abgehauen.
 
-5. Ach daß müßten zu Schanden werden und zurückkehren alle, die Zion gram sind!
+5. Ach dass müssten zu Schanden werden und zurückkehren alle, die Zion gram sind!
 
-6. Ach daß sie müßten sein wie das Gras auf den Dächern, welches verdorrt, ehe man es ausrauft,
+6. Ach dass sie müssten sein wie das Gras auf den Dächern, welches verdorrt, ehe man es ausrauft,
 
 7. von welchem der Schnitter seine Hand nicht füllt noch der Garbenbinder seinen Arm
 
@@ -4675,11 +4675,11 @@ cover: en-psalms
 
 1. Aus der Tiefe rufe ich, HERR, zu dir.
 
-2. Herr, höre auf meine Stimme, laß deine Ohren merken auf die Stimme meines Flehens!
+2. Herr, höre auf meine Stimme, lass deine Ohren merken auf die Stimme meines Flehens!
 
 3. So du willst, HERR, Sünden zurechnen, Herr, wer wird bestehen?
 
-4. Denn bei dir ist die Vergebung, daß man dich fürchte.
+4. Denn bei dir ist die Vergebung, dass man dich fürchte.
 
 5. Ich harre des HERRN; meine Seele harret, und ich hoffe auf sein Wort.
 
@@ -4715,7 +4715,7 @@ cover: en-psalms
 
 8. HERR, mache dich auf zu deiner Ruhe, du und die Lade deiner Macht!
 
-9. Deine Priester laß sich kleiden mit Gerechtigkeit und deine Heiligen sich freuen.
+9. Deine Priester lass sich kleiden mit Gerechtigkeit und deine Heiligen sich freuen.
 
 10. Wende nicht weg das Antlitz deines Gesalbten um deines Knechtes David willen.
 
@@ -4737,7 +4737,7 @@ cover: en-psalms
 
 # Psalm 133
 
-1. Siehe, wie fein und lieblich ist's, daß Brüder einträchtig beieinander wohnen!
+1. Siehe, wie fein und lieblich ist's, dass Brüder einträchtig beieinander wohnen!
 
 2. wie der köstliche Balsam ist, der von Aaron Haupt herabfließt in seinen ganzen Bart, der herabfließt in sein Kleid,
 
@@ -4761,11 +4761,11 @@ cover: en-psalms
 
 4. Denn der HERR hat sich Jakob erwählt, Israel zu seinem Eigentum.
 
-5. Denn ich weiß, daß der HERR groß ist und unser HERR vor allen Göttern.
+5. Denn ich weiß, dass der HERR groß ist und unser HERR vor allen Göttern.
 
 6. Alles, was er will, das tut er, im Himmel und auf Erden, im Meer und in allen Tiefen;
 
-7. der die Wolken läßt aufsteigen vom Ende der Erde, der die Blitze samt dem Regen macht, der den Wind aus seinen Vorratskammern kommen läßt;
+7. der die Wolken lässt aufsteigen vom Ende der Erde, der die Blitze samt dem Regen macht, der den Wind aus seinen Vorratskammern kommen lässt;
 
 8. der die Erstgeburten schlug in Ägypten, beider, der Menschen und des Viehes,
 
@@ -4877,9 +4877,9 @@ cover: en-psalms
 
 3. Wenn ich dich anrufe, so erhörst du mich und gibst meiner Seele große Kraft.
 
-4. Es danken dir, HERR, alle Könige auf Erden, daß sie hören das Wort deines Mundes,
+4. Es danken dir, HERR, alle Könige auf Erden, dass sie hören das Wort deines Mundes,
 
-5. und singen auf den Wegen des HERRN, daß die Ehre des HERRN groß sei.
+5. und singen auf den Wegen des HERRN, dass die Ehre des HERRN groß sei.
 
 6. Denn der HERR ist hoch und sieht auf das Niedrige und kennt die Stolzen von ferne.
 
@@ -4909,13 +4909,13 @@ cover: en-psalms
 
 10. so würde mich doch deine Hand daselbst führen und deine Rechte mich halten.
 
-11. Spräche ich: Finsternis möge mich decken! so muß die Nacht auch Licht um mich sein.
+11. Spräche ich: Finsternis möge mich decken! so muss die Nacht auch Licht um mich sein.
 
 12. Denn auch Finsternis ist nicht finster bei dir, und die Nacht leuchtet wie der Tag, Finsternis ist wie das Licht.
 
 13. Denn du hast meine Nieren bereitet und hast mich gebildet im Mutterleib.
 
-14. Ich danke dir dafür, daß ich wunderbar gemacht bin; wunderbar sind deine Werke, und das erkennt meine Seele wohl.
+14. Ich danke dir dafür, dass ich wunderbar gemacht bin; wunderbar sind deine Werke, und das erkennt meine Seele wohl.
 
 15. Es war dir mein Gebein nicht verhohlen, da ich im Verborgenen gemacht ward, da ich gebildet ward unten in der Erde.
 
@@ -4925,11 +4925,11 @@ cover: en-psalms
 
 18. Sollte ich sie zählen, so würde ihrer mehr sein denn des Sandes. Wenn ich aufwache, bin ich noch bei dir.
 
-19. Ach Gott, daß du tötetest die Gottlosen, und die Blutgierigen von mir weichen müßten!
+19. Ach Gott, dass du tötetest die Gottlosen, und die Blutgierigen von mir weichen müssten!
 
 20. Denn sie reden von dir lästerlich, und deine Feinde erheben sich ohne Ursache.
 
-21. Ich hasse ja, HERR, die dich hassen, und es verdrießt mich an ihnen, daß sie sich wider dich setzen.
+21. Ich hasse ja, HERR, die dich hassen, und es verdrießt mich an ihnen, dass sie sich wider dich setzen.
 
 22. Ich hasse sie im rechten Ernst; sie sind mir zu Feinden geworden.
 
@@ -4953,15 +4953,15 @@ cover: en-psalms
 
 7. HERR Herr, meine starke Hilfe, du beschirmst mein Haupt zur Zeit des Streites.
 
-8. HERR, laß dem Gottlosen seine Begierde nicht; stärke seinen Mutwillen nicht: sie möchten sich des überheben. (Sela.)
+8. HERR, lass dem Gottlosen seine Begierde nicht; stärke seinen Mutwillen nicht: sie möchten sich des überheben. (Sela.)
 
 9. Das Unglück, davon meine Feinde ratschlagen, müsse auf ihren Kopf fallen.
 
-10. Er wird Strahlen über sie schütten; er wird sie mit Feuer tief in die Erde schlagen, daß sie nicht mehr aufstehen.
+10. Er wird Strahlen über sie schütten; er wird sie mit Feuer tief in die Erde schlagen, dass sie nicht mehr aufstehen.
 
 11. Ein böses Maul wird kein Glück haben auf Erden; ein frevler, böser Mensch wird verjagt und gestürzt werden.
 
-12. Denn ich weiß, daß der HERR wird des Elenden Sache und der Armen Recht ausführen.
+12. Denn ich weiß, dass der HERR wird des Elenden Sache und der Armen Recht ausführen.
 
 13. Auch werden die Gerechten deinem Namen danken, und die Frommen werden vor deinem Angesicht bleiben.
 
@@ -4973,11 +4973,11 @@ cover: en-psalms
 
 3. HERR, behüte meinen Mund und bewahre meine Lippen.
 
-4. Neige mein Herz nicht auf etwas Böses, ein gottloses Wesen zu führen mit den Übeltätern, daß ich nicht esse von dem, was ihnen geliebt.
+4. Neige mein Herz nicht auf etwas Böses, ein gottloses Wesen zu führen mit den Übeltätern, dass ich nicht esse von dem, was ihnen geliebt.
 
-5. Der Gerechte schlage mich freundlich und strafe mich; das wird mir so wohl tun wie Balsam auf meinem Haupt; denn ich bete stets, daß sie mir nicht Schaden tun.
+5. Der Gerechte schlage mich freundlich und strafe mich; das wird mir so wohl tun wie Balsam auf meinem Haupt; denn ich bete stets, dass sie mir nicht Schaden tun.
 
-6. Ihre Führer müssen gestürzt werden über einen Fels; so wird man dann meine Rede hören, daß sie lieblich sei.
+6. Ihre Führer müssen gestürzt werden über einen Fels; so wird man dann meine Rede hören, dass sie lieblich sei.
 
 7. Unsere Gebeine sind zerstreut bis zur Hölle, wie wenn einer das Land pflügt und zerwühlt.
 
@@ -5001,7 +5001,7 @@ cover: en-psalms
 
 6. Merke auf meine Klage, denn ich werde sehr geplagt; errette mich von meinen Verfolgern, denn sie sind mir zu mächtig.
 
-7. Führe meine Seele aus dem Kerker, daß ich danke deinem Namen. Die Gerechten werden sich zu mir sammeln, wenn du mir wohltust.
+7. Führe meine Seele aus dem Kerker, dass ich danke deinem Namen. Die Gerechten werden sich zu mir sammeln, wenn du mir wohltust.
 
 # Psalm 143
 
@@ -5017,9 +5017,9 @@ cover: en-psalms
 
 6. Ich breite meine Hände aus zu dir; meine Seele dürstet nach dir wie ein dürres Land. (Sela.)
 
-7. HERR, erhöre mich bald, mein Geist vergeht; verbirg dein Antlitz nicht von mir, daß ich nicht gleich werde denen, die in die Grube fahren.
+7. HERR, erhöre mich bald, mein Geist vergeht; verbirg dein Antlitz nicht von mir, dass ich nicht gleich werde denen, die in die Grube fahren.
 
-8. Laß mich frühe hören deine Gnade; denn ich hoffe auf dich. Tue mir kund den Weg, darauf ich gehen soll; denn mich verlangt nach dir.
+8. Lass mich frühe hören deine Gnade; denn ich hoffe auf dich. Tue mir kund den Weg, darauf ich gehen soll; denn mich verlangt nach dir.
 
 9. Errette mich, mein Gott, von meinen Feinden; zu dir habe ich Zuflucht.
 
@@ -5035,13 +5035,13 @@ cover: en-psalms
 
 2. meine Güte und meine Burg, mein Schutz und mein Erretter, mein Schild, auf den ich traue, der mein Volk unter mich zwingt.
 
-3. HERR, was ist der Mensch, daß du dich sein annimmst, und des Menschen Kind, daß du ihn so achtest?
+3. HERR, was ist der Mensch, dass du dich sein annimmst, und des Menschen Kind, dass du ihn so achtest?
 
 4. Ist doch der Mensch gleich wie nichts; seine Zeit fährt dahin wie ein Schatten.
 
-5. HERR, neige deine Himmel und fahre herab; rühre die Berge an, daß sie rauchen;
+5. HERR, neige deine Himmel und fahre herab; rühre die Berge an, dass sie rauchen;
 
-6. laß blitzen und zerstreue sie; schieße deine Strahlen und schrecke sie;
+6. lass blitzen und zerstreue sie; schieße deine Strahlen und schrecke sie;
 
 7. strecke deine Hand aus von der Höhe und erlöse mich und errette mich von großen Wassern, von der Hand der Kinder der Fremde,
 
@@ -5053,11 +5053,11 @@ cover: en-psalms
 
 11. Erlöse mich auch und errette mich von der Hand der Kinder der Fremde, deren Mund redet unnütz, und ihre Werke sind falsch,
 
-12. daß unsere Söhne aufwachsen in ihrer Jugend wie die Pflanzen, und unsere Töchter seien wie die ausgehauenen Erker, womit man Paläste ziert;
+12. dass unsere Söhne aufwachsen in ihrer Jugend wie die Pflanzen, und unsere Töchter seien wie die ausgehauenen Erker, womit man Paläste ziert;
 
-13. daß unsere Kammern voll seien und herausgeben können einen Vorrat nach dem andern; daß unsere Schafe tragen tausend und zehntausend auf unsern Triften;
+13. dass unsere Kammern voll seien und herausgeben können einen Vorrat nach dem andern; dass unsere Schafe tragen tausend und zehntausend auf unsern Triften;
 
-14. daß unsere Ochsen viel erarbeiten; daß kein Schade, kein Verlust noch Klage auf unsern Gassen sei.
+14. dass unsere Ochsen viel erarbeiten; dass kein Schade, kein Verlust noch Klage auf unsern Gassen sei.
 
 15. Wohl dem Volk, dem es also geht! Wohl dem Volk, des Gott der HERR ist!
 
@@ -5073,9 +5073,9 @@ cover: en-psalms
 
 5. Ich will reden von deiner herrlichen, schönen Pracht und von deinen Wundern,
 
-6. daß man soll sagen von deinen herrlichen Taten und daß man erzähle deine Herrlichkeit;
+6. dass man soll sagen von deinen herrlichen Taten und dass man erzähle deine Herrlichkeit;
 
-7. daß man preise deine große Güte und deine Gerechtigkeit rühme.
+7. dass man preise deine große Güte und deine Gerechtigkeit rühme.
 
 8. Gnädig und barmherzig ist der HERR, geduldig und von großer Güte.
 
@@ -5085,7 +5085,7 @@ cover: en-psalms
 
 11. und die Ehre deines Königreiches rühmen und von deiner Gewalt reden,
 
-12. daß den Menschenkindern deine Gewalt kund werde und die herrliche Pracht deines Königreichs.
+12. dass den Menschenkindern deine Gewalt kund werde und die herrliche Pracht deines Königreichs.
 
 13. Dein Reich ist ein ewiges Reich, und deine Herrschaft währet für und für.
 
@@ -5111,9 +5111,9 @@ cover: en-psalms
 
 2. Ich will den HERRN loben, solange ich lebe, und meinem Gott lobsingen, solange ich hier bin.
 
-3. Verlaßt euch nicht auf Fürsten; sie sind Menschen, die können ja nicht helfen.
+3. Verlasst euch nicht auf Fürsten; sie sind Menschen, die können ja nicht helfen.
 
-4. Denn des Menschen Geist muß davon, und er muß wieder zu Erde werden; alsdann sind verloren alle seine Anschläge.
+4. Denn des Menschen Geist muss davon, und er muss wieder zu Erde werden; alsdann sind verloren alle seine Anschläge.
 
 5. Wohl dem, des Hilfe der Gott Jakobs ist; des Hoffnung auf den HERRN, seinem Gott, steht;
 
@@ -5143,7 +5143,7 @@ cover: en-psalms
 
 7. Singet umeinander dem HERRN mit Dank und lobet unsern Gott mit Harfen,
 
-8. der den Himmel mit Wolken verdeckt und gibt Regen auf Erden; der Gras auf Bergen wachsen läßt;
+8. der den Himmel mit Wolken verdeckt und gibt Regen auf Erden; der Gras auf Bergen wachsen lässt;
 
 9. der dem Vieh sein Futter gibt, den jungen Raben, die ihn anrufen.
 
@@ -5163,11 +5163,11 @@ cover: en-psalms
 
 17. Er wirft seine Schloßen wie Bissen; wer kann bleiben vor seinem Frost?
 
-18. Er spricht, so zerschmilzt es; er läßt seinen Wind wehen, so taut es auf.
+18. Er spricht, so zerschmilzt es; er lässt seinen Wind wehen, so taut es auf.
 
 19. Er zeigt Jakob sein Wort, Israel seine Sitten und Rechte.
 
-20. So tut er keinen Heiden, noch läßt er sie wissen seine Rechte. Halleluja!
+20. So tut er keinen Heiden, noch lässt er sie wissen seine Rechte. Halleluja!
 
 # Psalm 148
 
@@ -5181,11 +5181,11 @@ cover: en-psalms
 
 5. Die sollen loben den Namen des HERRN; denn er gebot, da wurden sie geschaffen.
 
-6. Er hält sie immer und ewiglich; er ordnet sie, daß sie nicht anders gehen dürfen.
+6. Er hält sie immer und ewiglich; er ordnet sie, dass sie nicht anders gehen dürfen.
 
 7. Lobet den HERRN auf Erden, ihr Walfische und alle Tiefen;
 
-8. Feuer, Hagel, Schnee und Dampf, Strumwinde, die sein Wort ausrichten;
+8. Feuer, Hagel, Schnee und Dampf, Sturmwinde, die sein Wort ausrichten;
 
 9. Berge und alle Hügel, fruchtbare Bäume und alle Zedern;
 
@@ -5213,11 +5213,11 @@ cover: en-psalms
 
 6. Ihr Mund soll Gott erheben, und sie sollen scharfe Schwerter in ihren Händen haben,
 
-7. daß sie Rache üben unter den Heiden, Strafe unter den Völkern;
+7. dass sie Rache üben unter den Heiden, Strafe unter den Völkern;
 
 8. ihre Könige zu binden mit Ketten und ihre Edlen mit eisernen Fesseln;
 
-9. daß sie ihnen tun das Recht, davon geschrieben ist. Solche Ehre werden alle seine Heiligen haben. Halleluja!
+9. dass sie ihnen tun das Recht, davon geschrieben ist. Solche Ehre werden alle seine Heiligen haben. Halleluja!
 
 # Psalm 150
 

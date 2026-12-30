@@ -5,7 +5,7 @@ language: de
 author: Friedrich Schiller
 collection: poetry
 source: https://de.wikisource.org/wiki/Würde_der_Frauen
-credits: Friedrich Schiller (1759–1805), 1795. Schreibweise der Wikisource-Vorlage. Gemeinfrei.
+credits: Friedrich Schiller (1759–1805), 1795. Rechtschreibung modernisiert. Gemeinfrei.
 cover: de-goethe-gedichte
 order: 16
 ---
@@ -54,25 +54,25 @@ Und in der Dichtung unendlichem Kreis.
 Seines Willens Herrschersiegel
 Drückt der Mann auf die Natur,
 In der Welt verfälschtem Spiegel
-Sieht er Seinen Schatten nur,
+Sieht er seinen Schatten nur,
 Offen liegen ihm die Schätze
 Der Vernunft, der Phantasie,
 Nur das Bild auf seinem Netze,
 Nur das Nahe kennt er nie.
 
-Aber die Bilder, die ungewiß wanken
+Aber die Bilder, die ungewiss wanken
 Dort auf der Flut der bewegten Gedanken,
 In des Mannes verdüstertem Blick,
 Klar und getreu in dem sanfteren Weibe
-Zeigt sie der Seele krystallene Scheibe
+Zeigt sie der Seele kristallene Scheibe
 Wirft sie der ruhige Spiegel zurück.
 
 Immer widerstrebend, immer
 Schaffend, kennt des Mannes Herz
 Des Empfangens Wonne nimmer,
-Nicht den süßgetheilten Schmerz,
+Nicht den süßgeteilten Schmerz,
 Kennet nicht den Tausch der Seelen,
-Nicht der Thränen sanfte Lust,
+Nicht der Tränen sanfte Lust,
 Selbst des Lebens Kämpfe stählen
 Fester seine feste Brust.
 
@@ -81,11 +81,11 @@ Schnell die Äolische Harfe erzittert,
 Also die fühlende Seele der Frau.
 Zärtlich geängstigt vom Bilde der Qualen,
 Wallet der liebende Busen, es strahlen
-Perlend die Augen von himmlischen Thau
+Perlend die Augen von himmlischem Tau
 
-In der Männer Heerschgebiete
+In der Männer Herrschgebiete
 Gilt der Stärke stürmisch Recht,
-Mit dem Schwerdt beweist der Scythe,
+Mit dem Schwert beweist der Skythe,
 Und der Perser wird zum Knecht.
 Es befehden sich im Grimme
 Die Begierden - wild und roh!
@@ -113,10 +113,10 @@ Wandelt die Frau zu dem göttlichen Ziele,
 Das sie still, doch gewisser erringt,
 Strebt, auf der Schönheit geflügeltem Wagen
 Zu den Sternen die Menschheit zu tragen,
-Die der Mann nur ertödtend bezwingt.
+Die der Mann nur ertötend bezwingt.
 
 Auf des Mannes Stirne thronet
-Hoch als Königinn die Pflicht,
+Hoch als Königin die Pflicht,
 Doch die Herrschende verschonet
 Grausam das Beherrschte nicht.
 Des Gedankens Sieg entehret
@@ -126,17 +126,17 @@ Für des Sieges Ewigkeit.
 
 Aber für Ewigkeiten entschieden
 Ist in dem Weibe der Leidenschaft Frieden;
-Der Nothwendigkeit heilige Macht
-Hütet der Züchtigkeit köstliche Blüthe,
+Der Notwendigkeit heilige Macht
+Hütet der Züchtigkeit köstliche Blüte,
 Hütet im Busen des Weibes die Güte,
 Die der Wille nur treulos bewacht
 
-Aus der Unschuld Schooß gerissen
+Aus der Unschuld Schoß gerissen
 Klimmt zum Ideal der Mann
 Durch ein ewig streitend Wissen,
 Wo sein Herz nicht ruhen kann,
 Schwankt mit ungewissem Schritte,
-Zwischen Glück und Recht getheilt,
+Zwischen Glück und Recht geteilt,
 Und verliert die schöne Mitte,
 Wo die Menschheit fröhlich weilt.
 

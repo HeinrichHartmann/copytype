@@ -19,5 +19,5 @@ Es fällt kein Strahl in deines Herzens Nacht.
 
 Das weiß ich längst. Ich sah dich ja im Traum,
 Und sah die Nacht in deines Herzens Raum,
-Und sah die Schlang, die dir am Herzen frißt, -
+Und sah die Schlang, die dir am Herzen frisst, -
 Ich sah, mein Lieb, wie sehr du elend bist.

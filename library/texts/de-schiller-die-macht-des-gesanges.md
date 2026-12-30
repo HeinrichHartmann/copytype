@@ -5,7 +5,7 @@ language: de
 author: Friedrich Schiller
 collection: poetry
 source: https://de.wikisource.org/wiki/Die_Macht_des_Gesanges
-credits: Friedrich Schiller (1759–1805), 1795. Schreibweise der Wikisource-Vorlage. Gemeinfrei.
+credits: Friedrich Schiller (1759–1805), 1795. Rechtschreibung modernisiert. Gemeinfrei.
 cover: de-goethe-gedichte
 order: 18
 ---
@@ -29,14 +29,14 @@ Wer kann des Sängers Zauber lösen,
 Wer seinen Tönen widerstehn?
 Wie mit dem Stab des Götterboten
 Beherrscht er das bewegte Herz,
-Er taucht es in das Reich der Todten,
+Er taucht es in das Reich der Toten,
 Er hebt es staunend himmelwärts,
 Und wiegt es zwischen Ernst und Spiele
 Auf schwanker Leiter der Gefühle.
 
 Wie wenn auf einmal in die Kreise
 Der Freude, mit Gigantenschritt,
-Geheimnißvoll nach Geisterweise
+Geheimnisvoll nach Geisterweise
 Ein ungeheures Schicksal tritt.
 Da beugt sich jede Erdengröße
 Dem Fremdling aus der andern Welt,
@@ -45,20 +45,20 @@ Verstummt, und jede Larve fällt,
 Und vor der Wahrheit mächt'gem Siege
 Verschwindet jedes Werk der Lüge.
 
-So raft von jeder eiteln Bürde,
+So rafft von jeder eiteln Bürde,
 Wenn des Gesanges Ruf erschallt,
 Der Mensch sich auf zur Geisterwürde,
 Und tritt in heilige Gewalt;
 Den hohen Göttern ist er eigen,
-Ihm darf nichts irrdisches sich nahn,
-Und jede andre Macht muß schweigen.
-Und kein Verhängniß fällt ihn an,
+Ihm darf nichts irdisches sich nahn,
+Und jede andre Macht muss schweigen.
+Und kein Verhängnis fällt ihn an,
 Es schwinden jedes Kummers Falten,
-So lang des Liedes Zauber walten.
+Solang des Liedes Zauber walten.
 
-Und wie nach hofnungslosem Sehnen,
+Und wie nach hoffnungslosem Sehnen,
 Nach langer Trennung bitterm Schmerz,
-Ein Kind mit heißen Reuethränen
+Ein Kind mit heißen Reuetränen
 Sich stürzt an seiner Mutter Herz,
 So führt zu seiner Jugend Hütten,
 Zu seiner Unschuld reinem Glück,

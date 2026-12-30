@@ -5,7 +5,7 @@ language: de
 author: Friedrich Schiller
 collection: poetry
 source: https://de.wikisource.org/wiki/Der_Taucher
-credits: Friedrich Schiller (1759–1805), 1797. Schreibweise der Wikisource-Vorlage. Gemeinfrei.
+credits: Friedrich Schiller (1759–1805), 1797. Rechtschreibung modernisiert. Gemeinfrei.
 cover: de-goethe-gedichte
 order: 5
 ---
@@ -30,7 +30,7 @@ Und die Ritter, die Knappen um ihn her,
 Vernehmens und schweigen still,
 Sehen hinab in das wilde Meer,
 Und keiner den Becher gewinnen will.
-Und der König zum drittenmal wieder fraget:
+Und der König zum dritten Mal wieder fraget:
 Ist keiner, der sich hinunter waget?
 
 Doch alles noch stumm bleibt wie zuvor,
@@ -45,27 +45,27 @@ Und blickt in den Schlund hinab,
 Die Wasser, die sie hinunter schlang,
 Die Charybde jetzt brüllend wiedergab,
 Und wie mit des fernen Donners Getose
-Entstürzen sie schäumend dem finstern Schoose.
+Entstürzen sie schäumend dem finstern Schoße.
 
 Und es wallet und siedet und brauset und zischt,
 Wie wenn Wasser mit Feuer sich mengt,
-Bis zum Himmel sprützet der dampfende Gischt,
+Bis zum Himmel spritzet der dampfende Gischt,
 Und Flut auf Flut sich ohn Ende drängt,
 Und will sich nimmer erschöpfen und leeren,
-Als wollte das Meer noch ein Meer gebähren.
+Als wollte das Meer noch ein Meer gebären.
 
 Doch endlich, da legt sich die wilde Gewalt,
 Und schwarz aus dem weißen Schaum
 Klafft hinunter ein gähnender Spalt,
-Grundlos als giengs in den Höllenraum,
-Und reissend sieht man die brandenden Wogen
+Grundlos als gings in den Höllenraum,
+Und reißend sieht man die brandenden Wogen
 Hinab in den strudelnden Trichter gezogen.
 
 Jetzt schnell, eh die Brandung zurückekehrt,
 Der Jüngling sich Gott befiehlt,
-Und - ein Schrey des Entsetzens wird rings gehört,
+Und - ein Schrei des Entsetzens wird rings gehört,
 Und schon hat ihn der Wirbel hinweggespült,
-Und geheimnißvoll über dem kühnen Schwimmer
+Und geheimnisvoll über dem kühnen Schwimmer
 Schließt sich der Rachen, er zeigt sich nimmer.
 
 Und stille wirds über dem Wasserschlund,
@@ -77,13 +77,13 @@ Und es harrt noch mit bangem, mit schrecklichem Weilen.
 
 Und wärfst du die Krone selber hinein,
 Und sprächst: wer mir bringet die Kron',
-Er soll sie tragen und König seyn,
-Mich gelüstete nicht nach dem theuren Lohn,
+Er soll sie tragen und König sein,
+Mich gelüstete nicht nach dem teuren Lohn,
 Was die heulende Tiefe da unten verhehle,
 Das erzählt keine lebende glückliche Seele.
 
-Wohl manches Fahrzeug, vom Strudel gefaßt,
-Schoß gäh in die Tiefe hinab,
+Wohl manches Fahrzeug, vom Strudel gefasst,
+Schoss jäh in die Tiefe hinab,
 Doch zerschmettert nur rangen sich Kiel und Mast,
 Hervor aus dem alles verschlingenden Grab.
 Und heller und heller wie Sturmes Sausen
@@ -91,55 +91,55 @@ Hört mans näher und immer näher brausen.
 
 Und es wallet und siedet und brauset und zischt,
 Wie wenn Wasser mit Feuer sich mengt,
-Bis zum Himmel sprützet der dampfende Gischt,
+Bis zum Himmel spritzet der dampfende Gischt,
 Und Well' auf Well' sich ohn Ende drängt,
 Und wie mit des fernen Donners Getose
-Entstürzt es brüllend dem finstern Schoose.
+Entstürzt es brüllend dem finstern Schoße.
 
-Und sieh! aus dem finster flutenden Schooß
+Und sieh! aus dem finster flutenden Schoß
 Da hebet sichs schwanenweiß,
 Und ein Arm und ein glänzender Nacken wird bloß
 Und es rudert mit Kraft und mit emsigem Fleiß,
 Und er ists, und hoch in seiner Linken
 Schwingt er den Becher mit freudigem Winken.
 
-Und athmete lang und athmete tief,
+Und atmete lang und atmete tief,
 Und begrüßte das himmlische Licht.
 Mit Frohlocken es einer dem andern rief,
 Er lebt! Er ist da! Es behielt ihn nicht.
 Aus dem Grab, aus der strudelnden Wasserhöhle
 Hat der Brave gerettet die lebende Seele.
 
-Und er kommt, es umringt ihn die jubelnde Schaar,
+Und er kommt, es umringt ihn die jubelnde Schar,
 Zu des Königs Füßen er sinkt,
-Den Becher reicht er ihm knieend dar,
+Den Becher reicht er ihm kniend dar,
 Und der König der lieblichen Tochter winkt,
 Die füllt ihn mit funkelndem Wein bis zum Rande,
 Und der Jüngling sich also zum König wandte:
 
 Lang lebe der König! Es freue sich,
-Wer da athmet im rosigten Licht.
+Wer da atmet im rosigten Licht.
 Da unten aber ists fürchterlich,
 Und der Mensch versuche die Götter nicht,
 Und begehre nimmer und nimmer zu schauen
 Was sie gnädig bedecken mit Nacht und Grauen.
 
-Es riß mich hinunter Blitzesschnell,
+Es riss mich hinunter blitzesschnell,
 Da stürzt' mir aus felsigtem Schacht,
-Wildflutend entgegen ein reissender Quell,
-Mich pakte des Doppelstroms wüthende Macht,
+Wildflutend entgegen ein reißender Quell,
+Mich packte des Doppelstroms wütende Macht,
 Und wie einen Kreisel mit schwindelndem Drehen,
 Trieb michs um, ich konnte nicht widerstehen.
 
 Da zeigte mir Gott, zu dem ich rief,
-In der höchsten schrecklichen Noth,
-Aus der Tiefe ragend ein Felsenrif,
-Das erfaßt' ich behend und entrann dem Tod,
-Und da hieng auch der Becher an spitzen Korallen,
+In der höchsten schrecklichen Not,
+Aus der Tiefe ragend ein Felsenriff,
+Das erfasst' ich behend und entrann dem Tod,
+Und da hing auch der Becher an spitzen Korallen,
 Sonst wär er ins Bodenlose gefallen.
 
-Denn unter mir lags noch, Bergetief,
-In purpurner Finsterniß da,
+Denn unter mir lags noch, bergetief,
+In purpurner Finsternis da,
 Und obs hier dem Ohre gleich ewig schlief,
 Das Auge mit Schaudern hinunter sah,
 Wies von Salamandern und Molchen und Drachen
@@ -150,21 +150,21 @@ Zu scheußlichen Klumpen geballt,
 Der stachlichte Roche, der Klippenfisch,
 Des Hammers gräuliche Ungestalt,
 Und dräuend wies mir die grimmigen Zähne
-Der entsetzliche Hay, des Meeres Hyäne.
+Der entsetzliche Hai, des Meeres Hyäne.
 
-Und da hieng ich und war mirs mit Grausen bewußt,
-Von der menschlichen Hülfe so weit.
+Und da hing ich und war mirs mit Grausen bewusst,
+Von der menschlichen Hilfe so weit.
 Unter Larven die einzige fühlende Brust,
 Allein in der gräßlichen Einsamkeit,
 Tief unter dem Schall der menschlichen Rede
-Bey den Ungeheuern der traurigen Oede.
+Bei den Ungeheuern der traurigen Öde.
 
 Und schaudernd dacht ichs, da krochs heran,
 Regte hundert Gelenke zugleich,
 Will schnappen nach mir, in des Schreckens Wahn
-Laß ich los der Koralle umklammerten Zweig,
-Gleich faßt mich der Strudel mit rasendem Toben,
-Doch es war mir zum Heil, er riß mich nach oben.
+Lass ich los der Koralle umklammerten Zweig,
+Gleich fasst mich der Strudel mit rasendem Toben,
+Doch es war mir zum Heil, er riss mich nach oben.
 
 Der König darob sich verwundert schier,
 Und spricht: Der Becher ist dein,
@@ -175,7 +175,7 @@ Was du sahst auf des Meers tiefunterstem Grunde?
 
 Das hörte die Tochter mit weichem Gefühl,
 Und mit schmeichelndem Munde sie fleht:
-Laßt Vater genug seyn das grausame Spiel,
+Lasst Vater genug sein das grausame Spiel,
 Er hat euch bestanden, was keiner besteht,
 Und könnt ihr des Herzens Gelüsten nicht zähmen,
 So mögen die Ritter den Knappen beschämen.
@@ -183,15 +183,15 @@ So mögen die Ritter den Knappen beschämen.
 Drauf der König greift nach dem Becher schnell,
 In den Strudel ihn schleudert hinein,
 Und schaffst du den Becher mir wieder zur Stell,
-So sollst du der treflichste Ritter mir seyn,
+So sollst du der trefflichste Ritter mir sein,
 Und sollst sie als Ehgemahl heut noch umarmen,
 Die jetzt für dich bittet mit zartem Erbarmen.
 
 Da ergreifts ihm die Seele mit Himmelsgewalt,
 Und es blitzt aus den Augen ihm kühn,
-Und er siehet erröthen die schöne Gestalt,
+Und er siehet erröten die schöne Gestalt,
 Und sieht sie erbleichen und sinken hin,
-Da treibts ihn, den köstlichen Preiß zu erwerben,
+Da treibts ihn, den köstlichen Preis zu erwerben,
 Und stürzt hinunter auf Leben und Sterben.
 
 Wohl hört man die Brandung, wohl kehrt sie zurück,

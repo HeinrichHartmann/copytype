@@ -14,7 +14,7 @@ order: 2
 
 Herr: es ist Zeit. Der Sommer war sehr groß.
 Leg deinen Schatten auf die Sonnenuhren,
-und auf den Fluren laß die Winde los.
+und auf den Fluren lass die Winde los.
 
 Befiehl den letzten Früchten voll zu sein;
 gib ihnen noch zwei südlichere Tage,

@@ -18,14 +18,14 @@ Mit Wolkendunst,
 Und übe, dem Knaben gleich,
 Der Disteln köpft,
 An Eichen dich und Bergeshöhn;
-Mußt mir meine Erde
+Musst mir meine Erde
 Doch lassen stehn,
 Und meine Hütte, die du nicht gebaut,
 Und meinen Herd,
-Um dessen Gluth
+Um dessen Glut
 Du mich beneidest.
 
-Ich kenne nichts Aermeres
+Ich kenne nichts Ärmeres
 Unter der Sonn', als euch, Götter!
 Ihr nähret kümmerlich
 Von Opfersteuern
@@ -33,20 +33,20 @@ Und Gebetshauch
 Eure Majestät,
 Und darbtet, wären
 Nicht Kinder und Bettler
-Hoffnungsvolle Thoren.
+Hoffnungsvolle Toren.
 
 Da ich ein Kind war,
-Nicht wußte wo aus noch ein,
+Nicht wusste wo aus noch ein,
 Kehrt' ich mein verirrtes Auge
 Zur Sonne, als wenn drüber wär'
 Ein Ohr, zu hören meine Klage,
-Ein Herz, wie mein's,
+Ein Herz, wie meins,
 Sich des Bedrängten zu erbarmen.
 
 Wer half mir
-Wider der Titanen Uebermuth?
+Wider der Titanen Übermut?
 Wer rettete vom Tode mich,
-Von Sklaverey?
+Von Sklaverei?
 Hast du nicht alles selbst vollendet,
 Heilig glühend Herz?
 Und glühtest jung und gut,
@@ -56,7 +56,7 @@ Dem Schlafenden da droben?
 Ich dich ehren? Wofür?
 Hast du die Schmerzen gelindert
 Je des Beladenen?
-Hast du die Thränen gestillet
+Hast du die Tränen gestillet
 Je des Geängsteten?
 Hat nicht mich zum Manne geschmiedet
 Die allmächtige Zeit
@@ -67,11 +67,11 @@ Wähntest du etwa,
 Ich sollte das Leben hassen,
 In Wüsten fliehen,
 Weil nicht alle
-Blüthenträume reiften?
+Blütenträume reiften?
 
 Hier sitz' ich, forme Menschen
 Nach meinem Bilde,
-Ein Geschlecht, das mir gleich sey,
+Ein Geschlecht, das mir gleich sei,
 Zu leiden, zu weinen,
 Zu genießen und zu freuen sich,
 Und dein nicht zu achten,

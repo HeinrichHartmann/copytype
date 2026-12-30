@@ -14,27 +14,27 @@ order: 21
 
 <!-- lint: long -->
 Mahadöh, der Herr der Erde,
-Kommt herab zum sechstenmal,
-Daß er unsers gleichen werde,
-Mit zu fühlen Freud und Quaal.
+Kommt herab zum sechsten Mal,
+Dass er unsers gleichen werde,
+Mitzufühlen Freud und Qual.
 Er bequemt sich hier zu wohnen,
-Läßt sich alles selbst geschehn,
+Lässt sich alles selbst geschehn,
 Soll er strafen oder schonen,
-Muß er Menschen menschlich sehn.
+Muss er Menschen menschlich sehn.
 Und hat er die Stadt sich als Wandrer betrachtet,
 Die Großen belauert, auf Kleine geachtet,
-Verläßt er sie Abends um weiter zu gehn.
+Verlässt er sie Abends um weiter zu gehn.
 
 <!-- lint: long -->
 Als er nun hinausgegangen
 Wo die letzten Häuser sind,
-Sieht er, mit gemahlten Wangen,
-Ein verlohrnes schönes Kind:
+Sieht er, mit gemalten Wangen,
+Ein verlornes schönes Kind:
 Grüß dich Jungfrau! - dank der Ehre,
 Wart, ich komme gleich hinaus -
 Und wer bist du? - Bajadere!
 Und dies ist der Liebe Haus.
-Sie rührt sich die Cymbeln zum Tanze zu schlagen,
+Sie rührt sich die Zimbeln zum Tanze zu schlagen,
 Sie weiß sich so lieblich im Kreise zu tragen,
 Sie neigt sich und biegt sich und reicht ihm den Strauß.
 
@@ -42,7 +42,7 @@ Sie neigt sich und biegt sich und reicht ihm den Strauß.
 Schmeichelnd zieht sie ihn zur Schwelle,
 Lebhaft ihn ins Haus hinein.
 Schöner Fremdling, lampenhelle
-Soll sogleich die Hütte seyn,
+Soll sogleich die Hütte sein,
 Bist du müd', ich will dich laben,
 Lindern deiner Füße Schmerz;
 Was du willst das sollst du haben,
@@ -52,47 +52,47 @@ Der Göttliche lächelt, er siehet, mit Freuden,
 Durch tiefes Verderben ein menschliches Herz.
 
 <!-- lint: long -->
-Und er fordert Sclavendienste
+Und er fordert Sklavendienste
 Immer heitrer wird sie nur,
 Und des Mädchens frühe Künste
 Werden nach und nach Natur.
-Und so stellet nach der Blüthe
+Und so stellet nach der Blüte
 Bald und bald die Frucht sich ein,
-Ist Gehorsam im Gemüthe
-Wird nicht fern die Liebe seyn.
-Aber sie schärfer und scharfer zu prüfen
+Ist Gehorsam im Gemüte
+Wird nicht fern die Liebe sein.
+Aber sie schärfer und schärfer zu prüfen
 Wählet der Kenner der Höhen und Tiefen
 Lust und Entsetzen und grimmige Pein.
 
 <!-- lint: long -->
-Und er küßt die bunten Wangen
-Und sie fühlt der Liebe Quaal,
+Und er küsst die bunten Wangen
+Und sie fühlt der Liebe Qual,
 Und das Mädchen steht gefangen,
-Und sie weint zum erstenmal,
+Und sie weint zum ersten Mal,
 Sinkt zu seinen Füßen nieder
-Nicht um Wollust noch Gewinnst,
+Nicht um Wollust noch Gewinst,
 Ach und die gelenken Glieder
 Sie versagen allen Dienst.
-Und so zu des Lagers vergnüglicher Feyer,
-Bereiten den dunklen behaglichen Schleyer
-Die nächtlichen Stunden das schönste Gespinnst.
+Und so zu des Lagers vergnüglicher Feier,
+Bereiten den dunklen behaglichen Schleier
+Die nächtlichen Stunden das schönste Gespinst.
 
 <!-- lint: long -->
 Spat entschlummert unter Scherzen,
 Früh erwacht nach kurzer Rast,
 Findet sie an ihrem Herzen
-Todt den vielgeliebten Gast,
-Schreyend stürzt sie auf ihn nieder,
+Tot den vielgeliebten Gast,
+Schreiend stürzt sie auf ihn nieder,
 Aber nicht erweckt sie ihn,
 Und man trägt die starren Glieder
 Bald zur Flammengrube hin.
-Sie höret die Priester, die Todtengesänge
-Sie raset und rennet und theilet die Menge.
+Sie höret die Priester, die Totengesänge
+Sie raset und rennet und teilet die Menge.
 Wer bist du? was drängst du zur Grube dich hin?
 
 <!-- lint: long -->
-Bey der Bare stürzt sie nieder,
-Ihr Geschrey durchdringt die Luft:
+Bei der Bahre stürzt sie nieder,
+Ihr Geschrei durchdringt die Luft:
 Meinen Gatten will ich wieder!
 Und ich such ihn in der Gruft.
 Soll zu Asche mir zerfallen
@@ -118,7 +118,7 @@ O! nehmet den Jüngling in Flammen zu euch.
 
 <!-- lint: long -->
 So das Chor, das ohn Erbarmen
-Mehret ihres Herzens Noth,
+Mehret ihres Herzens Not,
 Und mit ausgestreckten Armen
 Springt sie in den heißen Tod,
 Doch der Götter-Jüngling hebet
@@ -126,5 +126,5 @@ Aus der Flamme sich empor,
 Und in seinen Armen schwebet
 Die Geliebte mit hervor,
 Es freut sich die Gottheit der reuigen Sünder,
-Unsterbliche heben verlohrene Kinder
+Unsterbliche heben verlorene Kinder
 Mit feurigen Armen zum Himmel empor.

@@ -13,27 +13,27 @@ order: 20
 # Willkommen und Abschied
 
 Es schlug mein Herz; geschwind zu Pferde!
-Es war gethan fast eh' gedacht;
+Es war getan fast eh' gedacht;
 Der Abend wiegte schon die Erde
 Und an den Bergen hing die Nacht:
 Schon stand im Nebelkleid die Eiche
-Ein aufgethürmter Riese da,
-Wo Finsterniß aus dem Gesträuche
+Ein aufgetürmter Riese da,
+Wo Finsternis aus dem Gesträuche
 Mit hundert schwarzen Augen sah.
 
 Der Mond von einem Wolkenhügel
 Sah kläglich aus dem Duft hervor,
 Die Winde schwangen leise Flügel,
-Umsaus'ten schauerlich mein Ohr;
+Umsausten schauerlich mein Ohr;
 Die Nacht schuf tausend Ungeheuer;
-Doch frisch und fröhlich war mein Muth:
+Doch frisch und fröhlich war mein Mut:
 In meinen Adern welches Feuer!
-In meinem Herzen welche Gluth!
+In meinem Herzen welche Glut!
 
 Dich sah ich, und die milde Freude
-Floß von dem süßen Blick auf mich;
+Floss von dem süßen Blick auf mich;
 Ganz war mein Herz an deiner Seite
-Und jeder Athemzug für dich.
+Und jeder Atemzug für dich.
 Ein rosenfarbnes Frühlingswetter
 Umgab das liebliche Gesicht,
 Und Zärtlichkeit für mich - Ihr Götter!

@@ -22,7 +22,7 @@ ein böser roter Löwe geht mit ihnen
 und dann und wann ein weißer Elefant.
 
 Sogar ein Hirsch ist da ganz wie im Wald,
-nur daß er einen Sattel trägt und drüber
+nur dass er einen Sattel trägt und drüber
 ein kleines blaues Mädchen aufgeschnallt.
 
 Und auf dem Löwen reitet weiß ein Junge
@@ -38,7 +38,7 @@ schauen sie auf, irgendwohin, herüber-
 
 Und dann und wann ein weißer Elefant.
 
-Und das geht hin und eilt sich, daß es endet,
+Und das geht hin und eilt sich, dass es endet,
 und kreist und dreht sich nur und hat kein Ziel.
 Ein Rot, ein Grün, ein Grau vorbeigesendet,
 ein kleines kaum begonnenes Profil.

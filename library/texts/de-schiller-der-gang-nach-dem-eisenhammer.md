@@ -5,7 +5,7 @@ language: de
 author: Friedrich Schiller
 collection: poetry
 source: https://de.wikisource.org/wiki/Der_Gang_nach_dem_Eisenhammer
-credits: Friedrich Schiller (1759–1805), 1797. Schreibweise der Wikisource-Vorlage. Gemeinfrei.
+credits: Friedrich Schiller (1759–1805), 1797. Rechtschreibung modernisiert. Gemeinfrei.
 cover: de-goethe-gedichte
 order: 20
 ---
@@ -17,43 +17,43 @@ Und in der Furcht des Herrn
 Ergeben der Gebieterin
 Der Gräfin von Saverne.
 Sie war so sanft, sie war so gut,
-Doch auch der Launen Uebermuth
+Doch auch der Launen Übermut
 Hätt er geeifert zu erfüllen,
-Mit Freudigkeit, um Gotteswillen.
+Mit Freudigkeit, um Gottes willen.
 
 Früh von des Tages erstem Schein
 Bis spät die Vesper schlug,
 Lebt er nur ihrem Dienst allein,
-That nimmer sich genug.
+Tat nimmer sich genug.
 Und sprach die Dame: mach dirs leicht!
 Da wurd ihm gleich das Auge feucht,
 Und meinte, seiner Pflicht zu fehlen,
 Durft er sich nicht im Dienste quälen,
 
-Drum vor dem ganzen Dienertroß
+Drum vor dem ganzen Dienertross
 Die Gräfin ihn erhob,
-Aus ihrem schönen Munde floß
+Aus ihrem schönen Munde floss
 Sein unerschöpftes Lob.
 Sie hielt ihn nicht als ihren Knecht,
 Es gab sein Herz ihm Kindesrecht,
 Ihr klares Auge mit Vergnügen
-Hing an den anmuthsvollen Zügen.
+Hing an den anmutsvollen Zügen.
 
 Darob entbrennt in Roberts Brust,
 Des Jägers, giftger Groll,
 Ihm längst von böser Schadenlust
 Die schwarze Seele schwoll.
-Und trat zum Grafen, rasch zur That,
-Und offen des Verführers Rath,
+Und trat zum Grafen, rasch zur Tat,
+Und offen des Verführers Rat,
 Als einst vom Jagen heim sie kamen,
-Streut ihm ins Herz des Argwohns Saamen.
+Streut ihm ins Herz des Argwohns Samen.
 
 "Wie seid ihr glücklich, edler Graf,
 Hub er voll Arglist an,
 Euch raubet nicht den goldnen Schlaf
 Des Zweifels giftger Zahn.
 Denn ihr besitzt ein edles Weib,
-Es gürtet Schaam den keuschen Leib,
+Es gürtet Scham den keuschen Leib,
 Die fromme Treue zu berücken
 Wird nimmer dem Versucher glücken"
 
@@ -68,7 +68,7 @@ Bleibt, hoff ich, der Versucher ferne.
 
 Der andre spricht "So denkt ihr recht.
 Nur euren Spott verdient
-Der Thor, der, ein gebohrner Knecht,
+Der Tor, der, ein geborner Knecht,
 Ein solches sich erkühnt,
 Und zu der Frau, die ihm gebeut
 Erhebt der Wünsche Lüsternheit" -
@@ -84,13 +84,13 @@ Ruft jener streng und fürchterlich.
 Wer hebt das Aug zu Kunigonden?
 "Nun ja, ich spreche von dem Blonden"
 
-"Er ist nicht häßlich von Gestalt,
+"Er ist nicht hässlich von Gestalt,
 Fährt er mit Arglist fort,
 Indems den Grafen heiß und kalt
-Durchrieselt bey dem Wort.
+Durchrieselt bei dem Wort.
 "Ists möglich Herr? Ihr saht es nie,
 Wie er nur Augen hat für sie?
-Bey Tafel eurer selbst nicht achtet,
+Bei Tafel eurer selbst nicht achtet,
 An ihren Stuhl gefesselt schmachtet?"
 
 "Seht da die Verse, die er schrieb,
@@ -99,12 +99,12 @@ Gesteht! - "Und sie um Gegenlieb,
 Der freche Bube! fleht.
 Die gnädge Gräfin, sanft und weich,
 Aus Mitleid wohl verbarg sies euch,
-Mich reuet jetzt, daß mirs entfahren,
+Mich reuet jetzt, dass mirs entfahren,
 Denn Herr, was habt ihr zu befahren?"
 
 Da ritt in seines Zornes Wut
 Der Graf ins nahe Holz,
-Wo ihm in hoher Oefen Glut
+Wo ihm in hoher Öfen Glut
 Die Eisenstufe schmolz.
 Hier nährten früh und spat den Brand
 Die Knechte mit geschäftger Hand,
@@ -113,12 +113,12 @@ Als gält es, Felsen zu verglasen.
 
 Des Wassers und des Feuers Kraft
 Verbündet sieht man hier,
-Das Mühlrad von der Flut geraft,
+Das Mühlrad von der Flut gerafft,
 Umwälzt sich für und für.
 Die Werke klappern Nacht und Tag,
 Im Takte pocht der Hämmer Schlag,
 Und bildsam von den mächtgen Streichen
-Muß selbst das Eisen sich erweichen.
+Muss selbst das Eisen sich erweichen.
 
 Und zwoen Knechten winket er,
 Bedeutet sie und sagt:
@@ -126,7 +126,7 @@ Den ersten, den ich sende her,
 Und der euch also fragt:
 "Habt ihr befolgt des Herren Wort?"
 Den werft mir in die Hölle dort,
-Daß er zu Asche gleich vergehe,
+Dass er zu Asche gleich vergehe,
 Und ihn mein Aug nicht weiter sehe.
 
 Des freut sich das entmenschte Paar
@@ -143,9 +143,9 @@ Mit falschem Heuchelschein:
 Frisch auf Gesell und säume nicht,
 Der Herr begehret dein.
 Der Herr, der spricht zu Fridolin:
-Must gleich zum Eisenhammer hin,
+Musst gleich zum Eisenhammer hin,
 Und frage mir die Knechte dorten,
-Ob sie gethan nach meinen Worten?
+Ob sie getan nach meinen Worten?
 
 Und jener spricht: es soll geschehn,
 Und macht sich flugs bereit.
@@ -163,7 +163,7 @@ Doch liegt mir krank der Sohn.
 So gehe denn mein Kind und sprich
 In Andacht ein Gebet für mich,
 Und denkst du reuig deiner Sünden,
-So laß auch mich die Gnade finden.
+So lass auch mich die Gnade finden.
 
 Und froh der vielwillkommnen Pflicht
 Macht er im Flug sich auf,
@@ -178,13 +178,13 @@ Zum Sakramente festlich ladet.
 Findst du ihn auf dem Weg! - "
 Er sprichts und tritt ins Gotteshaus,
 Kein Laut ist hier noch reg'.
-Denn um die Aerndte wars, und heiß
+Denn um die Ernte wars, und heiß
 Im Felde glüht' der Schnitter Fleiß,
 Kein Chorgehilfe war erschienen,
 Die Messe kundig zu bedienen.
 
 Entschlossen ist er alsobald,
-Und macht den Sacristan.
+Und macht den Sakristan.
 Das, spricht er, ist kein Aufenthalt,
 Was fördert himmelan.
 Die Stola und das Cingulum
@@ -192,20 +192,20 @@ Hängt er dem Priester dienend um,
 Bereitet hurtig die Gefäße,
 Geheiliget zum Dienst der Messe.
 
-Und als er dieß mit Fleiß gethan,
+Und als er dies mit Fleiß getan,
 Tritt er als Ministrant
 Dem Priester zum Altar voran,
-Das Meßbuch in der Hand,
-Und knieet rechts und knieet links,
+Das Messbuch in der Hand,
+Und kniet rechts und kniet links,
 Und ist gewärtig jedes Winks,
 Und als des Sanctus Worte kamen
-Da schellt er dreimal bei dem Nahmen.
+Da schellt er dreimal bei dem Namen.
 
 Drauf als der Priester fromm sich neigt
 Und, zum Altar gewandt,
 Den Gott, den gegenwärtgen, zeigt,
 In hocherhabner Hand,
-Da kündet es der Sacristan
+Da kündet es der Sakristan
 Mit hellem Glöcklein klingend an,
 Und alles kniet und schlägt die Brüste,
 Sich fromm bekreuzend vor dem Christe.
@@ -214,14 +214,14 @@ So übt er jedes pünktlich aus,
 Mit schnell gewandtem Sinn,
 Was Brauch ist in dem Gotteshaus,
 Er hat es alles inn,
-Und wird nicht müde bis zum Schluß,
+Und wird nicht müde bis zum Schluss,
 Bis beim Vobiscum Dominus
 Der Priester zur Gemein' sich wendet,
 Die heilge Handlung segnend endet.
 
 Da stellt er jedes wiederum
 In Ordnung säuberlich,
-Erst reinigt er das Heiligthum,
+Erst reinigt er das Heiligtum,
 Und dann entfernt er sich,
 Und eilt in des Gewissens Ruh
 Den Eisenhütten heiter zu,
@@ -232,7 +232,7 @@ Und als er rauchen sieht den Schlot,
 Und sieht die Knechte stehn,
 Da ruft er: Was der Graf gebot,
 Ihr Knechte, ists geschehn?
-Und grinzend zerren sie den Mund,
+Und grinsend zerren sie den Mund,
 Und deuten in des Ofens Schlund:
 "Der ist besorgt und aufgehoben,
 Der Graf wird seine Diener loben"
@@ -265,8 +265,8 @@ Der ist besorgt und aufgehoben,
 Der Graf wird seine Diener loben"
 
 Und Robert? fällt der Graf ihm ein,
-Wird glühend und wird blaß.
-Sollt er dir nicht begegnet seyn,
+Wird glühend und wird blass.
+Sollt er dir nicht begegnet sein,
 Ich sandt ihn doch die Straß'!
 "Herr, nicht im Wald, nicht in der Flur
 Fand ich von Robert eine Spur - "
@@ -277,7 +277,7 @@ Und gütig, wie er nie gepflegt,
 Nimmt er des Dieners Hand,
 Bringt ihn der Gattin, tiefbewegt,
 Die nichts davon verstand.
-Dieß Kind, kein Engel ist so rein,
-Laßts eurer Huld empfohlen seyn,
-Wie schlimm wir auch berathen waren,
-Mit dem ist Gott und seine Schaaren.
+Dies Kind, kein Engel ist so rein,
+Lassts eurer Huld empfohlen sein,
+Wie schlimm wir auch beraten waren,
+Mit dem ist Gott und seine Scharen.

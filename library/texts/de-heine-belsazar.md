@@ -15,8 +15,8 @@ order: 5
 Die Mitternacht zog näher schon;
 In stummer Ruh lag Babylon.
 
-Nur oben in des Königs Schloß,
-Da flackerts, da lärmt des Königs Troß.
+Nur oben in des Königs Schloss,
+Da flackerts, da lärmt des Königs Tross.
 
 Dort oben, in dem Königssaal,
 Belsazar hielt sein Königsmahl.
@@ -64,7 +64,7 @@ Und schrieb, und schrieb an weißer Wand
 Buchstaben von Feuer, und schrieb und schwand.
 
 Der König stieren Blicks da saß,
-Mit schlotternden Knien und totenblaß.
+Mit schlotternden Knien und totenblass.
 
 Die Knechtenschar saß kalt durchgraut,
 Und saß gar still, gab keinen Laut.

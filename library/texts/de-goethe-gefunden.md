@@ -32,7 +32,7 @@ Den Würzlein aus,
 Zum Garten trug ich's
 Am hübschen Haus.
 
-Und pflanzt' es wjeder
+Und pflanzt' es wieder
 Am stillen Ort;
 Nun zweigt es immer
 Und blüht so fort.

@@ -17,7 +17,7 @@ Gleicht dem Wasser:
 Vom Himmel kommt es,
 Zum Himmel steigt es,
 Und wieder nieder
-Zur Erde muß es,
+Zur Erde muss es,
 Ewig wechselnd.
 
 Strömt von der hohen,
@@ -27,18 +27,18 @@ Dann stäubt er lieblich
 In Wolkenwellen
 Zum glatten Fels,
 Und leicht empfangen
-Wallt er verschleyernd,
+Wallt er verschleiernd,
 Leisrauschend,
 Zur Tiefe nieder.
 
 Ragen Klippen
 Dem Sturze entgegen,
-Schäumt er unmuthig
+Schäumt er unmutig
 Stufenweise
 Zum Abgrund.
 
 Im flachen Bette
-Schleicht er das Wiesenthal hin,
+Schleicht er das Wiesental hin,
 Und in dem glatten See
 Weiden ihr Antlitz
 Alle Gestirne.

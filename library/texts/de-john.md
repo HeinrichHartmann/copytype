@@ -26,9 +26,9 @@ Und das Licht scheint in der Finsternis,
 und die Finsternis hat's nicht begriffen.
 
 6-9. Es ward ein Mensch von Gott gesandt, der hieß Johannes.
-Dieser kam zum Zeugnis, daß er von dem Licht zeugte,
-auf daß sie alle durch ihn glaubten.
-Er war nicht das Licht, sondern daß er zeugte von dem Licht.
+Dieser kam zum Zeugnis, dass er von dem Licht zeugte,
+auf dass sie alle durch ihn glaubten.
+Er war nicht das Licht, sondern dass er zeugte von dem Licht.
 Das war das wahrhaftige Licht,
 welches alle Menschen erleuchtet, die in diese Welt kommen.
 
@@ -59,7 +59,7 @@ die Gnade und Wahrheit ist durch Jesum Christum geworden.
 der in des Vaters Schoß ist, der hat es uns verkündigt.
 Und dies ist das Zeugnis des Johannes,
 da die Juden sandten von Jerusalem Priester und Leviten,
-daß sie ihn fragten: Wer bist du?
+dass sie ihn fragten: Wer bist du?
 
 20-21. Und er bekannte und leugnete nicht; und er bekannte:
 Ich bin nicht Christus.
@@ -68,7 +68,7 @@ Ich bin's nicht. Bist du der Prophet? Und er antwortete:
 Nein!
 
 22. Da sprachen sie zu ihm: Was bist du denn?
-Daß wir Antwort geben denen, die uns gesandt haben.
+Dass wir Antwort geben denen, die uns gesandt haben.
 Was sagst du von dir selbst?
 
 23. Er sprach: Ich bin eine Stimme eines Predigers in der Wüste:
@@ -84,7 +84,7 @@ so du nicht Christus bist noch Elia noch der Prophet?
 aber er ist mitten unter euch getreten, den ihr nicht kennt.
 Der ist's, der nach mir kommen wird,
 welcher vor mir gewesen ist, des ich nicht wert bin,
-daß ich seine Schuhriemen auflöse.
+dass ich seine Schuhriemen auflöse.
 
 28-29. Dies geschah zu Bethabara jenseit des Jordans,
 wo Johannes taufte.
@@ -95,17 +95,17 @@ Siehe, das ist Gottes Lamm, welches der Welt Sünde trägt!
 Nach mir kommt ein Mann, welcher vor mir gewesen ist;
 denn er war eher denn ich.
 Und ich kannte ihn nicht;
-sondern auf daß er offenbar würde in Israel,
+sondern auf dass er offenbar würde in Israel,
 darum bin ich gekommen, zu taufen mit Wasser.
 
 32-33. Und Johannes zeugte und sprach: Ich sah,
-daß der Geist herabfuhr wie eine Taube vom Himmel und blieb auf ihm.
+dass der Geist herabfuhr wie eine Taube vom Himmel und blieb auf ihm.
 Und ich kannte ihn nicht; aber der mich sandte,
 zu taufen mit Wasser, der sprach zu mir:
 Auf welchen du sehen wirst den Geist herabfahren und auf ihm bleiben,
 der ist's, der mit dem heiligen Geist tauft.
 
-34-37. Und ich sah es und zeugte, daß dieser ist Gottes Sohn.
+34-37. Und ich sah es und zeugte, dass dieser ist Gottes Sohn.
 Des andern Tages stand abermals Johannes und zwei seiner Jünger.
 Und als er Jesum sah wandeln, sprach er: Siehe,
 das ist Gottes Lamm!
@@ -153,7 +153,7 @@ da du unter dem Feigenbaum warst, sah ich dich.
 du bist Gottes Sohn, du bist der König von Israel!
 Jesus antwortete und sprach zu ihm: Du glaubst,
 weil ich dir gesagt habe,
-daß ich dich gesehen habe unter dem Feigenbaum;
+dass ich dich gesehen habe unter dem Feigenbaum;
 du wirst noch Größeres denn das sehen.
 
 51. Und spricht zu ihm: Wahrlich, wahrlich ich sage euch:
@@ -185,8 +185,8 @@ Schöpfet nun und bringet's dem Speisemeister!
 Und sie brachten's.
 
 9. Als aber der Speisemeister kostete den Wein,
-der Wasser gewesen war, und wußte nicht,
-woher er kam (die Diener aber wußten's,
+der Wasser gewesen war, und wusste nicht,
+woher er kam (die Diener aber wussten's,
 die das Wasser geschöpft hatten),
 ruft der Speisemeister den Bräutigam
 
@@ -214,11 +214,11 @@ verschüttete den Wechslern das Geld und stieß die Tische um
 und sprach zu denen, die die Tauben feil hatten:
 tragt das von dannen und macht nicht meines Vaters Haus zum Kaufhause!
 
-17-18. Seine Jünger aber gedachten daran, daß geschrieben steht:
+17-18. Seine Jünger aber gedachten daran, dass geschrieben steht:
 Der Eifer um dein Haus hat mich gefressen.
 Da antworteten nun die Juden und sprachen zu ihm:
 Was zeigst du uns für ein Zeichen,
-daß du solches tun mögest?
+dass du solches tun mögest?
 
 19-21. Jesus antwortete und sprach zu ihnen: Brechet diesen Tempel,
 und am dritten Tage will ich ihn aufrichten.
@@ -228,7 +228,7 @@ und du willst ihn in drei Tagen aufrichten?
 (Er aber redete von dem Tempel seines Leibes.
 
 22. Da er nun auferstanden war von den Toten,
-gedachten seine Jünger daran, daß er dies gesagt hatte,
+gedachten seine Jünger daran, dass er dies gesagt hatte,
 und glaubten der Schrift und der Rede,
 die Jesus gesagt hatte.)
 
@@ -239,21 +239,21 @@ Aber Jesus vertraute sich ihnen nicht;
 denn er kannte sie alle
 
 25. und bedurfte nicht,
-daß jemand Zeugnis gäbe von einem Menschen;
-denn er wußte wohl, was im Menschen war.
+dass jemand Zeugnis gäbe von einem Menschen;
+denn er wusste wohl, was im Menschen war.
 
 # Kapitel 3
 
 1-2. Es war aber ein Mensch unter den Pharisäern mit Namen Nikodemus,
 ein Oberster unter den Juden.
 Der kam zu Jesu bei der Nacht und sprach zu ihm: Meister,
-wir wissen, daß du bist ein Lehrer von Gott gekommen;
+wir wissen, dass du bist ein Lehrer von Gott gekommen;
 denn niemand kann die Zeichen tun, die du tust,
 es sei denn Gott mit ihm.
 
 3. Jesus antwortete und sprach zu ihm: Wahrlich, wahrlich,
 ich sage dir: Es sei denn,
-daß jemand von neuem geboren werde,
+dass jemand von neuem geboren werde,
 so kann er das Reich Gottes nicht sehen.
 
 4. Nikodemus spricht zu ihm:
@@ -261,12 +261,12 @@ Wie kann ein Mensch geboren werden wenn er alt ist?
 Kann er auch wiederum in seiner Mutter Leib gehen und geboren werden?
 
 5-6. Jesus antwortete: Wahrlich, wahrlich ich sage dir:
-Es sei denn daß jemand geboren werde aus Wasser und Geist,
+Es sei denn dass jemand geboren werde aus Wasser und Geist,
 so kann er nicht in das Reich Gottes kommen.
 Was vom Fleisch geboren wird, das ist Fleisch;
 und was vom Geist geboren wird, das ist Geist.
 
-7-8. Laß dich's nicht wundern, daß ich dir gesagt habe:
+7-8. Lass dich's nicht wundern, dass ich dir gesagt habe:
 Ihr müsset von neuem geboren werden.
 Der Wind bläst, wo er will, und du hörst sein Sausen wohl;
 aber du weißt nicht, woher er kommt und wohin er fährt.
@@ -288,32 +288,32 @@ wenn ich euch von himmlischen Dingen sagen würde?
 denn der vom Himmel herniedergekommen ist,
 nämlich des Menschen Sohn, der im Himmel ist.
 Und wie Mose in der Wüste eine Schlange erhöht hat,
-also muß des Menschen Sohn erhöht werden,
+also muss des Menschen Sohn erhöht werden,
 
 15-16. auf das alle, die an ihn glauben, nicht verloren werden,
 sondern das ewige Leben haben.
 Also hat Gott die Welt geliebt,
-daß er seinen eingeborenen Sohn gab, auf daß alle,
+dass er seinen eingeborenen Sohn gab, auf dass alle,
 die an ihn glauben, nicht verloren werden,
 sondern das ewige Leben haben.
 
 17-18. Denn Gott hat seinen Sohn nicht gesandt in die Welt,
-daß er die Welt richte,
-sondern daß die Welt durch ihn selig werde.
+dass er die Welt richte,
+sondern dass die Welt durch ihn selig werde.
 Wer an ihn glaubt, der wird nicht gerichtet;
 wer aber nicht glaubt, der ist schon gerichtet,
 denn er glaubt nicht an den Namen des eingeborenen Sohnes Gottes.
 
 19. Das ist aber das Gericht,
-daß das Licht in die Welt gekommen ist,
+dass das Licht in die Welt gekommen ist,
 und die Menschen liebten die Finsternis mehr als das Licht;
 denn ihre Werke waren böse.
 
 20-21. Wer arges tut,
-der haßt das Licht und kommt nicht an das Licht,
-auf daß seine Werke nicht gestraft werden.
+der hasst das Licht und kommt nicht an das Licht,
+auf dass seine Werke nicht gestraft werden.
 Wer aber die Wahrheit tut, der kommt an das Licht,
-daß seine Werke offenbar werden;
+dass seine Werke offenbar werden;
 denn sie sind in Gott getan.
 
 22-24. Darnach kam Jesus und seine Jünger in das jüdische Land und
@@ -332,14 +332,14 @@ siehe, der tauft, und jedermann kommt zu ihm.
 27-28. Johannes antwortete und sprach:
 Ein Mensch kann nichts nehmen,
 es werde ihm denn gegeben vom Himmel.
-Ihr selbst seid meine Zeugen, daß ich gesagt habe,
+Ihr selbst seid meine Zeugen, dass ich gesagt habe,
 ich sei nicht Christus, sondern vor ihm her gesandt.
 
 29-30. Wer die Braut hat, der ist der Bräutigam;
 der Freund aber des Bräutigams steht und hört ihm zu und
 freut sich hoch über des Bräutigams Stimme.
 Diese meine Freude ist nun erfüllt.
-Er muß wachsen, ich aber muß abnehmen.
+Er muss wachsen, ich aber muss abnehmen.
 
 31-32. Der von obenher kommt, ist über alle. Wer von der Erde ist,
 der ist von der Erde und redet von der Erde.
@@ -348,7 +348,7 @@ und zeugt, was er gesehen und gehört hat;
 und sein Zeugnis nimmt niemand an.
 
 33-35. Wer es aber annimmt, der besiegelt's,
-daß Gott wahrhaftig sei.
+dass Gott wahrhaftig sei.
 Denn welchen Gott gesandt hat, der redet Gottes Worte;
 denn Gott gibt den Geist nicht nach dem Maß.
 Der Vater hat den Sohn lieb und hat ihm alles in seine Hand gegeben.
@@ -360,11 +360,11 @@ sondern der Zorn Gottes bleibt über ihm.
 # Kapitel 4
 
 1-4. Da nun der HERR inneward,
-daß vor die Pharisäer gekommen war,
+dass vor die Pharisäer gekommen war,
 wie Jesus mehr Jünger machte und taufte denn Johannes
 (wiewohl Jesus selber nicht taufte, sondern seine Jünger),
 verließ er das Land Judäa und zog wieder nach Galiläa.
-Er mußte aber durch Samaria reisen.
+Er musste aber durch Samaria reisen.
 
 5-6. Da kam er in eine Stadt Samarias, die heißt Sichar,
 nahe bei dem Feld, das Jakob seinem Sohn Joseph gab.
@@ -376,7 +376,7 @@ und es war um die sechste Stunde.
 7-8. Da kommt ein Weib aus Samaria, Wasser zu schöpfen.
 Jesus spricht zu ihr: Gib mir zu trinken!
 (Denn seine Jünger waren in die Stadt gegangen,
-daß sie Speise kauften.)
+dass sie Speise kauften.)
 
 9. Spricht nun das samaritische Weib zu ihm:
 Wie bittest du von mir zu trinken, so du ein Jude bist,
@@ -405,7 +405,7 @@ das wird in ihm ein Brunnen des Wassers werden,
 das in das ewige Leben quillt.
 
 15. Spricht das Weib zu ihm: HERR, gib mir dieses Wasser,
-auf daß mich nicht dürste und ich nicht herkommen müsse,
+auf dass mich nicht dürste und ich nicht herkommen müsse,
 zu schöpfen!
 
 16-17. Jesus spricht zu ihr: Gehe hin,
@@ -417,29 +417,29 @@ Ich habe keinen Mann.
 18-20. Fünf Männer hast du gehabt, und den du nun hast,
 der ist nicht dein Mann; da hast du recht gesagt.
 Das Weib spricht zu ihm: HERR, ich sehe,
-daß du ein Prophet bist.
+dass du ein Prophet bist.
 Unsere Väter haben auf diesem Berge angebetet, und ihr sagt,
 zu Jerusalem sei die Stätte, da man anbeten solle.
 
 21-22. Jesus spricht zu ihr: Weib, glaube mir, es kommt die Zeit,
-daß ihr weder auf diesem Berge noch zu Jerusalem werdet den Vater anbeten.
+dass ihr weder auf diesem Berge noch zu Jerusalem werdet den Vater anbeten.
 Ihr wisset nicht, was ihr anbetet; wir wissen aber,
 was wir anbeten, denn das Heil kommt von den Juden.
 
 23-24. Aber es kommt die Zeit und ist schon jetzt,
-daß die wahrhaftigen Anbeter werden den Vater anbeten im
+dass die wahrhaftigen Anbeter werden den Vater anbeten im
 Geist und in der Wahrheit; denn der Vater will haben,
 die ihn also anbeten.
 Gott ist Geist, und die ihn anbeten,
 die müssen ihn im Geist und in der Wahrheit anbeten.
 
-25. Spricht das Weib zu ihm: Ich weiß, daß der Messias kommt,
+25. Spricht das Weib zu ihm: Ich weiß, dass der Messias kommt,
 der da Christus heißt. Wenn derselbe kommen wird,
 so wird er's uns alles verkündigen.
 
 26-28. Jesus spricht zu ihr: Ich bin's, der mit dir redet.
 Und über dem kamen seine Jünger, und es nahm sie wunder,
-daß er mit dem Weib redete. Doch sprach niemand:
+dass er mit dem Weib redete. Doch sprach niemand:
 Was fragst du? oder: Was redest du mit ihr?
 Da ließ das Weib ihren Krug stehen und ging hin in die Stadt
 und spricht zu den Leuten:
@@ -448,14 +448,14 @@ und spricht zu den Leuten:
 was ich getan habe, ob er nicht Christus sei!
 Da gingen sie aus der Stadt und kamen zu ihm.
 
-31-32. Indes aber ermahnten ihn die Jünger und sprachen: Rabbi, iß!
+31-32. Indes aber ermahnten ihn die Jünger und sprachen: Rabbi, iss!
 Er aber sprach zu ihnen: Ich habe eine Speise zu essen,
 von der ihr nicht wisset.
 
 33-34. Da sprachen die Jünger untereinander:
 Hat ihm jemand zu essen gebracht?
 Jesus spricht zu ihnen: Meine Speise ist die,
-daß ich tue den Willen des, der mich gesandt hat,
+dass ich tue den Willen des, der mich gesandt hat,
 und vollende sein Werk.
 
 35. Saget ihr nicht: Es sind noch vier Monate,
@@ -465,7 +465,7 @@ denn es ist schon weiß zur Ernte.
 
 36-37. Und wer da schneidet,
 der empfängt Lohn und sammelt Frucht zum ewigen Leben,
-auf daß sich miteinander freuen,
+auf dass sich miteinander freuen,
 der da sät und der da schneidet.
 Denn hier ist der Spruch wahr: Dieser sät,
 der andere schneidet.
@@ -478,17 +478,17 @@ andere haben gearbeitet und ihr seid in ihre Arbeit gekommen.
 des Weibes Rede willen, welches da zeugte:
 Er hat mir gesagt alles, was ich getan habe.
 Als nun die Samariter zu ihm kamen, baten sie ihn,
-daß er bei ihnen bliebe; und er blieb zwei Tage da.
+dass er bei ihnen bliebe; und er blieb zwei Tage da.
 Und viel mehr glaubten um seines Wortes willen
 
 42. und sprachen zum Weibe:
 Wir glauben nun hinfort nicht um deiner Rede willen;
 wir haben selber gehört und erkannt,
-daß dieser ist wahrlich Christus, der Welt Heiland.
+dass dieser ist wahrlich Christus, der Welt Heiland.
 
 43-44. Aber nach zwei Tagen zog er aus von dannen und zog nach Galiläa.
 Denn er selber, Jesus, zeugte,
-daß ein Prophet daheim nichts gilt.
+dass ein Prophet daheim nichts gilt.
 
 45-46. Da er nun nach Galiläa kam, nahmen ihn die Galiläer auf,
 die gesehen hatten alles,
@@ -498,9 +498,9 @@ Und Jesus kam abermals gen Kana in Galiläa,
 da er das Wasser hatte zu Wein gemacht.
 
 47. Und es war ein Königischer, des Sohn lag krank zu Kapernaum.
-Dieser hörte, daß Jesus kam aus Judäa nach Galiläa,
+Dieser hörte, dass Jesus kam aus Judäa nach Galiläa,
 und ging hin zu ihm und bat ihn,
-daß er hinabkäme und hülfe seinem Sohn;
+dass er hinabkäme und hülfe seinem Sohn;
 denn er war todkrank.
 
 48. Und Jesus sprach zu ihm:
@@ -520,7 +520,7 @@ in welcher es besser mit ihm geworden war.
 Und sie sprachen zu ihm:
 Gestern um die siebente Stunde verließ ihn das Fieber.
 
-53-54. Da merkte der Vater, daß es um die Stunde wäre,
+53-54. Da merkte der Vater, dass es um die Stunde wäre,
 in welcher Jesus zu ihm gesagt hatte: Dein Sohn lebt.
 Und er glaubte mit seinem ganzen Hause.
 Das ist nun das andere Zeichen, das Jesus tat,
@@ -543,7 +543,7 @@ Es war aber ein Mensch daselbst,
 achtunddreißig Jahre lang krank gelegen.
 
 6. Da Jesus ihn sah liegen und vernahm,
-daß er so lange gelegen hatte, spricht er zu ihm:
+dass er so lange gelegen hatte, spricht er zu ihm:
 Willst du gesund werden?
 
 7. Der Kranke antwortete ihm: HERR, ich habe keinen Menschen,
@@ -562,23 +562,23 @@ der sprach zu mir: "Nimm dein Bett und gehe hin!"
 
 12-13. Da fragten sie ihn: Wer ist der Mensch,
 der zu dir gesagt hat: "Nimm dein Bett und gehe hin!"?
-Der aber geheilt worden war, wußte nicht, wer es war;
+Der aber geheilt worden war, wusste nicht, wer es war;
 denn Jesus war gewichen, da so viel Volks an dem Ort war.
 
 14. Darnach fand ihn Jesus im Tempel und sprach zu ihm:
 Siehe zu, du bist gesund geworden;
 sündige hinfort nicht mehr,
-daß dir nicht etwas Ärgeres widerfahre.
+dass dir nicht etwas Ärgeres widerfahre.
 
 15-17. Der Mensch ging hin und verkündete es den Juden,
 es sei Jesus, der ihn gesund gemacht habe.
 Darum verfolgten die Juden Jesum und suchten ihn zu töten,
-daß er solches getan hatte am Sabbat.
+dass er solches getan hatte am Sabbat.
 Jesus aber antwortete Ihnen: Mein Vater wirkt bisher,
 und ich wirke auch.
 
 18. Darum trachteten ihm die Juden viel mehr nach,
-daß sie ihn töteten, daß er nicht allein den Sabbat brach,
+dass sie ihn töteten, dass er nicht allein den Sabbat brach,
 sondern sagte auch, Gott sei sein Vater,
 und machte sich selbst Gott gleich.
 
@@ -589,13 +589,13 @@ das tut gleicherweise auch der Sohn.
 
 20-21. Der Vater aber hat den Sohn lieb und zeigt ihm alles,
 was er tut, und wird ihm noch größere Werke zeigen,
-daß ihr euch verwundern werdet.
+dass ihr euch verwundern werdet.
 Denn wie der Vater die Toten auferweckt und macht sie lebendig,
 also auch der Sohn macht lebendig, welche er will.
 
 22-23. Denn der Vater richtet niemand;
 sondern alles Gericht hat er dem Sohn gegeben,
-auf daß sie alle den Sohn ehren, wie sie den Vater ehren.
+auf dass sie alle den Sohn ehren, wie sie den Vater ehren.
 Wer den Sohn nicht ehrt, der ehrt den Vater nicht,
 der ihn gesandt hat.
 
@@ -606,14 +606,14 @@ sondern er ist vom Tode zum Leben hindurchgedrungen.
 
 25. Wahrlich, wahrlich, ich sage euch:
 Es kommt die Stunde und ist schon jetzt,
-daß die Toten werden die Stimme des Sohnes Gottes hören;
+dass die Toten werden die Stimme des Sohnes Gottes hören;
 und die sie hören werden, die werden leben.
 
 26-27. Denn wie der Vater hat das Leben in ihm selber,
 also hat er dem Sohn gegeben,
 das Leben zu haben in ihm selber,
 und hat ihm Macht gegeben, auch das Gericht zu halten,
-darum daß er des Menschen Sohn ist.
+darum dass er des Menschen Sohn ist.
 
 28-29. Verwundert euch des nicht, denn es kommt die Stunde,
 in welcher alle, die in den Gräbern sind,
@@ -629,19 +629,19 @@ sondern des Vaters Willen, der mich gesandt hat.
 
 31-34. So ich von mir selbst zeuge, so ist mein Zeugnis nicht wahr.
 Ein anderer ist's, der von mir zeugt; und ich weiß,
-daß das Zeugnis wahr ist, das er von mir zeugt.
+dass das Zeugnis wahr ist, das er von mir zeugt.
 Ihr schicktet zu Johannes, und er zeugte von der Wahrheit.
 Ich aber nehme nicht Zeugnis von Menschen;
-sondern solches sage ich, auf daß ihr selig werdet.
+sondern solches sage ich, auf dass ihr selig werdet.
 
 35. Er war ein brennend und scheinend Licht;
 ihr aber wolltet eine kleine Weile fröhlich sein in seinem Lichte.
 
 36. Ich aber habe ein größeres Zeugnis;
 denn des Johannes Zeugnis; denn die Werke,
-die mir der Vater gegeben hat, daß ich sie vollende,
+die mir der Vater gegeben hat, dass ich sie vollende,
 eben diese Werke, die ich tue, zeugen von mir,
-daß mich der Vater gesandt habe.
+dass mich der Vater gesandt habe.
 
 37-38. Und der Vater, der mich gesandt hat,
 derselbe hat von mir gezeugt.
@@ -653,11 +653,11 @@ denn ihr glaubt dem nicht, den er gesandt hat.
 ihr habet das ewige Leben darin; und sie ist's,
 die von mir zeuget;
 und ihr wollt nicht zu mir kommen,
-daß ihr das Leben haben möchtet.
+dass ihr das Leben haben möchtet.
 Ich nehme nicht Ehre von Menschen;
 
 42-43. aber ich kenne euch,
-daß ihr nicht Gottes Liebe in euch habt.
+dass ihr nicht Gottes Liebe in euch habt.
 Ich bin gekommen in meines Vaters Namen,
 und ihr nehmet mich nicht an.
 So ein anderer wird in seinem eigenen Namen kommen,
@@ -666,7 +666,7 @@ den werdet ihr annehmen.
 44-45. Wie könnet ihr glauben, die ihr Ehre voneinander nehmet?
 und die Ehre, die von Gott allein ist, suchet ihr nicht.
 Ihr sollt nicht meinen,
-daß ich euch vor dem Vater verklagen werde; es ist einer,
+dass ich euch vor dem Vater verklagen werde; es ist einer,
 der euch verklagt, der Mose, auf welchen ihr hofft.
 
 46-47. Wenn ihr Mose glaubtet, so glaubtet ihr auch mir;
@@ -678,20 +678,20 @@ wie werdet ihr meinen Worten glauben?
 
 1-4. Darnach fuhr Jesus weg über das Meer an der Stadt Tiberias in Galiläa.
 Und es zog ihm viel Volks nach,
-darum daß sie die Zeichen sahen, die er an den Kranken tat.
+darum dass sie die Zeichen sahen, die er an den Kranken tat.
 Jesus aber ging hinauf auf einen Berg und setzte sich
 daselbst mit seinen Jüngern.
 Es war aber nahe Ostern, der Juden Fest.
 
 5-6. Da hob Jesus seine Augen auf und sieht,
-daß viel Volks zu ihm kommt, und spricht zu Philippus:
-Wo kaufen wir Brot, daß diese essen?
-(Das sagte er aber, ihn zu versuchen; denn er wußte wohl,
+dass viel Volks zu ihm kommt, und spricht zu Philippus:
+Wo kaufen wir Brot, dass diese essen?
+(Das sagte er aber, ihn zu versuchen; denn er wusste wohl,
 was er tun wollte.)
 
 7. Philippus antwortete ihm:
 Für zweihundert Groschen Brot ist nicht genug unter sie,
-daß ein jeglicher unter ihnen ein wenig nehme.
+dass ein jeglicher unter ihnen ein wenig nehme.
 
 8-9. Spricht zu ihm einer seiner Jünger, Andreas,
 der Bruder des Simon Petrus:
@@ -699,15 +699,15 @@ Es ist ein Knabe hier,
 der hat fünf Gerstenbrote und zwei Fische;
 aber was ist das unter so viele?
 
-10-11. Jesus aber sprach: Schaffet, daß sich das Volk lagert.
+10-11. Jesus aber sprach: Schaffet, dass sich das Volk lagert.
 Es war aber viel Gras an dem Ort.
 Da lagerten sich bei fünftausend Mann.
 Jesus aber nahm die Brote, dankte und gab sie den Jüngern,
 die Jünger aber denen, die sich gelagert hatten;
-desgleichen auch von den Fischen, wieviel sie wollten.
+desgleichen auch von den Fischen, wie viel sie wollten.
 
 12-13. Da sie aber satt waren, sprach er zu seinen Jüngern:
-Sammelt die übrigen Brocken, daß nichts umkommt.
+Sammelt die übrigen Brocken, dass nichts umkommt.
 Da sammelten sie und füllten zwölf Körbe mit Brocken von den
 fünf Gerstenbroten, die übrig blieben denen,
 die gespeist worden.
@@ -715,8 +715,8 @@ die gespeist worden.
 14-15. Da nun die Menschen das Zeichen sahen, das Jesus tat,
 sprachen sie: Das ist wahrlich der Prophet,
 der in die Welt kommen soll.
-Da Jesus nun merkte, daß sie kommen würden und ihn haschen,
-daß sie ihn zum König machten,
+Da Jesus nun merkte, dass sie kommen würden und ihn haschen,
+dass sie ihn zum König machten,
 entwich er abermals auf den Berg, er selbst allein.
 
 16-18. Am Abend aber gingen die Jünger hinab an das Meer
@@ -734,23 +734,23 @@ und alsbald war das Schiff am Lande, da sie hin fuhren.
 
 22. Des anderen Tages sah das Volk,
 das diesseit des Meeres stand,
-daß kein anderes Schiff daselbst war denn das eine,
+dass kein anderes Schiff daselbst war denn das eine,
 darin seine Jünger getreten waren,
-und daß Jesus nicht mit seinen Jüngern in das Schiff getreten war,
+und dass Jesus nicht mit seinen Jüngern in das Schiff getreten war,
 sondern allein seine Jünger waren weggefahren.
 
 23-24. Es kamen aber andere Schiffe von Tiberias nahe zur Stätte,
 da sie das Brot gegessen hatten durch des HERRN Danksagung.
 Da nun das Volk sah,
-daß Jesus nicht da war noch seine Jünger,
+dass Jesus nicht da war noch seine Jünger,
 traten sie auch in Schiffe und kamen gen Kapernaum und suchten Jesum.
 
 25-26. Und da sie ihn fanden jenseit des Meeres,
 sprachen sie zu ihm: Rabbi, wann bist du hergekommen?
 Jesus antwortete ihnen und sprach: Wahrlich,
 wahrlich ich sage euch: Ihr suchet mich nicht darum,
-daß ihr Zeichen gesehen habt,
-sondern daß ihr von dem Brot gegessen habt und seid satt geworden.
+dass ihr Zeichen gesehen habt,
+sondern dass ihr von dem Brot gegessen habt und seid satt geworden.
 
 27. Wirket Speise, nicht, die vergänglich ist,
 sondern die da bleibt in das ewige Leben,
@@ -758,12 +758,12 @@ welche euch des Menschen Sohn geben wird;
 denn den hat Gott der Vater versiegelt.
 
 28-29. Da sprachen sie zu ihm: Was sollen wir tun,
-daß wir Gottes Werke wirken?
+dass wir Gottes Werke wirken?
 Jesus antwortete und sprach zu ihnen: Das ist Gottes Werk,
-daß ihr an den glaubt, den er gesandt hat.
+dass ihr an den glaubt, den er gesandt hat.
 
 30-31. Da sprachen sie zu ihm: Was tust du denn für ein Zeichen,
-auf daß wir sehen und glauben dir? Was wirkst du?
+auf dass wir sehen und glauben dir? Was wirkst du?
 Unsere Väter haben Manna gegessen in der Wüste,
 wie geschrieben steht:
 "Er gab ihnen Brot vom Himmel zu essen."
@@ -778,24 +778,24 @@ das vom Himmel kommt und gibt der Welt das Leben.
 Jesus aber sprach zu ihnen: Ich bin das Brot des Lebens.
 Wer zu mir kommt, den wird nicht hungern;
 und wer an mich glaubt, den wird nimmermehr dürsten.
-Aber ich habe es euch gesagt, daß ihr mich gesehen habt,
+Aber ich habe es euch gesagt, dass ihr mich gesehen habt,
 und glaubet doch nicht.
 
 37-38. Alles, was mir mein Vater gibt, das kommt zu mir;
 und wer zu mir kommt, den werde ich nicht hinausstoßen.
 Denn ich bin vom Himmel gekommen,
-nicht daß ich meinen Willen tue, sondern den Willen des,
+nicht dass ich meinen Willen tue, sondern den Willen des,
 der mich gesandt hat.
 
 39-40. Das ist aber der Wille des Vaters, der mich gesandt hat,
-daß ich nichts verliere von allem, was er mir gegeben hat,
-sondern daß ich's auferwecke am Jüngsten Tage.
-Denn das ist der Wille des, der mich gesandt hat, daß,
+dass ich nichts verliere von allem, was er mir gegeben hat,
+sondern dass ich's auferwecke am Jüngsten Tage.
+Denn das ist der Wille des, der mich gesandt hat, dass,
 wer den Sohn sieht und glaubt an ihn, habe das ewige Leben;
 und ich werde ihn auferwecken am Jüngsten Tage.
 
-41-42. Da murrten die Juden darüber, daß er sagte:
-Ich bin das Brot, daß vom Himmel gekommen ist,
+41-42. Da murrten die Juden darüber, dass er sagte:
+Ich bin das Brot, dass vom Himmel gekommen ist,
 und sprachen: Ist dieser nicht Jesus, Josephs Sohn,
 des Vater und Mutter wir kennen? Wie spricht er denn:
 Ich bin vom Himmel gekommen?
@@ -803,25 +803,25 @@ Ich bin vom Himmel gekommen?
 43-44. Jesus antwortete und sprach zu ihnen:
 Murret nicht untereinander.
 Es kann niemand zu mir kommen, es sei denn,
-daß ihn ziehe der Vater, der mich gesandt hat;
+dass ihn ziehe der Vater, der mich gesandt hat;
 und ich werde ihn auferwecken am Jüngsten Tage.
 
 45-46. Es steht geschrieben in den Propheten:
 "Sie werden alle von Gott gelehrt sein." Wer es nun hört vom
 Vater und lernt es, der kommt zu mir.
-Nicht daß jemand den Vater habe gesehen, außer dem,
+Nicht dass jemand den Vater habe gesehen, außer dem,
 der vom Vater ist; der hat den Vater gesehen.
 
 47-50. Wahrlich, wahrlich ich sage euch: Wer an mich glaubt,
 der hat das ewige Leben.
 Ich bin das Brot des Lebens.
 Eure Väter haben Manna gegessen in der Wüste und sind gestorben.
-Dies ist das Brot, das vom Himmel kommt, auf daß,
+Dies ist das Brot, das vom Himmel kommt, auf dass,
 wer davon isset, nicht sterbe.
 
 51. Ich bin das lebendige Brot, vom Himmel gekommen.
 Wer von diesem Brot essen wird, der wird leben in Ewigkeit.
-Und das Brot, daß ich geben werde, ist mein Fleisch,
+Und das Brot, dass ich geben werde, ist mein Fleisch,
 welches ich geben werde für das Leben der Welt.
 
 52-53. Da zankten die Juden untereinander und sprachen:
@@ -849,7 +849,7 @@ Solches sagte er in der Schule, da er lehrte zu Kapernaum.
 60-61. Viele nun seine Jünger, die das hörten, sprachen:
 Das ist eine harte Rede; wer kann sie hören?
 Da Jesus aber bei sich selbst merkte,
-daß seine Jünger darüber murrten, sprach er zu ihnen:
+dass seine Jünger darüber murrten, sprach er zu ihnen:
 Ärgert euch das?
 
 62-63. Wie,
@@ -860,7 +860,7 @@ das Fleisch ist nichts nütze. Die Worte, die ich rede,
 die sind Geist und sind Leben.
 
 64-65. Aber es sind etliche unter euch, die glauben nicht.
-(Denn Jesus wußte von Anfang wohl,
+(Denn Jesus wusste von Anfang wohl,
 welche nicht glaubend waren und welcher ihn verraten würde.)
 Und er sprach: Darum habe ich euch gesagt:
 Niemand kann zu mir kommen,
@@ -872,7 +872,7 @@ Da sprach Jesus zu den Zwölfen: Wollt ihr auch weggehen?
 
 68-69. Da antwortete ihm Simon Petrus: HERR,
 wohin sollen wir gehen? Du hast Worte des ewigen Lebens;
-und wir haben geglaubt und erkannt, daß du bist Christus,
+und wir haben geglaubt und erkannt, dass du bist Christus,
 der Sohn des lebendigen Gottes.
 
 70-71. Jesus antwortete ihnen: Habe ich nicht euch Zwölf erwählt?
@@ -884,20 +884,20 @@ der verriet ihn hernach, und war der Zwölfe einer.
 
 1-2. Darnach zog Jesus umher in Galiläa;
 denn er wollte nicht in Judäa umherziehen,
-darum daß ihm die Juden nach dem Leben stellten.
+darum dass ihm die Juden nach dem Leben stellten.
 Es war aber nahe der Juden Fest, die Laubhütten.
 
 3-5. Da sprachen seine Brüder zu ihm:
 Mache dich auf von dannen und gehe nach Judäa,
-auf daß auch deine Jünger sehen, die Werke die du tust.
+auf dass auch deine Jünger sehen, die Werke die du tust.
 Niemand tut etwas im Verborgenen und will doch frei offenbar sein.
 Tust du solches, so offenbare dich vor der Welt.
 Denn auch seine Brüder glaubten nicht an ihn.
 
 6-7. Da spricht Jesus zu ihnen: Meine Zeit ist noch nicht hier;
 eure Zeit aber ist allewege.
-Die Welt kann euch nicht hassen; mich aber haßt sie,
-denn ich zeuge von ihr, daß ihre Werke böse sind.
+Die Welt kann euch nicht hassen; mich aber hasst sie,
+denn ich zeuge von ihr, dass ihre Werke böse sind.
 
 8. Gehet ihr hinauf auf dieses Fest;
 ich will noch nicht hinaufgehen auf dieses Fest,
@@ -939,21 +939,21 @@ Jesus antwortete und sprach:
 Ein einziges Werk habe ich getan, und es wundert euch alle.
 
 22. Mose hat euch darum gegeben die Beschneidung,
-nicht daß sie von Mose kommt, sondern von den Vätern,
+nicht dass sie von Mose kommt, sondern von den Vätern,
 und ihr beschneidet den Menschen am Sabbat.
 
 23-24. So ein Mensch die Beschneidung annimmt am Sabbat,
-auf daß nicht das Gesetz Mose's gebrochen werde,
+auf dass nicht das Gesetz Mose's gebrochen werde,
 zürnet ihr denn über mich,
-daß ich den ganzen Menschen habe am Sabbat gesund gemacht?
+dass ich den ganzen Menschen habe am Sabbat gesund gemacht?
 Richtet nicht nach dem Ansehen,
 sondern richtet ein rechtes Gericht.
 
 25-26. Da sprachen etliche aus Jerusalem: Ist das nicht der,
 den sie suchten zu töten?
 Und siehe zu, er redet frei, und sie sagen nichts.
-Erkennen unsere Obersten nun gewiß,
-daß er gewiß Christus sei?
+Erkennen unsere Obersten nun gewiss,
+dass er gewiss Christus sei?
 
 27. Doch wir wissen, woher dieser ist;
 wenn aber Christus kommen wird, so wird niemand wissen,
@@ -976,7 +976,7 @@ Wenn Christus kommen wird, wird er auch mehr Zeichen tun,
 denn dieser tut?
 
 32. Und es kam vor die Pharisäer,
-daß das Volk solches von ihm murmelte.
+dass das Volk solches von ihm murmelte.
 Da sandten die Pharisäer und Hohenpriester Knechte aus,
 das sie ihn griffen.
 
@@ -987,11 +987,11 @@ Ihr werdet mich suchen, und nicht finden; und wo ich bin,
 könnet ihr nicht hin kommen.
 
 35. Da sprachen die Juden untereinander:
-Wo soll dieser hin gehen, daß wir ihn nicht finden sollen?
+Wo soll dieser hin gehen, dass wir ihn nicht finden sollen?
 Will er zu den Zerstreuten unter den Griechen gehen und die
 Griechen lehren?
 
-36. Was ist das für eine Rede, daß er sagte:
+36. Was ist das für eine Rede, dass er sagte:
 "Ihr werdet mich suchen, und nicht finden; und wo ich bin,
 da könnet ihr nicht hin kommen"?
 
@@ -1053,7 +1053,7 @@ Mose aber hat uns im Gesetz geboten, solche zu steinigen;
 was sagst du?
 
 6. Das sprachen sie aber, ihn zu versuchen,
-auf daß sie eine Sache wider ihn hätten.
+auf dass sie eine Sache wider ihn hätten.
 Aber Jesus bückte sich nieder und schrieb mit dem Finger auf die Erde.
 
 7-8. Als sie nun anhielten, ihn zu fragen,
@@ -1088,14 +1088,14 @@ dein Zeugnis ist nicht wahr.
 So ich von mir selbst zeugen würde,
 so ist mein Zeugnis wahr; denn ich weiß,
 woher ich gekommen bin und wohin ich gehe;
-ihr aber wißt nicht, woher ich komme und wohin ich gehe.
+ihr aber wisst nicht, woher ich komme und wohin ich gehe.
 Ihr richtet nach dem Fleisch; ich richte niemand.
 
 16-17. So ich aber richte, so ist mein Gericht recht;
 denn ich bin nicht allein, sondern ich und der Vater,
 der mich gesandt hat.
 Auch steht in eurem Gesetz geschrieben,
-daß zweier Menschen Zeugnis wahr sei.
+dass zweier Menschen Zeugnis wahr sei.
 
 18-19. Ich bin's, der ich von mir selbst zeuge; und der Vater,
 der mich gesandt hat, zeugt auch von mir.
@@ -1111,7 +1111,7 @@ und ihr werdet mich suchen und in eurer Sünde sterben.
 Wo ich hin gehe, da könnet ihr nicht hin kommen.
 
 22. Da sprachen die Juden: Will er sich denn selbst töten,
-daß er spricht: "Wohin ich gehe,
+dass er spricht: "Wohin ich gehe,
 da könnet ihr nicht hin kommen"?
 
 23. Und er sprach zu ihnen: Ihr seid von untenher,
@@ -1119,8 +1119,8 @@ ich bin von obenher; ihr seid von dieser Welt,
 ich bin nicht von dieser Welt.
 
 24. So habe ich euch gesagt,
-daß ihr sterben werdet in euren Sünden;
-denn so ihr nicht glaubt, daß ich es sei,
+dass ihr sterben werdet in euren Sünden;
+denn so ihr nicht glaubt, dass ich es sei,
 so werdet ihr sterben in euren Sünden.
 
 25. Da sprachen sie zu ihm: Wer bist du denn?
@@ -1131,15 +1131,15 @@ der ich mit euch rede.
 aber der mich gesandt hat, ist wahrhaftig,
 und was ich von ihm gehört habe, das rede ich vor der Welt.
 
-27-28. Sie verstanden aber nicht, daß er ihnen von dem Vater sagte.
+27-28. Sie verstanden aber nicht, dass er ihnen von dem Vater sagte.
 Da sprach Jesus zu ihnen:
 Wenn ihr des Menschen Sohn erhöhen werdet,
 dann werdet ihr erkennen,
-daß ich es sei und nichts von mir selber tue,
+dass ich es sei und nichts von mir selber tue,
 sondern wie mich mein Vater gelehrt hat, so rede ich.
 
 29. Und der mich gesandt hat, ist mit mir.
-Der Vater läßt mich nicht allein; denn ich tue allezeit,
+Der Vater lässt mich nicht allein; denn ich tue allezeit,
 was ihm gefällt.
 
 30-32. Da er solches redete, glaubten viele an ihn.
@@ -1160,7 +1160,7 @@ Der Knecht aber bleibt nicht ewiglich im Hause;
 der Sohn bleibt ewiglich.
 So euch nun der Sohn frei macht, so seid ihr recht frei.
 
-37-38. Ich weiß wohl, daß ihr Abrahams Samen seid;
+37-38. Ich weiß wohl, dass ihr Abrahams Samen seid;
 aber ihr sucht mich zu töten,
 denn meine Rede fängt nicht bei euch.
 Ich rede, was ich von meinem Vater gesehen habe; so tut ihr,
@@ -1202,7 +1202,7 @@ darum hört ihr nicht, denn ihr seid nicht von Gott.
 
 48. Da antworteten die Juden und sprachen zu ihm:
 Sagen wir nicht recht,
-daß du ein Samariter bist und hast den Teufel?
+dass du ein Samariter bist und hast den Teufel?
 
 49-50. Jesus antwortete: Ich habe keinen Teufel,
 sondern ich ehre meinen Vater, und ihr unehret mich.
@@ -1214,7 +1214,7 @@ So jemand mein Wort wird halten,
 der wird den Tod nicht sehen ewiglich.
 
 52. Da sprachen die Juden zu ihm: Nun erkennen wir,
-daß du den Teufel hast.
+dass du den Teufel hast.
 Abraham ist gestorben und die Propheten, und du sprichst:
 "So jemand mein Wort hält,
 der wird den Tod nicht schmecken ewiglich."
@@ -1233,14 +1233,14 @@ so würde ich ein Lügner, gleichwie ihr seid.
 Aber ich kenne ihn und halte sein Wort.
 
 56. Abraham, euer Vater, ward froh,
-daß er meinen Tag sehen sollte;
+dass er meinen Tag sehen sollte;
 und er sah ihn und freute sich.
 
 57-59. Da sprachen die Juden zu ihm:
 Du bist noch nicht fünfzig Jahre alt und hast Abraham gesehen?
 Jesus sprach zu ihnen: Wahrlich, wahrlich ich sage euch:
 Ehe denn Abraham ward, bin ich.
-Da hoben sie Steine auf, daß sie auf ihn würfen.
+Da hoben sie Steine auf, dass sie auf ihn würfen.
 Aber Jesus verbarg sich und ging zum Tempel hinaus.
 
 # Kapitel 9
@@ -1248,12 +1248,12 @@ Aber Jesus verbarg sich und ging zum Tempel hinaus.
 1-2. Und Jesus ging vorüber und sah einen, der blind geboren war.
 Und seine Jünger fragten ihn und sprachen: Meister,
 wer hat gesündigt, dieser oder seine Eltern,
-daß er ist blind geboren?
+dass er ist blind geboren?
 
 3-4. Jesus antwortete:
 Es hat weder dieser gesündigt noch seine Eltern,
-sondern daß die Werke Gottes offenbar würden an ihm.
-Ich muß wirken die Werke des, der mich gesandt hat,
+sondern dass die Werke Gottes offenbar würden an ihm.
+Ich muss wirken die Werke des, der mich gesandt hat,
 solange es Tag ist; es kommt die Nacht,
 da niemand wirken kann.
 
@@ -1268,7 +1268,7 @@ gesandt) und wasche dich!
 Da ging er hin und wusch sich und kam sehend.
 
 8-9. Die Nachbarn und die ihn zuvor gesehen hatten,
-daß er ein Bettler war, sprachen: Ist dieser nicht,
+dass er ein Bettler war, sprachen: Ist dieser nicht,
 der dasaß und bettelte?
 Etliche sprachen: Er ist's, etliche aber:
 er ist ihm ähnlich. Er selbst aber sprach: Ich bin's.
@@ -1298,39 +1298,39 @@ Wie kann ein sündiger Mensch solche Zeichen tun?
 Und es ward eine Zwietracht unter ihnen.
 
 17. Sie sprachen wieder zu dem Blinden: Was sagst du von ihm,
-daß er hat deine Augen aufgetan? Er aber sprach:
+dass er hat deine Augen aufgetan? Er aber sprach:
 Er ist ein Prophet.
 
 18-19. Die Juden glaubten nicht von ihm,
-daß er blind gewesen und sehend geworden wäre,
-bis daß sie riefen die Eltern des, der sehend war geworden,
+dass er blind gewesen und sehend geworden wäre,
+bis dass sie riefen die Eltern des, der sehend war geworden,
 fragten sie und sprachen: Ist das euer Sohn,
 von welchem ihr sagt, er sei blind geboren?
 Wie ist er denn nun sehend?
 
 20-21. Seine Eltern antworteten ihnen und sprachen: Wir wissen,
-daß dieser unser Sohn ist und daß er blind geboren ist;
+dass dieser unser Sohn ist und dass er blind geboren ist;
 wie er aber nun sehend ist, wissen wir nicht;
 oder wer ihm hat seine Augen aufgetan,
 wissen wir auch nicht. Er ist alt genug, fraget ihn,
-laßt ihn selbst für sich reden.
+lasst ihn selbst für sich reden.
 
 22. Solches sagten seine Eltern;
 denn sie fürchteten sich vor den Juden.
 Denn die Juden hatten sich schon vereinigt,
 so jemand ihn für Christus bekennte,
-daß er in den Bann getan würde.
+dass er in den Bann getan würde.
 
 23-24. Darum sprachen seine Eltern: er ist alt genug,
 fraget ihn selbst.
 Da riefen sie zum andernmal den Menschen,
 der blind gewesen war, und sprachen zu ihm:
 Gib Gott die Ehre! wir wissen,
-daß dieser Mensch ein Sünder ist.
+dass dieser Mensch ein Sünder ist.
 
 25. Er antwortete und sprach: Ist er ein Sünder,
 das weiß ich nicht; eines weiß ich wohl,
-daß ich blind war und bin nun sehend.
+dass ich blind war und bin nun sehend.
 
 26-27. Da sprachen sie wieder zu ihm: Was tat er dir?
 Wie tat er deine Augen auf?
@@ -1340,36 +1340,36 @@ Wollt ihr auch seine Jünger werden?
 
 28-29. Da schalten sie ihn und sprachen: Du bist sein Jünger;
 wir aber sind Mose's Jünger.
-Wir wissen, daß Gott mit Mose geredet hat;
+Wir wissen, dass Gott mit Mose geredet hat;
 woher aber dieser ist, wissen wir nicht.
 
 30-31. Der Mensch antwortete und sprach zu ihnen:
-Das ist ein wunderlich Ding, daß ihr nicht wisset,
+Das ist ein wunderlich Ding, dass ihr nicht wisset,
 woher er sei, und er hat meine Augen aufgetan.
-Wir wissen aber, daß Gott die Sünder nicht hört;
+Wir wissen aber, dass Gott die Sünder nicht hört;
 sondern so jemand gottesfürchtig ist und tut seinen Willen,
 den hört er.
 
 32-33. Von der Welt an ist's nicht erhört,
-daß jemand einem geborenen Blinden die Augen aufgetan habe.
+dass jemand einem geborenen Blinden die Augen aufgetan habe.
 Wäre dieser nicht von Gott, er könnte nichts tun.
 
 34. Sie antworteten und sprachen zu ihm:
 Du bist ganz in Sünde geboren, und lehrst uns?
 Und stießen ihn hinaus.
 
-35. Es kam vor Jesus, daß sie ihn ausgestoßen hatten.
+35. Es kam vor Jesus, dass sie ihn ausgestoßen hatten.
 Und da er ihn fand, sprach er zu ihm:
 Glaubst du an den Sohn Gottes?
 
 36-37. Er antwortete und sprach: Herr, welcher ist's?
-auf daß ich an ihn glaube.
+auf dass ich an ihn glaube.
 Jesus sprach zu ihm: Du hast ihn gesehen,
 und der mit dir redet, der ist's.
 
 38-39. Er aber sprach: HERR, ich glaube, und betete ihn an.
 Und Jesus sprach:
-Ich bin zum Gericht auf diese Welt gekommen, auf daß,
+Ich bin zum Gericht auf diese Welt gekommen, auf dass,
 die da nicht sehen, sehend werden, und die da sehen,
 blind werden.
 
@@ -1407,15 +1407,15 @@ aber die Schafe haben ihnen nicht gehorcht.
 Ich bin die Tür; so jemand durch mich eingeht,
 der wird selig werden und wird ein und aus gehen und Weide finden.
 
-10-11. Ein Dieb kommt nur, daß er stehle, würge und umbringe.
+10-11. Ein Dieb kommt nur, dass er stehle, würge und umbringe.
 Ich bin gekommen,
-daß sie das Leben und volle Genüge haben sollen.
+dass sie das Leben und volle Genüge haben sollen.
 
 12. Ich bin der gute Hirte.
-Der gute Hirte läßt sein Leben für seine Schafe.
+Der gute Hirte lässt sein Leben für seine Schafe.
 Der Mietling aber, der nicht Hirte ist,
 des die Schafe nicht eigen sind,
-sieht den Wolf kommen und verläßt die Schafe und flieht;
+sieht den Wolf kommen und verlässt die Schafe und flieht;
 und der Wolf erhascht und zerstreut die Schafe.
 
 13-15. Der Mietling aber flieht;
@@ -1426,12 +1426,12 @@ Und ich lasse mein Leben für die Schafe.
 
 16. Und ich habe noch andere Schafe,
 die sind nicht aus diesem Stalle;
-und dieselben muß ich herführen,
+und dieselben muss ich herführen,
 und sie werden meine Stimme hören,
 und wird eine Herde und ein Hirte werden.
 
-17-18. Darum liebt mich mein Vater, daß ich mein Leben lasse,
-auf daß ich's wiedernehme.
+17-18. Darum liebt mich mein Vater, dass ich mein Leben lasse,
+auf dass ich's wiedernehme.
 Niemand nimmt es von mir,
 sondern ich lasse es von mir selber. Ich habe Macht,
 es zu lassen, und habe Macht, es wiederzunehmen.
@@ -1467,14 +1467,14 @@ und niemand kann sie aus meines Vaters Hand reißen.
 Ich und der Vater sind eins.
 
 31-32. Da hoben die Juden abermals Steine auf,
-daß sie ihn steinigten.
+dass sie ihn steinigten.
 Jesus antwortete ihnen:
 Viel gute Werke habe ich euch erzeigt von meinem Vater;
 um welches Werk unter ihnen steinigt ihr mich?
 
 33. Die Juden antworteten ihm und sprachen:
 Um des guten Werks willen steinigen wir dich nicht,
-sondern um der Gotteslästerung willen und daß du ein Mensch
+sondern um der Gotteslästerung willen und dass du ein Mensch
 bist und machst dich selbst zu Gott.
 
 34-35. Jesus antwortete ihnen:
@@ -1485,13 +1485,13 @@ und die Schrift kann doch nicht gebrochen werden,
 
 36-37. sprecht ihr denn zu dem,
 den der Vater geheiligt und in die Welt gesandt hat:
-"Du lästerst Gott", darum daß ich sage: Ich bin Gottes Sohn?
+"Du lästerst Gott", darum dass ich sage: Ich bin Gottes Sohn?
 Tue ich nicht die Werke meines Vaters, so glaubet mir nicht;
 
 38. tue ich sie aber, glaubet doch den Werken,
 wollt ihr mir nicht glauben,
-auf daß ihr erkennet und glaubet,
-daß der Vater in mir ist und ich in ihm.
+auf dass ihr erkennet und glaubet,
+dass der Vater in mir ist und ich in ihm.
 
 39-40. Sie suchten abermals ihn zu greifen;
 aber er entging ihnen aus ihren Händen
@@ -1516,13 +1516,13 @@ war krank.)
 HERR, siehe, den du liebhast, der liegt krank.
 Da Jesus das hörte, sprach er:
 Die Krankheit ist nicht zum Tode, sondern zur Ehre Gottes,
-daß der Sohn Gottes dadurch geehrt werde.
+dass der Sohn Gottes dadurch geehrt werde.
 Jesus aber hatte Martha lieb und ihre Schwester und Lazarus.
 
-6-7. Als er nun hörte, daß er krank war,
+6-7. Als er nun hörte, dass er krank war,
 blieb er zwei Tage an dem Ort, da er war.
 Darnach spricht er zu seinen Jüngern:
-Laßt uns wieder nach Judäa ziehen!
+Lasst uns wieder nach Judäa ziehen!
 
 8. Seine Jünger sprachen zu ihm: Meister,
 jenes Mal wollten die Juden dich steinigen,
@@ -1536,7 +1536,7 @@ denn es ist kein Licht in ihm.
 
 11. Solches sagte er, und darnach spricht er zu ihnen: Lazarus,
 unser Freund, schläft; aber ich gehe hin,
-daß ich ihn auferwecke.
+dass ich ihn auferwecke.
 
 12-14. Da sprachen seine Jünger: HERR, schläft er,
 so wird's besser mit ihm.
@@ -1545,29 +1545,29 @@ er redete vom leiblichen Schlaf.
 Da sagte es ihnen Jesus frei heraus: Lazarus ist gestorben;
 
 15. und ich bin froh um euretwillen,
-daß ich nicht dagewesen bin, auf daß ihr glaubt.
-Aber laßt uns zu ihm ziehen!
+dass ich nicht dagewesen bin, auf dass ihr glaubt.
+Aber lasst uns zu ihm ziehen!
 
 16-18. Da sprach Thomas, der genannt ist Zwilling, zu den Jüngern:
-Laßt uns mitziehen, daß wir mit ihm sterben!
+Lasst uns mitziehen, dass wir mit ihm sterben!
 Da kam Jesus und fand ihn,
-daß er schon vier Tage im Grabe gelegen hatte.
+dass er schon vier Tage im Grabe gelegen hatte.
 Bethanien aber war nahe bei Jerusalem,
 bei fünfzehn Feld Weges;
 
 19-21. und viele Juden waren zu Martha und Maria gekommen,
 sie zu trösten über ihren Bruder.
-Als Martha nun hörte, daß Jesus kommt,
+Als Martha nun hörte, dass Jesus kommt,
 geht sie ihm entgegen; Maria aber blieb daheim sitzen.
 Da sprach Martha zu Jesus: HERR, wärest du hier gewesen,
 mein Bruder wäre nicht gestorben!
 
-22-23. Aber ich weiß auch noch, daß, was du bittest von Gott,
+22-23. Aber ich weiß auch noch, dass, was du bittest von Gott,
 das wird dir Gott geben.
 Jesus spricht zu ihr: Dein Bruder soll auferstehen.
 
 24-25. Martha spricht zu ihm: Ich weiß wohl,
-daß er auferstehen wird in der Auferstehung am Jüngsten Tage.
+dass er auferstehen wird in der Auferstehung am Jüngsten Tage.
 Jesus spricht zu ihr:
 Ich bin die Auferstehung und das Leben. Wer an mich glaubt,
 der wird leben, ob er gleich stürbe;
@@ -1575,7 +1575,7 @@ der wird leben, ob er gleich stürbe;
 26-27. und wer da lebet und glaubet an mich,
 der wird nimmermehr sterben. Glaubst du das?
 Sie spricht zu ihm: HERR, ja, ich glaube,
-daß du bist Christus, der Sohn Gottes,
+dass du bist Christus, der Sohn Gottes,
 der in die Welt gekommen ist.
 
 28. Und da sie das gesagt hatte,
@@ -1589,9 +1589,9 @@ sondern war noch an dem Ort,
 da ihm Martha war entgegengekommen.)
 
 31. Die Juden, die bei ihr im Haus waren und sie trösteten,
-da sie sahen Maria, daß sie eilend aufstand und hinausging,
+da sie sahen Maria, dass sie eilend aufstand und hinausging,
 folgten sie ihr nach und sprachen: Sie geht hin zum Grabe,
-daß sie daselbst weine.
+dass sie daselbst weine.
 
 32. Als nun Maria kam, da Jesus war, und sah ihn,
 fiel sie zu seinen Füßen und sprach zu ihm: HERR,
@@ -1607,7 +1607,7 @@ HERR, komm und sieh es!
 Da sprachen die Juden: Siehe, wie hat er ihn so liebgehabt!
 Etliche aber unter ihnen sprachen: Konnte,
 der den Blinden die Augen aufgetan hat, nicht verschaffen,
-daß auch dieser nicht stürbe?
+dass auch dieser nicht stürbe?
 
 38-39. Da ergrimmte Jesus abermals in sich selbst und kam zum Grabe.
 Es war aber eine Kluft, und ein Stein daraufgelegt.
@@ -1621,10 +1621,10 @@ du würdest die Herrlichkeit Gottes sehen?
 
 41-42. Da hoben sie den Stein ab, da der Verstorbene lag.
 Jesus aber hob seine Augen empor und sprach: Vater,
-ich danke dir, daß du mich erhört hast.
-Doch ich weiß, daß du mich allezeit hörst;
+ich danke dir, dass du mich erhört hast.
+Doch ich weiß, dass du mich allezeit hörst;
 aber um des Volkes willen, das umhersteht, sage ich's,
-daß sie glauben, du habest mich gesandt.
+dass sie glauben, du habest mich gesandt.
 
 43-44. Da er das gesagt hatte, rief er mit lauter Stimme: Lazarus,
 komm heraus!
@@ -1648,13 +1648,13 @@ Ihr wisset nichts,
 
 50-51. bedenket auch nichts;
 es ist uns besser ein Mensch sterbe für das Volk,
-denn daß das ganze Volk verderbe.
+denn dass das ganze Volk verderbe.
 (Solches aber redete er nicht von sich selbst,
 sondern weil er desselben Jahres Hoherpriester war,
 weissagte er. Denn Jesus sollte sterben für das Volk;
 
 52-53. und nicht für das Volk allein,
-sondern daß er auch die Kinder Gottes, die zerstreut waren,
+sondern dass er auch die Kinder Gottes, die zerstreut waren,
 zusammenbrächte.)
 Von dem Tage an ratschlagten sie, wie sie ihn töteten.
 
@@ -1665,13 +1665,13 @@ und hatte sein Wesen daselbst mit seinen Jüngern.
 
 55-56. Es war aber nahe das Ostern der Juden;
 und es gingen viele aus der Gegend hinauf gen Jerusalem vor Ostern,
-daß sie sich reinigten.
+dass sie sich reinigten.
 Da standen sie und fragten nach Jesus und redeten miteinander im Tempel:
-Was dünkt euch, daß er nicht kommt auf das Fest?
+Was dünkt euch, dass er nicht kommt auf das Fest?
 
 57. Es hatten aber die Hohenpriester und Pharisäer lassen ein Gebot ausgehen:
-so jemand wüßte, wo er wäre, daß er's anzeige,
-daß sie ihn griffen.
+so jemand wüsste, wo er wäre, dass er's anzeige,
+dass sie ihn griffen.
 
 # Kapitel 12
 
@@ -1691,26 +1691,26 @@ Ischariot, der ihn hernach verriet:
 Warum ist diese Salbe nicht verkauft um dreihundert Groschen
 und den Armen gegeben?
 
-6. Das sagte er aber nicht, daß er nach den Armen fragte;
+6. Das sagte er aber nicht, dass er nach den Armen fragte;
 sondern er war ein Dieb und hatte den Beutel und trug,
 was gegeben ward.
 
-7-8. Da sprach Jesus: Laß sie in Frieden!
+7-8. Da sprach Jesus: Lass sie in Frieden!
 Solches hat sie behalten zum Tage meines Begräbnisses.
 Denn Arme habt ihr allezeit bei euch;
 mich aber habt ihr nicht allezeit.
 
-9-10. Da erfuhr viel Volks der Juden, daß er daselbst war;
+9-10. Da erfuhr viel Volks der Juden, dass er daselbst war;
 und sie kamen nicht um Jesu willen allein,
-sondern daß sie auch Lazarus sähen,
+sondern dass sie auch Lazarus sähen,
 welchen er von den Toten auferweckt hatte.
 Aber die Hohenpriester trachteten darnach,
-daß sie auch Lazarus töteten;
+dass sie auch Lazarus töteten;
 
 11-13. denn um seinetwillen gingen viele Juden hin und glaubten an Jesus.
 Des andern Tages, da viel Volks, das aufs Fest gekommen war,
-hörte, daß Jesus käme gen Jerusalem,
-nahmen sie Palmenzweige und gingen hinaus ihm entgegen und schrieen:
+hörte, dass Jesus käme gen Jerusalem,
+nahmen sie Palmenzweige und gingen hinaus ihm entgegen und schrien:
 Hosianna! Gelobt sei, der da kommt in dem Namen des HERRN,
 der König von Israel!
 
@@ -1721,7 +1721,7 @@ dein König kommt, reitend auf einem Eselsfüllen."
 
 16-17. Solches verstanden seine Jünger zuvor nicht;
 sondern da Jesus verklärt ward, da dachten sie daran,
-daß solches von ihm geschrieben war und sie solches ihm getan hatten.
+dass solches von ihm geschrieben war und sie solches ihm getan hatten.
 Das Volk aber, das mit ihm war,
 da er Lazarus aus dem Grabe rief und von den Toten auferweckte,
 rühmte die Tat.
@@ -1729,24 +1729,24 @@ rühmte die Tat.
 18-19. Darum ging ihm auch das Volk entgegen, da sie hörten,
 er hätte solches Zeichen getan.
 Die Pharisäer aber sprachen untereinander: Ihr sehet,
-daß ihr nichts ausrichtet; siehe, alle Welt läuft ihm nach!
+dass ihr nichts ausrichtet; siehe, alle Welt läuft ihm nach!
 
 20-22. Es waren aber etliche Griechen unter denen,
-die hinaufgekommen waren, daß sie anbeten auf dem Fest.
+die hinaufgekommen waren, dass sie anbeten auf dem Fest.
 Die traten zu Philippus, der von Bethsaida aus Galiläa war,
 baten ihn und sprachen: Herr, wir wollten Jesum gerne sehen.
 Philippus kommt und sagt es Andreas,
 und Philippus und Andreas sagten's weiter Jesus.
 
 23-24. Jesus aber antwortete ihnen und sprach:
-Die Zeit ist gekommen, daß des Menschen Sohn verklärt werde.
+Die Zeit ist gekommen, dass des Menschen Sohn verklärt werde.
 Wahrlich, wahrlich ich sage euch: Es sei denn,
-daß das Weizenkorn in die Erde falle und ersterbe,
+dass das Weizenkorn in die Erde falle und ersterbe,
 so bleibt's allein; wo es aber erstirbt,
 so bringt es viele Früchte.
 
 25-26. Wer sein Leben liebhat, der wird's verlieren;
-und wer sein Leben auf dieser Welt haßt,
+und wer sein Leben auf dieser Welt hasst,
 der wird's erhalten zum ewigen Leben.
 Wer mir dienen will, der folge mir nach; und wo ich bin,
 da soll mein Diener auch sein. Und wer mir dienen wird,
@@ -1772,50 +1772,50 @@ so will ich sie alle zu mir ziehen.
 welches Todes er sterben würde.)
 
 34. Da antwortete ihm das Volk: Wir haben gehört im Gesetz,
-daß Christus ewiglich bleibe; und wie sagst du denn:
-"Des Menschen Sohn muß erhöht werden"?
+dass Christus ewiglich bleibe; und wie sagst du denn:
+"Des Menschen Sohn muss erhöht werden"?
 Wer ist dieser Menschensohn?
 
 35. Da sprach Jesus zu ihnen:
 Es ist das Licht noch eine kleine Zeit bei euch. Wandelt,
 dieweil ihr das Licht habt,
-daß euch die Finsternis nicht überfalle.
+dass euch die Finsternis nicht überfalle.
 Wer in der Finsternis wandelt, der weiß nicht,
 wo er hingeht.
 
 36-37. Glaubet an das Licht, dieweil ihr es habt,
-auf daß ihr des Lichtes Kinder seid.
+auf dass ihr des Lichtes Kinder seid.
 Solches redete Jesus und ging weg und verbarg sich vor ihnen.
 Und ob er wohl solche Zeichen vor ihnen getan hatte,
 glaubten sie doch nicht an ihn,
 
-38. auf daß erfüllet werde der Spruch des Propheten Jesaja,
+38. auf dass erfüllet werde der Spruch des Propheten Jesaja,
 den er sagte: "HERR, wer glaubt unserm Predigen?
 Und wem ist der Arm des HERRN offenbart?"
 
 39-40. Darum konnten sie nicht glauben, denn Jesaja sagte abermals:
 "Er hat ihre Augen verblendet und ihr Herz verstockt,
-daß sie mit den Augen nicht sehen noch mit dem Herzen
+dass sie mit den Augen nicht sehen noch mit dem Herzen
 vernehmen und sich bekehren und ich ihnen hülfe."
 
 41-43. Solches sagte Jesaja,
 da er seine Herrlichkeit sah und redete von ihm.
 Doch auch der Obersten glaubten viele an ihn;
 aber um der Pharisäer willen bekannten sie's nicht,
-daß sie nicht in den Bann getan würden.
+dass sie nicht in den Bann getan würden.
 Denn sie hatten lieber die Ehre bei den Menschen als die Ehre bei Gott.
 
 44-46. Jesus aber rief und sprach: Wer an mich glaubt,
 der glaubt nicht an mich, sondern an den,
 der mich gesandt hat.
 Und wer mich sieht, der sieht den, der mich gesandt hat.
-Ich bin gekommen in die Welt ein Licht, auf daß,
+Ich bin gekommen in die Welt ein Licht, auf dass,
 wer an mich glaubt, nicht in der Finsternis bleibe.
 
 47. Und wer meine Worte hört, und glaubt nicht,
 den werde ich nicht richten; denn ich bin nicht gekommen,
-daß ich die Welt richte,
-sondern daß ich die Welt selig mache.
+dass ich die Welt richte,
+sondern dass ich die Welt selig mache.
 
 48. Wer mich verachtet und nimmt meine Worte nicht auf,
 der hat schon seinen Richter; das Wort,
@@ -1825,28 +1825,28 @@ das wird ihn richten am Jüngsten Tage.
 49-50. Denn ich habe nicht von mir selber geredet;
 sondern der Vater, der mich gesandt hat,
 der hat mir ein Gebot gegeben, was ich tun und reden soll.
-Und ich weiß, daß sein Gebot ist das ewige Leben. Darum,
+Und ich weiß, dass sein Gebot ist das ewige Leben. Darum,
 was ich rede, das rede ich also,
 wie mir der Vater gesagt hat.
 
 # Kapitel 13
 
 1. Vor dem Fest aber der Ostern, da Jesus erkannte,
-daß seine Zeit gekommen war,
-daß er aus dieser Welt ginge zum Vater:
+dass seine Zeit gekommen war,
+dass er aus dieser Welt ginge zum Vater:
 wie hatte er geliebt die Seinen, die in der Welt waren,
 so liebte er sie bis ans Ende.
 
 2-3. Und beim Abendessen, da schon der Teufel hatte dem Judas,
 Simons Sohn, dem Ischariot, ins Herz gegeben,
-daß er ihn verriete,
-und Jesus wußte,
-daß ihm der Vater alles in seine Hände gegeben und daß er
+dass er ihn verriete,
+und Jesus wusste,
+dass ihm der Vater alles in seine Hände gegeben und dass er
 von Gott gekommen war und zu Gott ging:
 
 4-5. stand er von Abendmahl auf,
 legte seine Kleider ab und nahm einen Schurz und umgürtete sich.
-Darnach goß er Wasser in ein Becken, hob an,
+Darnach goss er Wasser in ein Becken, hob an,
 den Jüngern die Füße zu waschen,
 und trocknete sie mit dem Schurz, damit er umgürtet war.
 
@@ -1867,7 +1867,7 @@ bedarf nichts denn die Füße waschen,
 sondern er ist ganz rein. Und ihr seid rein,
 aber nicht alle.
 
-11-12. (Denn er wußte seinen Verräter wohl; darum sprach er:
+11-12. (Denn er wusste seinen Verräter wohl; darum sprach er:
 Ihr seid nicht alle rein.)
 Da er nun ihre Füße gewaschen hatte,
 nahm er wieder seine Kleider und setzte sich wieder nieder
@@ -1880,7 +1880,7 @@ So nun ich, euer HERR und Meister,
 euch die Füße gewaschen habe,
 so sollt ihr auch euch untereinander die Füße waschen.
 
-15-17. Ein Beispiel habe ich euch gegeben, daß ihr tut,
+15-17. Ein Beispiel habe ich euch gegeben, dass ihr tut,
 wie ich euch getan habe.
 Wahrlich, wahrlich ich sage euch:
 Der Knecht ist nicht größer denn sein Herr,
@@ -1889,10 +1889,10 @@ So ihr solches wisset, selig seid ihr, so ihr's tut.
 
 18-19. Nicht sage ich von euch allen; ich weiß,
 welche ich erwählt habe.
-Aber es muß die Schrift erfüllt werden:
+Aber es muss die Schrift erfüllt werden:
 "Der mein Brot isset, der tritt mich mit Füßen."
-Jetzt sage ich's euch, ehe denn es geschieht, auf daß,
-wenn es geschehen ist, ihr glaubt, daß ich es bin.
+Jetzt sage ich's euch, ehe denn es geschieht, auf dass,
+wenn es geschehen ist, ihr glaubt, dass ich es bin.
 
 20. Wahrlich, wahrlich ich sage euch: Wer aufnimmt,
 so ich jemand senden werde, der nimmt mich auf;
@@ -1909,7 +1909,7 @@ Es war aber einer unter seinen Jüngern,
 der zu Tische saß an der Brust Jesu,
 welchen Jesus liebhatte.
 
-24-25. Dem winkte Simon Petrus, daß er forschen sollte,
+24-25. Dem winkte Simon Petrus, dass er forschen sollte,
 wer es wäre, von dem er sagte.
 Denn derselbe lag an der Brust Jesu, und er sprach zu ihm:
 HERR, wer ist's?
@@ -1921,10 +1921,10 @@ Simons Sohn, dem Ischariot.
 Und nach dem Bissen fuhr der Satan in ihn.
 Da sprach Jesus zu ihm: Was du tust, das tue bald!
 
-28-30. Das aber wußte niemand am Tische, wozu er's ihm sagte.
+28-30. Das aber wusste niemand am Tische, wozu er's ihm sagte.
 Etliche meinten, dieweil Judas den Beutel hatte,
 Jesus spräche zu ihm: Kaufe was uns not ist auf das Fest!
-oder daß er den Armen etwas gäbe.
+oder dass er den Armen etwas gäbe.
 Da er nun den Bissen genommen hatte, ging er alsbald hinaus.
 Und es war Nacht.
 
@@ -1940,10 +1940,10 @@ Ihr werdet mich suchen; und wie ich zu den Juden sagte:
 sage ich jetzt auch euch.
 
 34-35. Ein neu Gebot gebe ich euch,
-daß ihr euch untereinander liebet,
+dass ihr euch untereinander liebet,
 wie ich euch geliebt habe,
-auf daß auch ihr einander liebhabet.
-Dabei wird jedermann erkennen, daß ihr meine Jünger seid,
+auf dass auch ihr einander liebhabet.
+Dabei wird jedermann erkennen, dass ihr meine Jünger seid,
 so ihr Liebe untereinander habt.
 
 36. Spricht Simon Petrus zu ihm: HERR, wo gehst du hin?
@@ -1970,9 +1970,9 @@ Ich gehe hin euch die Stätte zu bereiten.
 
 3-4. Und wenn ich hingehe euch die Stätte zu bereiten,
 so will ich wiederkommen und euch zu mir nehmen,
-auf daß ihr seid, wo ich bin.
-Und wo ich hin gehe, das wißt ihr,
-und den Weg wißt ihr auch.
+auf dass ihr seid, wo ich bin.
+Und wo ich hin gehe, das wisst ihr,
+und den Weg wisst ihr auch.
 
 5-6. Spricht zu ihm Thomas: HERR, wir wissen nicht,
 wo du hin gehst; und wie können wir den Weg wissen?
@@ -1990,24 +1990,24 @@ und du kennst mich nicht, Philippus? Wer mich sieht,
 der sieht den Vater; wie sprichst du denn:
 Zeige uns den Vater?
 
-10-11. Glaubst du nicht, daß ich im Vater bin und der Vater in mir?
+10-11. Glaubst du nicht, dass ich im Vater bin und der Vater in mir?
 Die Worte, die ich zu euch rede,
 die rede ich nicht von mir selbst. Der Vater aber,
 der in mir wohnt, der tut die Werke.
-Glaubet mir, daß ich im Vater und der Vater in mir ist;
+Glaubet mir, dass ich im Vater und der Vater in mir ist;
 wo nicht, so glaubet mir doch um der Werke willen.
 
 12-14. Wahrlich, wahrlich ich sage euch: Wer an mich glaubt,
 der wird die Werke auch tun, die ich tue,
 und wird größere als diese tun; denn ich gehe zum Vater.
 Und was ihr bitten werdet in meinem Namen, das will ich tun,
-auf daß der Vater geehrt werde in dem Sohne.
+auf dass der Vater geehrt werde in dem Sohne.
 Was ihr bitten werdet in meinem Namen, das will ich tun.
 
 15-16. Liebet ihr mich, so haltet ihr meine Gebote.
 Und ich will den Vater bitten,
 und er soll euch einen andern Tröster geben,
-daß er bei euch bleibe ewiglich:
+dass er bei euch bleibe ewiglich:
 
 17-18. den Geist der Wahrheit,
 welchen die Welt nicht kann empfangen;
@@ -2021,7 +2021,7 @@ so wird mich die Welt nicht mehr sehen;
 ihr aber sollt mich sehen; denn ich lebe,
 und ihr sollt auch leben.
 An dem Tage werdet ihr erkennen,
-daß ich in meinem Vater bin und ihr in mir und ich in euch.
+dass ich in meinem Vater bin und ihr in mir und ich in euch.
 
 21. Wer meine Gebote hat und hält sie, der ist es,
 der mich liebt. Wer mich aber liebt,
@@ -2029,7 +2029,7 @@ der wird von meinem Vater geliebt werden,
 und ich werde ihn lieben und mich ihm offenbaren.
 
 22-23. Spricht zu ihm Judas, nicht der Ischariot: HERR, was ist's,
-daß du dich uns willst offenbaren und nicht der Welt?
+dass du dich uns willst offenbaren und nicht der Welt?
 Jesus antwortete und sprach zu ihm: Wer mich liebt,
 der wird mein Wort halten; und mein Vater wird ihn lieben,
 und wir werden zu ihm kommen und Wohnung bei ihm machen.
@@ -2049,17 +2049,17 @@ das ich euch gesagt habe.
 Nicht gebe ich euch, wie die Welt gibt.
 Euer Herz erschrecke nicht und fürchte sich nicht.
 
-28-29. Ihr habt gehört, daß ich euch gesagt habe:
+28-29. Ihr habt gehört, dass ich euch gesagt habe:
 Ich gehe hin und komme wieder zu euch. Hättet ihr mich lieb,
-so würdet ihr euch freuen, daß ich gesagt habe:
+so würdet ihr euch freuen, dass ich gesagt habe:
 "Ich gehe zum Vater"; denn der Vater ist größer als ich.
 Und nun ich es euch gesagt habe, ehe denn es geschieht,
-auf daß, wenn es nun geschehen wird, ihr glaubet.
+auf dass, wenn es nun geschehen wird, ihr glaubet.
 
 30-31. Ich werde nicht mehr viel mit euch reden;
 denn es kommt der Fürst dieser Welt, und hat nichts an mir.
-Aber auf daß die Welt erkenne,
-daß ich den Vater liebe und ich also tue,
+Aber auf dass die Welt erkenne,
+dass ich den Vater liebe und ich also tue,
 wie mir der Vater geboten hat:
 stehet auf und lasset uns von hinnen gehen.
 
@@ -2069,7 +2069,7 @@ stehet auf und lasset uns von hinnen gehen.
 und mein Vater der Weingärtner.
 Eine jeglich Rebe an mir, die nicht Frucht bringt,
 wird er wegnehmen; und eine jegliche, die da Frucht bringt,
-wird er reinigen, daß sie mehr Frucht bringe.
+wird er reinigen, dass sie mehr Frucht bringe.
 
 3-4. Ihr seid schon rein um des Wortes willen,
 das ich zu euch geredet habe.
@@ -2092,40 +2092,40 @@ so werdet ihr bitten, was ihr wollt,
 und es wird euch widerfahren.
 
 8-10. Darin wird mein Vater geehrt,
-daß ihr viel Frucht bringet und werdet meine Jünger.
+dass ihr viel Frucht bringet und werdet meine Jünger.
 Gleichwie mich mein Vater liebt, also liebe ich euch auch.
 Bleibet in meiner Liebe!
 So ihr meine Gebote haltet, so bleibet ihr in meiner Liebe,
 gleichwie ich meines Vaters Gebote halte und bleibe in seiner Liebe.
 
 11-13. Solches rede ich zu euch,
-auf daß meine Freude in euch bleibe und eure Freude vollkommen werde.
-Das ist mein Gebot, daß ihr euch untereinander liebet,
+auf dass meine Freude in euch bleibe und eure Freude vollkommen werde.
+Das ist mein Gebot, dass ihr euch untereinander liebet,
 gleichwie ich euch liebe.
 Niemand hat größere Liebe denn die,
-daß er sein Leben läßt für seine Freunde.
+dass er sein Leben lässt für seine Freunde.
 
 14-15. Ihr seid meine Freunde, so ihr tut, was ich euch gebiete.
-Ich sage hinfort nicht, daß ihr Knechte seid;
+Ich sage hinfort nicht, dass ihr Knechte seid;
 denn ein Knecht weiß nicht, was sein Herr tut.
-Euch aber habe ich gesagt, daß ihr Freunde seid; denn alles,
+Euch aber habe ich gesagt, dass ihr Freunde seid; denn alles,
 was ich habe von meinem Vater gehört,
 habe ich euch kundgetan.
 
 16. Ihr habt mich nicht erwählt;
 sondern ich habe euch erwählt und gesetzt,
-daß ihr hingeht und Frucht bringt und eure Frucht bleibe,
-auf daß, so ihr den Vater bittet in meinem Namen,
+dass ihr hingeht und Frucht bringt und eure Frucht bleibe,
+auf dass, so ihr den Vater bittet in meinem Namen,
 er's euch gebe.
 
-17-18. Das gebiete ich euch, daß ihr euch untereinander liebet.
-So euch die Welt haßt, so wisset,
-daß sie mich vor euch gehaßt hat.
+17-18. Das gebiete ich euch, dass ihr euch untereinander liebet.
+So euch die Welt hasst, so wisset,
+dass sie mich vor euch gehasst hat.
 
 19. Wäret ihr von der Welt, so hätte die Welt das Ihre lieb;
 weil ihr aber nicht von der Welt seid,
 sondern ich habe euch von der Welt erwählt,
-darum haßt euch die Welt.
+darum hasst euch die Welt.
 
 20. Gedenket an mein Wort, das ich euch gesagt habe:
 "Der Knecht ist nicht größer denn sein Herr." Haben sie mich verfolgt,
@@ -2140,13 +2140,13 @@ so hätten sie keine Sünde;
 nun aber können sie nichts vorwenden,
 ihre Sünde zu entschuldigen.
 
-23-24. Wer mich haßt, der haßt auch meinen Vater.
+23-24. Wer mich hasst, der hasst auch meinen Vater.
 Hätte ich nicht die Werke getan unter ihnen,
 die kein anderer getan hat, so hätten sie keine Sünde;
 nun aber haben sie es gesehen und hassen doch beide,
 mich und den Vater.
 
-25-26. Doch daß erfüllet werde der Spruch,
+25-26. Doch dass erfüllet werde der Spruch,
 in ihrem Gesetz geschrieben: "Sie hassen mich ohne Ursache."
 Wenn aber der Tröster kommen wird,
 welchen ich euch senden werde vom Vater,
@@ -2158,16 +2158,16 @@ denn ihr seid von Anfang bei mir gewesen.
 
 # Kapitel 16
 
-1-3. Solches habe ich zu euch geredet, daß ihr euch nicht ärgert.
+1-3. Solches habe ich zu euch geredet, dass ihr euch nicht ärgert.
 Sie werden euch in den Bann tun. Es kommt aber die Zeit,
-daß wer euch tötet, wird meinen,
+dass wer euch tötet, wird meinen,
 er tue Gott einen Dienst daran.
 Und solches werden sie euch darum tun,
-daß sie weder meinen Vater noch mich erkennen.
+dass sie weder meinen Vater noch mich erkennen.
 
 4. Aber solches habe ich zu euch geredet, auf das,
 wenn die Zeit kommen wird, ihr daran gedenket,
-daß ich's euch gesagt habe.
+dass ich's euch gesagt habe.
 Solches aber habe ich von Anfang nicht gesagt;
 denn ich war bei euch.
 
@@ -2177,18 +2177,18 @@ Sondern weil ich solches geredet habe,
 ist euer Herz voll Trauerns geworden.
 
 7. Aber ich sage euch die Wahrheit: es ist euch gut,
-daß ich hingehe. Denn so ich nicht hingehe,
+dass ich hingehe. Denn so ich nicht hingehe,
 so kommt der Tröster nicht zu euch; so ich aber gehe,
 will ich ihn zu euch senden.
 
 8-10. Und wenn derselbe kommt,
 wird er die Welt strafen um die Sünde und um die
 Gerechtigkeit und um das Gericht:
-um die Sünde, daß sie nicht glauben an mich;
+um die Sünde, dass sie nicht glauben an mich;
 um die Gerechtigkeit aber,
-daß ich zum Vater gehe und ihr mich hinfort nicht sehet;
+dass ich zum Vater gehe und ihr mich hinfort nicht sehet;
 
-11-12. um das Gericht, daß der Fürst dieser Welt gerichtet ist.
+11-12. um das Gericht, dass der Fürst dieser Welt gerichtet ist.
 Ich habe euch noch viel zu sagen;
 aber ihr könnt es jetzt nicht tragen.
 
@@ -2215,9 +2215,9 @@ so werdet ihr mich sehen, und: Ich gehe zum Vater?
 Da sprachen sie: Was ist das, was er sagt: Über ein kleines?
 Wir wissen nicht, was er redet.
 
-19. Da merkte Jesus, daß sie ihn fragen wollten,
+19. Da merkte Jesus, dass sie ihn fragen wollten,
 und sprach zu ihnen: Davon fragt ihr untereinander,
-daß ich gesagt habe: Über ein kleines,
+dass ich gesagt habe: Über ein kleines,
 so werdet ihr mich nicht sehen; und aber über ein kleines,
 so werdet ihr mich sehen.
 
@@ -2230,7 +2230,7 @@ doch eure Traurigkeit soll in Freude verkehrt werden.
 denn ihre Stunde ist gekommen.
 Wenn sie aber das Kind geboren hat,
 denkt sie nicht mehr an die Angst um der Freude willen,
-daß der Mensch zur Welt geboren ist.
+dass der Mensch zur Welt geboren ist.
 
 22. Und ihr habt auch nun Traurigkeit;
 aber ich will euch wiedersehen,
@@ -2242,55 +2242,55 @@ wahrlich ich sage euch:
 So ihr den Vater etwas bitten werdet in meinem Namen,
 so wird er's euch geben.
 Bisher habt ihr nichts gebeten in meinem Namen. Bittet,
-so werdet ihr nehmen, daß eure Freude vollkommen sei.
+so werdet ihr nehmen, dass eure Freude vollkommen sei.
 
 25. Solches habe ich zu euch durch Sprichwörter geredet.
 Es kommt aber die Zeit,
-daß ich nicht mehr durch Sprichwörter mit euch reden werde,
+dass ich nicht mehr durch Sprichwörter mit euch reden werde,
 sondern euch frei heraus verkündigen von meinem Vater.
 
 26-27. An dem Tage werdet ihr bitten in meinem Namen.
 Und ich sage euch nicht,
-daß ich den Vater für euch bitten will;
+dass ich den Vater für euch bitten will;
 denn er selbst, der Vater, hat euch lieb,
-darum daß ihr mich liebet und glaubet,
-daß ich von Gott ausgegangen bin.
+darum dass ihr mich liebet und glaubet,
+dass ich von Gott ausgegangen bin.
 
 28-29. Ich bin vom Vater ausgegangen und gekommen in die Welt;
 wiederum verlasse ich die Welt und gehe zum Vater.
 Sprechen zu ihm seine Jünger: Siehe,
 nun redest du frei heraus und sagst kein Sprichwort.
 
-30. Nun wissen wir, daß du alle Dinge weißt und bedarfst nicht,
-daß dich jemand frage; darum glauben wir,
-daß du von Gott ausgegangen bist.
+30. Nun wissen wir, dass du alle Dinge weißt und bedarfst nicht,
+dass dich jemand frage; darum glauben wir,
+dass du von Gott ausgegangen bist.
 
 31-32. Jesus antwortete ihnen: Jetzt glaubet ihr?
 Siehe, es kommt die Stunde und ist schon gekommen,
-daß ihr zerstreut werdet, ein jeglicher in das Seine,
+dass ihr zerstreut werdet, ein jeglicher in das Seine,
 und mich allein lasset. Aber ich bin nicht allein,
 denn der Vater ist bei mir.
 
 33. Solches habe ich mit euch geredet,
-daß ihr in mir Frieden habet. In der Welt habt ihr Angst;
+dass ihr in mir Frieden habet. In der Welt habt ihr Angst;
 aber seid getrost, ich habe die Welt überwunden.
 
 # Kapitel 17
 
 1. Solches redete Jesus,
 und hob seine Augen auf gen Himmel und sprach: Vater,
-die Stunde ist da, daß du deinen Sohn verklärest,
-auf daß dich dein Sohn auch verkläre;
+die Stunde ist da, dass du deinen Sohn verklärest,
+auf dass dich dein Sohn auch verkläre;
 
 2-3. Gleichwie du ihm Macht hast gegeben über alles Fleisch,
-auf daß er das ewige Leben gebe allen,
+auf dass er das ewige Leben gebe allen,
 die du ihm gegeben hast.
-Das ist aber das ewige Leben, daß sie dich,
+Das ist aber das ewige Leben, dass sie dich,
 der du allein wahrer Gott bist, und den du gesandt hast,
 Jesum Christum, erkennen.
 
 4-5. Ich habe dich verklärt auf Erden und vollendet das Werk,
-das du mir gegeben hast, daß ich es tun sollte.
+das du mir gegeben hast, dass ich es tun sollte.
 Und nun verkläre mich du, Vater,
 bei dir selbst mit der Klarheit, die ich bei dir hatte,
 ehe die Welt war.
@@ -2299,13 +2299,13 @@ ehe die Welt war.
 die du mir von der Welt gegeben hast. Sie waren dein,
 und du hast sie mir gegeben,
 und sie haben dein Wort behalten.
-Nun wissen sie, daß alles, was du mir gegeben hast,
+Nun wissen sie, dass alles, was du mir gegeben hast,
 sei von dir.
 
 8. Denn die Worte, die du mir gegeben hast,
 habe ich ihnen gegeben;
 und sie haben's angenommen und erkannt wahrhaftig,
-daß sie glauben, daß du mich gesandt hast.
+dass sie glauben, dass du mich gesandt hast.
 
 9-10. Ich bitte für sie und bitte nicht für die Welt,
 sondern für die, die du mir gegeben hast;
@@ -2316,20 +2316,20 @@ das ist mein; und ich bin in ihnen verklärt.
 11. Und ich bin nicht mehr in der Welt;
 sie aber sind in der Welt, und ich komme zu dir.
 Heiliger Vater, erhalte sie in deinem Namen,
-die du mir gegeben hast, daß sie eins seien gleichwie wir.
+die du mir gegeben hast, dass sie eins seien gleichwie wir.
 
 12-13. Dieweil ich bei ihnen war in der Welt,
 erhielt ich sie in deinem Namen. Die du mir gegeben hast,
 die habe ich bewahrt, und ist keiner von ihnen verloren,
-als das verlorene Kind, daß die Schrift erfüllet würde.
+als das verlorene Kind, dass die Schrift erfüllet würde.
 Nun aber komme ich zu dir und rede solches in der Welt,
-auf daß sie in ihnen haben meine Freude vollkommen.
+auf dass sie in ihnen haben meine Freude vollkommen.
 
-14-15. Ich habe ihnen gegeben dein Wort, und die Welt haßte sie;
+14-15. Ich habe ihnen gegeben dein Wort, und die Welt hasste sie;
 denn sie sind nicht von der Welt,
 wie ich denn auch nicht von der Welt bin.
-Ich bitte nicht, daß du sie von der Welt nehmest,
-sondern daß du sie bewahrst vor dem Übel.
+Ich bitte nicht, dass du sie von der Welt nehmest,
+sondern dass du sie bewahrst vor dem Übel.
 
 16-18. Sie sind nicht von der Welt,
 gleichwie ich auch nicht von der Welt bin.
@@ -2338,32 +2338,32 @@ Gleichwie du mich gesandt hast in die Welt,
 so sende ich sie auch in die Welt.
 
 19-20. Ich heilige mich selbst für sie,
-auf daß auch sie geheiligt seien in der Wahrheit.
+auf dass auch sie geheiligt seien in der Wahrheit.
 Ich bitte aber nicht allein für sie, sondern auch für die,
 so durch ihr Wort an mich glauben werden,
 
-21-22. auf daß sie alle eins seien, gleichwie du, Vater,
-in mir und ich in dir; daß auch sie in uns eins seien,
-auf daß die Welt glaube, du habest mich gesandt.
+21-22. auf dass sie alle eins seien, gleichwie du, Vater,
+in mir und ich in dir; dass auch sie in uns eins seien,
+auf dass die Welt glaube, du habest mich gesandt.
 Und ich habe ihnen gegeben die Herrlichkeit,
-die du mir gegeben hast, daß sie eins seien,
+die du mir gegeben hast, dass sie eins seien,
 gleichwie wir eins sind,
 
 23. ich in ihnen und du in mir,
-auf daß sie vollkommen seien in eins und die Welt erkenne,
-daß du mich gesandt hast und liebest sie,
+auf dass sie vollkommen seien in eins und die Welt erkenne,
+dass du mich gesandt hast und liebest sie,
 gleichwie du mich liebst.
 
-24. Vater, ich will, daß, wo ich bin, auch die bei mir seien,
-die du mir gegeben hast, daß sie meine Herrlichkeit sehen,
+24. Vater, ich will, dass, wo ich bin, auch die bei mir seien,
+die du mir gegeben hast, dass sie meine Herrlichkeit sehen,
 die du mir gegeben hast; denn du hast mich geliebt,
 ehe denn die Welt gegründet ward.
 
 25-26. Gerechter Vater, die Welt kennt dich nicht;
 ich aber kenne dich, und diese erkennen,
-daß du mich gesandt hast.
+dass du mich gesandt hast.
 Und ich habe ihnen deinen Namen kundgetan und will ihn kundtun,
-auf daß die Liebe, damit du mich liebst,
+auf dass die Liebe, damit du mich liebst,
 sei in ihnen und ich in ihnen.
 
 # Kapitel 18
@@ -2371,13 +2371,13 @@ sei in ihnen und ich in ihnen.
 1-2. Da Jesus solches geredet hatte,
 ging er hinaus mit seinen Jüngern über den Bach Kidron;
 da war ein Garten, darein ging Jesus und seine Jünger.
-Judas aber, der ihn verriet, wußte den Ort auch;
+Judas aber, der ihn verriet, wusste den Ort auch;
 denn Jesus versammelte sich oft daselbst mit seinen Jüngern.
 
 3-4. Da nun Judas zu sich hatte genommen die Schar und der
 Hohenpriester und Pharisäer Diener,
 kommt er dahin mit Fackeln, Lampen und mit Waffen.
-Wie nun Jesus wußte alles, was ihm begegnen sollte,
+Wie nun Jesus wusste alles, was ihm begegnen sollte,
 ging er hinaus und sprach zu ihnen: Wen suchet ihr?
 
 5. Sie antworteten ihm: Jesum von Nazareth.
@@ -2389,9 +2389,9 @@ wichen sie zurück und fielen zu Boden.
 Da fragte er sie abermals: Wen suchet ihr? Sie sprachen:
 Jesum von Nazareth.
 
-8-9. Jesus antwortete: Ich habe euch gesagt, daß ich es sei.
+8-9. Jesus antwortete: Ich habe euch gesagt, dass ich es sei.
 Suchet ihr denn mich, so lasset diese gehen!
-(Auf daß das Wort erfüllet würde, welches er sagte:
+(Auf dass das Wort erfüllet würde, welches er sagte:
 Ich habe der keinen verloren, die du mir gegeben hast.)
 
 10. Da hatte Simon Petrus ein Schwert und zog es aus und schlug
@@ -2410,7 +2410,7 @@ der war des Kaiphas Schwiegervater,
 welcher des Jahres Hoherpriester war.
 
 14-15. Es war aber Kaiphas, der den Juden riet, es wäre gut,
-daß EIN Mensch würde umgebracht für das Volk.
+dass EIN Mensch würde umgebracht für das Volk.
 Simon Petrus aber folgte Jesu nach und ein anderer Jünger.
 Dieser Jünger war den Hohenpriestern bekannt und ging mit
 Jesu hinein in des Hohenpriesters Palast.
@@ -2444,7 +2444,7 @@ die dabeistanden, Jesu einen Backenstreich und sprach:
 Sollst du dem Hohenpriester also antworten?
 
 23. Jesus antwortete: Habe ich übel geredet, so beweise es,
-daß es böse sei; habe ich aber recht geredet,
+dass es böse sei; habe ich aber recht geredet,
 was schlägst du mich?
 
 24-25. Und Hannas sandte ihn gebunden zu dem Hohenpriester Kaiphas.
@@ -2486,13 +2486,13 @@ Was hast du getan?
 36. Jesus antwortete: Mein Reich ist nicht von dieser Welt.
 Wäre mein Reich von dieser Welt,
 meine Diener würden kämpfen,
-daß ich den Juden nicht überantwortet würde;
+dass ich den Juden nicht überantwortet würde;
 aber nun ist mein Reich nicht von dannen.
 
 37. Da sprach Pilatus zu ihm: So bist du dennoch ein König?
 Jesus antwortete: Du sagst es, ich bin ein König.
 Ich bin dazu geboren und in die Welt gekommen,
-daß ich für die Wahrheit zeugen soll.
+dass ich für die Wahrheit zeugen soll.
 Wer aus der Wahrheit ist, der höret meine Stimme.
 
 38. Spricht Pilatus zu ihm: Was ist Wahrheit?
@@ -2501,9 +2501,9 @@ ging er wieder hinaus zu den Juden und spricht zu ihnen:
 Ich finde keine Schuld an ihm.
 
 39-40. Ihr habt aber eine Gewohnheit,
-daß ich euch einen auf Ostern losgebe; wollt ihr nun,
-daß ich euch der Juden König losgebe?
-Da schrieen sie wieder allesamt und sprachen: Nicht diesen,
+dass ich euch einen auf Ostern losgebe; wollt ihr nun,
+dass ich euch der Juden König losgebe?
+Da schrien sie wieder allesamt und sprachen: Nicht diesen,
 sondern Barabbas! Barabbas aber war ein Mörder.
 
 # Kapitel 19
@@ -2515,14 +2515,14 @@ und sprachen: Sei gegrüßt, lieber Judenkönig!
 und gaben ihm Backenstreiche.
 
 4. Da ging Pilatus wieder heraus und sprach zu ihnen: Sehet,
-ich führe ihn heraus zu euch, daß ihr erkennt,
-daß ich keine Schuld an ihm finde.
+ich führe ihn heraus zu euch, dass ihr erkennt,
+dass ich keine Schuld an ihm finde.
 
 5. Also ging Jesus heraus und trug eine Dornenkrone und ein Purpurkleid.
 Und er spricht zu ihnen: Sehet, welch ein Mensch!
 
 6. Da ihn die Hohenpriester und die Diener sahen,
-schrieen sie und sprachen: Kreuzige! Kreuzige!
+schrien sie und sprachen: Kreuzige! Kreuzige!
 Pilatus spricht zu ihnen:
 Nehmt ihr ihn hin und kreuzigt ihn;
 denn ich finde keine Schuld an ihm.
@@ -2535,7 +2535,7 @@ denn er hat sich selbst zu Gottes Sohn gemacht.
 und ging wieder hinein in das Richthaus und spricht zu Jesus:
 Woher bist du? Aber Jesus gab ihm keine Antwort.
 Da sprach Pilatus zu ihm: Redest du nicht mit mir?
-Weißt du nicht, daß ich Macht habe, dich zu kreuzigen,
+Weißt du nicht, dass ich Macht habe, dich zu kreuzigen,
 und Macht habe, dich loszugeben?
 
 11. Jesus antwortete: Du hättest keine Macht über mich,
@@ -2543,7 +2543,7 @@ wenn sie dir nicht wäre von obenherab gegeben; darum,
 der mich dir überantwortet hat, der hat größere Sünde.
 
 12. Von da an trachtete Pilatus, wie er ihn losließe.
-Die Juden aber schrieen und sprachen: Läßt du diesen los,
+Die Juden aber schrien und sprachen: Lässt du diesen los,
 so bist du des Kaisers Freund nicht;
 denn wer sich zum König macht, der ist wider den Kaiser.
 
@@ -2553,12 +2553,12 @@ die da heißt Hochpflaster, auf hebräisch aber Gabbatha.
 Es war aber der Rüsttag auf Ostern, um die sechste Stunde.
 Und er spricht zu den Juden: Sehet, das ist euer König!
 
-15. Sie schrieen aber: Weg, weg mit dem! kreuzige ihn!
+15. Sie schrien aber: Weg, weg mit dem! kreuzige ihn!
 Spricht Pilatus zu ihnen: Soll ich euren König kreuzigen?
 Die Hohenpriester antworteten:
 Wir haben keinen König denn den Kaiser.
 
-16-17. Da überantwortete er ihn, daß er gekreuzigt würde.
+16-17. Da überantwortete er ihn, dass er gekreuzigt würde.
 Sie nahmen aber Jesum und führten ihn ab.
 Und er trug sein Kreuz und ging hinaus zur Stätte,
 die da heißt Schädelstätte,
@@ -2577,7 +2577,7 @@ griechischer und lateinischer Sprache.
 
 21. Da sprachen die Hohenpriester der Juden zu Pilatus:
 Schreibe nicht: "Der Juden König",
-sondern daß er gesagt habe: Ich bin der Juden König.
+sondern dass er gesagt habe: Ich bin der Juden König.
 
 22. Pilatus antwortete: Was ich geschrieben habe,
 das habe ich geschrieben.
@@ -2588,9 +2588,9 @@ einem jeglichen Kriegsknecht ein Teil, dazu auch den Rock.
 Der Rock aber war ungenäht,
 von obenan gewirkt durch und durch.
 
-24. Da sprachen sie untereinander: Laßt uns den nicht zerteilen,
+24. Da sprachen sie untereinander: Lasst uns den nicht zerteilen,
 sondern darum losen, wes er sein soll.
-(Auf daß erfüllet würde die Schrift, die da sagt:
+(Auf dass erfüllet würde die Schrift, die da sagt:
 "Sie haben meine Kleider unter sich geteilt und haben über
 meinen Rock das Los geworfen.") Solches taten die
 Kriegsknechte.
@@ -2605,30 +2605,30 @@ das ist dein Sohn!
 das ist deine Mutter!
 Und von der Stunde an nahm sie der Jünger zu sich.
 
-28-29. Darnach, da Jesus wußte, daß schon alles vollbracht war,
-daß die Schrift erfüllt würde, spricht er: Mich dürstet!
+28-29. Darnach, da Jesus wusste, dass schon alles vollbracht war,
+dass die Schrift erfüllt würde, spricht er: Mich dürstet!
 Da stand ein Gefäß voll Essig.
 Sie aber füllten einen Schwamm mit Essig und legten ihn um
-einen Isop und hielten es ihm dar zum Munde.
+einen Ysop und hielten es ihm dar zum Munde.
 
 30-31. Da nun Jesus den Essig genommen hatte, sprach er:
 Es ist vollbracht! und neigte das Haupt und verschied.
 Die Juden aber, dieweil es der Rüsttag war,
-daß nicht die Leichname am Kreuze blieben den Sabbat über
+dass nicht die Leichname am Kreuze blieben den Sabbat über
 (denn desselben Sabbats Tag war groß), baten sie Pilatus,
-daß ihre Beine gebrochen und sie abgenommen würden.
+dass ihre Beine gebrochen und sie abgenommen würden.
 
 32-34. Da kamen die Kriegsknechte und brachen dem ersten die Beine und dem andern,
 der mit ihm gekreuzigt war.
 Als sie aber zu Jesus kamen und sahen,
-daß er schon gestorben war, brachen sie ihm die Beine nicht;
+dass er schon gestorben war, brachen sie ihm die Beine nicht;
 sondern der Kriegsknechte einer öffnete seine Seite mit einem Speer,
 und alsbald ging Blut und Wasser heraus.
 
 35-36. Und der das gesehen hat, der hat es bezeugt,
 und sein Zeugnis ist wahr; und dieser weiß,
-daß er die Wahrheit sagt, auf daß auch ihr glaubet.
-Denn solches ist geschehen, daß die Schrift erfüllet würde:
+dass er die Wahrheit sagt, auf dass auch ihr glaubet.
+Denn solches ist geschehen, dass die Schrift erfüllet würde:
 "Ihr sollt ihm kein Bein zerbrechen."
 
 37. Und abermals spricht eine andere Schrift: "Sie werden sehen,
@@ -2637,7 +2637,7 @@ in welchen sie gestochen haben."
 38. Darnach bat den Pilatus Joseph von Arimathia,
 der ein Jünger Jesu war,
 doch heimlich aus Furcht vor den Juden,
-daß er möchte abnehmen den Leichnam Jesu.
+dass er möchte abnehmen den Leichnam Jesu.
 Und Pilatus erlaubte es.
 Da kam er und nahm den Leichnam Jesu herab.
 
@@ -2658,7 +2658,7 @@ dieweil das Grab nahe war.
 
 1. Am ersten Tag der Woche kommt Maria Magdalena früh,
 da es noch finster war, zum Grabe und sieht,
-daß der Stein vom Grabe hinweg war.
+dass der Stein vom Grabe hinweg war.
 
 2. Da läuft sie und kommt zu Simon Petrus und zu dem andern Jünger,
 welchen Jesus liebhatte, und spricht zu ihnen:
@@ -2680,8 +2680,8 @@ zusammengewickelt, an einen besonderen Ort.
 
 8-10. Da ging auch der andere Jünger hinein,
 der am ersten zum Grabe kam, und er sah und glaubte es.
-Denn sie wußten die Schrift noch nicht,
-daß er von den Toten auferstehen müßte.
+Denn sie wussten die Schrift noch nicht,
+dass er von den Toten auferstehen müsste.
 Da gingen die Jünger wieder heim.
 
 11-12. Maria aber stand vor dem Grabe und weinte draußen.
@@ -2696,7 +2696,7 @@ und ich weiß nicht, wo sie ihn hin gelegt haben.
 
 14. Und als sie das sagte,
 wandte sie sich zurück und sieht Jesus stehen und weiß nicht,
-daß es Jesus ist.
+dass es Jesus ist.
 
 15. Spricht er zu ihr: Weib, was weinest du? Wen suchest du?
 Sie meint es sei der Gärtner, und spricht zu ihm: Herr,
@@ -2725,7 +2725,7 @@ Friede sei mit euch!
 
 20-21. Und als er das gesagt hatte,
 zeigte er ihnen die Hände und seine Seite.
-Da wurden die Jünger froh, daß sie den HERRN sahen.
+Da wurden die Jünger froh, dass sie den HERRN sahen.
 Da sprach Jesus abermals zu ihnen: Friede sei mit euch!
 Gleichwie mich der Vater gesandt hat, so sende ich euch.
 
@@ -2741,7 +2741,7 @@ war nicht bei ihnen, da Jesus kam.
 25. Da sagten die andern Jünger zu ihm:
 Wir haben den HERRN gesehen. Er aber sprach zu ihnen:
 Es sei denn,
-daß ich in seinen Händen sehe die Nägelmale und lege meinen
+dass ich in seinen Händen sehe die Nägelmale und lege meinen
 Finger in die Nägelmale und lege meine Hand in seine Seite,
 will ich's nicht glauben.
 
@@ -2762,9 +2762,9 @@ glaubest du. Selig sind, die nicht sehen und doch glauben!
 
 30-31. Auch viele andere Zeichen tat Jesus vor seinen Jüngern,
 die nicht geschrieben sind in diesem Buch.
-Diese aber sind geschrieben, daß ihr glaubet,
+Diese aber sind geschrieben, dass ihr glaubet,
 Jesus sei Christus, der Sohn Gottes,
-und daß ihr durch den Glauben das Leben habet in seinem Namen.
+und dass ihr durch den Glauben das Leben habet in seinem Namen.
 
 # Kapitel 21
 
@@ -2781,7 +2781,7 @@ Sie gingen hinaus und traten in das Schiff alsobald;
 und in derselben Nacht fingen sie nichts.
 
 4-5. Da aber jetzt Morgen war, stand Jesus am Ufer;
-aber die Jünger wußten nicht, daß es Jesus war.
+aber die Jünger wussten nicht, dass es Jesus war.
 Spricht Jesus zu ihnen: Kinder, habt ihr nichts zu essen?
 Sie antworteten ihm: Nein.
 
@@ -2791,7 +2791,7 @@ so werdet ihr finden. Da warfen sie,
 und konnten's nicht mehr ziehen vor der Menge der Fische.
 
 7. Da spricht der Jünger, welchen Jesus liebhatte, zu Petrus:
-Es ist der HERR! Da Simon Petrus hörte, daß es der HERR war,
+Es ist der HERR! Da Simon Petrus hörte, dass es der HERR war,
 gürtete er das Hemd um sich (denn er war nackt) und warf sich ins Meer.
 
 8-9. Die andern Jünger aber kamen auf dem Schiff (denn sie waren
@@ -2804,35 +2804,35 @@ sahen sie Kohlen gelegt und Fische darauf und Brot.
 die ihr jetzt gefangen habt!
 Simon Petrus stieg hinein und zog das Netz auf das Land voll großer Fische,
 hundert und dreiundfünfzig. Und wiewohl ihrer so viel waren,
-zerriß das Netz nicht.
+zerriss das Netz nicht.
 
 12. Spricht Jesus zu ihnen: Kommt und haltet das Mahl!
 Niemand aber unter den Jüngern wagte, ihn zu fragen:
-Wer bist du? denn sie wußten, daß es der HERR war.
+Wer bist du? denn sie wussten, dass es der HERR war.
 
 13-14. Da kommt Jesus und nimmt das Brot und gibt es ihnen,
 desgleichen auch die Fische.
-Das ist nun das drittemal,
-daß Jesus offenbart war seinen Jüngern,
+Das ist nun das dritte Mal,
+dass Jesus offenbart war seinen Jüngern,
 nachdem er von den Toten auferstanden war.
 
 15. Da sie nun das Mahl gehalten hatten,
 spricht Jesus zu Simon Petrus: Simon Jona,
 hast du mich lieber, denn mich diese haben?
 Er spricht zu ihm: Ja, HERR, du weißt,
-daß ich dich liebhabe. Spricht er zu ihm:
+dass ich dich liebhabe. Spricht er zu ihm:
 Weide meine Lämmer!
 
 16. Spricht er wider zum andernmal zu ihm: Simon Jona,
 hast du mich lieb? Er spricht zu ihm: Ja, HERR, du weißt,
-daß ich dich liebhabe. Spricht Jesus zu ihm:
+dass ich dich liebhabe. Spricht Jesus zu ihm:
 Weide meine Schafe!
 
-17. Spricht er zum drittenmal zu ihm: Simon Jona,
+17. Spricht er zum dritten Mal zu ihm: Simon Jona,
 hast du mich lieb? Petrus ward traurig,
-daß er zum drittenmal zu ihm sagte: Hast du mich lieb?
+dass er zum dritten Mal zu ihm sagte: Hast du mich lieb?
 und sprach zu ihm: HERR, du weißt alle Dinge, du weißt,
-daß ich dich liebhabe. Spricht Jesus zu ihm:
+dass ich dich liebhabe. Spricht Jesus zu ihm:
 Weide meine Schafe!
 
 18. Wahrlich, wahrlich ich sage dir: Da du jünger warst,
@@ -2852,16 +2852,16 @@ HERR, wer ist's, der dich verrät?
 Da Petrus diesen sah, spricht er zu Jesus: HERR,
 was soll aber dieser?
 
-22-23. Jesus spricht zu ihm: So ich will, daß er bleibe,
+22-23. Jesus spricht zu ihm: So ich will, dass er bleibe,
 bis ich komme, was geht es dich an? Folge du mir nach!
 Da ging eine Rede aus unter den Brüdern:
 Dieser Jünger stirbt nicht. Und Jesus sprach nicht zu ihm:
-"Er stirbt nicht", sondern: "So ich will, daß er bleibe,
+"Er stirbt nicht", sondern: "So ich will, dass er bleibe,
 bis ich komme, was geht es dich an?"
 
 24. Dies ist der Jünger,
 der von diesen Dingen zeugt und dies geschrieben hat;
-und wir wissen, daß sein Zeugnis wahrhaftig ist.
+und wir wissen, dass sein Zeugnis wahrhaftig ist.
 
 25. Es sind auch viele andere Dinge, die Jesus getan hat;
 so sie aber sollten eins nach dem andern geschrieben werden,

@@ -19,5 +19,5 @@ Schleicht mir ins Herz hinein.
 
 Mir ist, als ob ich die Hände
 Aufs Haupt dir legen sollt,
-Betend, daß Gott dich erhalte
+Betend, dass Gott dich erhalte
 So rein und schön und hold.

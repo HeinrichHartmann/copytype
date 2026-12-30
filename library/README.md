@@ -29,9 +29,9 @@ Id | Title | Author | Lang | Collection | Size | Source
 --- | --- | --- | --- | --- | --- | ---
 `de-matthew` | Das Evangelium nach Matthäus | Martin Luther (Lutherbibel 1912) | de | bible/new-testament | 132k | [source](https://ebible.org/Scriptures/deu1912_usfm.zip)
 `de-mark` | Das Evangelium nach Markus | Martin Luther (Lutherbibel 1912) | de | bible/new-testament | 83k | [source](https://ebible.org/Scriptures/deu1912_usfm.zip)
-`de-luke` | Das Evangelium nach Lukas | Martin Luther (Lutherbibel 1912) | de | bible/new-testament | 141k | [source](https://ebible.org/Scriptures/deu1912_usfm.zip)
-`de-john` | Das Evangelium nach Johannes | Martin Luther (Lutherbibel 1912) | de | bible/new-testament | 105k | [source](https://ebible.org/Scriptures/deu1912_usfm.zip)
-`de-psalms` | Die Psalmen | Lutherbibel 1912 | de | bible/old-testament | 228k | [source](https://ebible.org/Scriptures/deu1912_usfm.zip)
+`de-luke` | Das Evangelium nach Lukas | Martin Luther (Lutherbibel 1912) | de | bible/new-testament | 142k | [source](https://ebible.org/Scriptures/deu1912_usfm.zip)
+`de-john` | Das Evangelium nach Johannes | Martin Luther (Lutherbibel 1912) | de | bible/new-testament | 106k | [source](https://ebible.org/Scriptures/deu1912_usfm.zip)
+`de-psalms` | Die Psalmen | Lutherbibel 1912 | de | bible/old-testament | 229k | [source](https://ebible.org/Scriptures/deu1912_usfm.zip)
 `de-grimm-maerchen` | Kinder- und Hausmärchen | Brüder Grimm | de | fiction | 285k | [source](https://www.gutenberg.org/ebooks/77905)
 `de-alice-wonderland` | Alice’s Abenteuer im Wunderland | Lewis Carroll, Antonie Zimmermann | de | fiction | 147k | [source](https://www.gutenberg.org/ebooks/19778)
 `de-heine-lorelei` | Die Lorelei | Heinrich Heine | de | poetry | 1k | [source](https://www.gutenberg.org/ebooks/3498)

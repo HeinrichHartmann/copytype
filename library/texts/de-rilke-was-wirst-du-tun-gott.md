@@ -22,7 +22,7 @@ Nach mir hast du kein Haus, darin
 dich Worte, nah und warm, begrüßen.
 Es fällt von deinen müden Füßen
 die Samtsandale, die ich bin.
-Dein großer Mantel läßt dich los.
+Dein großer Mantel lässt dich los.
 Dein Blick, den ich mit meiner Wange
 warm, wie mit einem Pfühl, empfange,
 wird kommen, wird mich suchen, lange -

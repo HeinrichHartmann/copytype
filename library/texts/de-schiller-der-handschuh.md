@@ -5,7 +5,7 @@ language: de
 author: Friedrich Schiller
 collection: poetry
 source: https://de.wikisource.org/wiki/Der_Handschuh
-credits: Friedrich Schiller (1759–1805), 1797. Schreibweise der Wikisource-Vorlage. Gemeinfrei.
+credits: Friedrich Schiller (1759–1805), 1797. Rechtschreibung modernisiert. Gemeinfrei.
 cover: de-goethe-gedichte
 order: 4
 ---
@@ -20,7 +20,7 @@ Und rings auf hohem Balkone
 Die Damen in schönem Kranz.
 
 Und wie er winkt mit dem Finger,
-Aufthut sich der weite Zwinger,
+Auftut sich der weite Zwinger,
 Und hinein mit bedächtigem Schritt
 Ein Löwe tritt,
 Und sieht sich stumm
@@ -32,8 +32,8 @@ Und legt sich nieder.
 
 <!-- lint: long -->
 Und der König winkt wieder,
-Da öfnet sich behend
-Ein zweites Thor,
+Da öffnet sich behend
+Ein zweites Tor,
 Daraus rennt
 Mit wildem Sprunge
 Ein Tiger hervor,
@@ -50,11 +50,11 @@ Zur Seite nieder.
 
 <!-- lint: long -->
 Und der König winkt wieder,
-Da speit das doppelt geöfnete Haus
-Zwey Leoparden auf einmal aus,
-Die stürzen mit muthiger Kampfbegier
-Auf das Tigerthier,
-Das pakt sie mit seinen grimmigen Tatzen,
+Da speit das doppelt geöffnete Haus
+Zwei Leoparden auf einmal aus,
+Die stürzen mit mutiger Kampfbegier
+Auf das Tigertier,
+Das packt sie mit seinen grimmigen Tatzen,
 Und der Leu mit Gebrüll
 Richtet sich auf, da wirds still,
 Und herum im Kreis,
@@ -70,7 +70,7 @@ Und zu Ritter Delorges spottender Weis'
 Wendet sich Fräulein Kunigund:
 "Herr Ritter ist eure Lieb so heiß
 Wie ihr mirs schwört zu jeder Stund,
-Ey so hebt mir den Handschuh auf".
+Ei so hebt mir den Handschuh auf".
 
 Und der Ritter in schnellem Lauf
 Steigt hinab in den furchtbarn Zwinger
@@ -87,4 +87,4 @@ Er verheißt ihm sein nahes Glück -
 Empfängt ihn Fräulein Kunigunde.
 Und der Ritter sich tief verbeugend, spricht:
 Den Dank, Dame, begehr ich nicht,
-Und verläßt sie zur selben Stunde.
+Und verlässt sie zur selben Stunde.

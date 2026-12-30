@@ -43,7 +43,7 @@ Und munter fördert er die Schritte,
 Und sieht sich in des Waldes Mitte;
 Da sperren auf gedrangem Steg,
 Zwei Mörder plötzlich seinen Weg.
-Zum Kampfe muß er sich bereiten,
+Zum Kampfe muss er sich bereiten,
 Doch bald ermattet sinkt die Hand,
 Sie hat der Leier zarte Saiten,
 Doch nie des Bogens Kraft gespannt.
@@ -52,7 +52,7 @@ Er ruft die Menschen an, die Götter,
 Sein Flehen dringt zu keinem Retter;
 Wie weit er auch die Stimme schickt,
 Nichts Lebendes wird hier erblickt.
-"So muß ich hier verlassen sterben,
+"So muss ich hier verlassen sterben,
 Auf fremdem Boden, unbeweint,
 Durch böser Buben Hand verderben,
 Wo auch kein Rächer mir erscheint!"
@@ -70,7 +70,7 @@ Der nackte Leichnam wird gefunden,
 Und bald, obgleich entstellt von Wunden,
 Erkennt der Gastfreund in Korinth
 Die Züge, die ihm teuer sind.
-"Und muß ich so dich wiederfinden,
+"Und muss ich so dich wiederfinden,
 Und hoffte mit der Fichte Kranz
 Des Sängers Schläfe zu umwinden,
 Bestrahlt von seines Ruhmes Glanz!"
@@ -80,7 +80,7 @@ Versammelt bei Poseidons Feste,
 Ganz Griechenland ergreift der Schmerz,
 Verloren hat ihn jedes Herz.
 Und stürmend drängt sich zum Prytanen
-Das Volk, es fodert seine Wut,
+Das Volk, es fordert seine Wut,
 Zu rächen des Erschlagnen Manen,
 Zu sühnen mit des Mörders Blut.
 
@@ -121,7 +121,7 @@ Und horchen von dem Schaugerüste
 Des Chores grauser Melodie,
 
 Der, streng und ernst, nach alter Sitte
-Mit langsam abgemeßnem Schritte
+Mit langsam abgemessnem Schritte
 Hervortritt aus dem Hintergrund,
 Umwandelnd des Theaters Rund.
 So schreiten keine ird'schen Weiber!
@@ -159,7 +159,7 @@ Das furchtbare Geschlecht der Nacht.
 "Und glaubt er fliehend zu entspringen,
 Geflügelt sind wir da, die Schlingen
 Ihm werfend um den flücht'gen Fuß,
-Daß er zu Boden fallen muß.
+Dass er zu Boden fallen muss.
 So jagen wir ihn ohn' Ermatten,
 Versöhnen kann uns keine Reu',
 Ihn fort und fort bis zu den Schatten,
@@ -171,7 +171,7 @@ Liegt überm ganzen Hause schwer,
 Als ob die Gottheit nahe wär'.
 Und feierlich nach alter Sitte
 Umwandelnd des Theaters Rund
-Mit langsam abgemeßnem Schritte,
+Mit langsam abgemessnem Schritte,
 Verschwinden sie im Hintergrund.
 
 Und zwischen Trug und Wahrheit schwebet
@@ -213,7 +213,7 @@ Und ihn, an den's gerichtet war!"
 Doch dem war kaum das Wort entfahren,
 Möcht' er's im Busen gern bewahren;
 Umsonst! der schreckenbleiche Mund
-Macht schnell die Schuldbewußten kund.
+Macht schnell die Schuldbewussten kund.
 Man reißt und schleppt sie vor den Richter,
 Die Szene wird zum Tribunal,
 Und es gestehn die Bösewichter,

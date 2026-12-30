@@ -20,4 +20,4 @@ Kling hinaus ins Weite.
 Kling hinaus, bis an das Haus,
 Wo die Blumen sprießen.
 Wenn du eine Rose schaust,
-Sag, ich laß' sie grüßen.
+Sag, ich lass' sie grüßen.

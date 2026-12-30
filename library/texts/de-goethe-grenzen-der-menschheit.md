@@ -17,7 +17,7 @@ Heilige Vater
 Mit gelassener Hand
 Aus rollenden Wolken
 Segnende Blitze
-Ueber die Erde sä't,
+Über die Erde sä't,
 Küss' ich den letzten
 Saum seines Kleides,
 Kindliche Schauer
@@ -25,7 +25,7 @@ Treu in der Brust.
 
 Denn mit Göttern
 Soll sich nicht messen
-Irgend ein Mensch.
+Irgendein Mensch.
 Hebt er sich aufwärts,
 Und berührt
 Mit dem Scheitel die Sterne,
@@ -45,7 +45,7 @@ Sich zu vergleichen.
 
 Was unterscheidet
 Götter von Menschen?
-Daß viele Wellen
+Dass viele Wellen
 Vor jenen wandeln,
 Ein ewiger Strom:
 Uns hebt die Welle,
@@ -53,8 +53,8 @@ Verschlingt die Welle,
 Und wir versinken.
 
 Ein kleiner Ring
-Begränzt unser Leben,
+Begrenzt unser Leben,
 Und viele Geschlechter
 Reihen sich dauernd
-An ihres Daseyns
+An ihres Daseins
 Unendliche Kette.

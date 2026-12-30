@@ -5,7 +5,7 @@ language: de
 author: Friedrich Schiller
 collection: poetry
 source: https://de.wikisource.org/wiki/Ode_an_die_Freude
-credits: Friedrich Schiller (1759–1805), 1803. Schreibweise der Wikisource-Vorlage. Gemeinfrei.
+credits: Friedrich Schiller (1759–1805), 1803. Rechtschreibung modernisiert. Gemeinfrei.
 cover: de-goethe-gedichte
 order: 3
 ---
@@ -13,22 +13,22 @@ order: 3
 # An die Freude
 
 Freude, schöner Götterfunken,
-Tochter aus Elisium,
+Tochter aus Elysium,
 Wir betreten feuertrunken,
-Himmlische, dein Heiligthum.
+Himmlische, dein Heiligtum.
 Deine Zauber binden wieder,
-Was die Mode streng getheilt,
+Was die Mode streng geteilt,
 Alle Menschen werden Brüder,
 Wo dein sanfter Flügel weilt.
 
 Chor.
-Seit umschlungen Millionen!
-Diesen Kuß der ganzen Welt!
+Seid umschlungen Millionen!
+Diesen Kuss der ganzen Welt!
 Brüder - überm Sternenzelt
-Muß ein lieber Vater wohnen.
+Muss ein lieber Vater wohnen.
 
 Wem der große Wurf gelungen,
-Eines Freundes Freund zu seyn,
+Eines Freundes Freund zu sein,
 Wer ein holdes Weib errungen,
 Mische seinen Jubel ein!
 Ja - wer auch nur eine Seele
@@ -55,7 +55,7 @@ Chor.
 Ihr stürzt nieder, Millionen?
 Ahndest du den Schöpfer, Welt?
 Such ihn überm Sternenzelt,
-Ueber Sternen muß er wohnen.
+Über Sternen muss er wohnen.
 
 Freude heißt die starke Feder
 In der ewigen Natur.
@@ -70,7 +70,7 @@ Chor.
 Froh, wie seine Sonnen fliegen
 Durch des Himmels prächt'gen Plan,
 Laufet Brüder eure Bahn,
-Freudig wie ein Held zum siegen.
+Freudig wie ein Held zum Siegen.
 
 Aus der Wahrheit Feuerspiegel
 Lächelt sie den Forscher an.
@@ -78,47 +78,47 @@ Zu der Tugend steilem Hügel
 Leitet sie des Dulders Bahn.
 Auf des Glaubens Sonnenberge
 Sieht man ihre Fahnen wehn,
-Durch den Riß gesprengter Särge
+Durch den Riss gesprengter Särge
 Sie im Chor der Engel stehn.
 
 Chor.
-Duldet muthig Millionen!
+Duldet mutig Millionen!
 Duldet für die bess're Welt!
 Droben überm Sternenzelt
 Wird ein großer Gott belohnen.
 
 Göttern kann man nicht vergelten,
-Schön ist's ihnen gleich zu seyn.
-Gram und Armuth soll sich melden,
+Schön ist's ihnen gleich zu sein.
+Gram und Armut soll sich melden,
 Mit den Frohen sich erfreun.
-Groll und Rache sey vergessen,
-Unserm Todfeind sey verziehn.
-Keine Thräne soll ihn pressen,
+Groll und Rache sei vergessen,
+Unserm Todfeind sei verziehn.
+Keine Träne soll ihn pressen,
 Keine Reue nage ihn.
 
 Chor.
-Unser Schuldbuch sey vernichtet!
+Unser Schuldbuch sei vernichtet!
 Ausgesöhnt die ganze Welt!
 Brüder - überm Sternenzelt
 Richtet Gott - wie wir gerichtet.
 
 Freude sprudelt in Pokalen,
 In der Traube gold'nem Blut
-Trinken Sanftmuth Kannibalen,
-Die Verzweiflung Heldenmuth - -
+Trinken Sanftmut Kannibalen,
+Die Verzweiflung Heldenmut - -
 Brüder fliegt von euren Sitzen,
 Wenn der volle Römer kreist,
-Laßt den Schaum zum Himmel spritzen:
+Lasst den Schaum zum Himmel spritzen:
 Dieses Glas dem guten Geist!
 
 Chor.
 Den der Sterne Wirbel loben,
 Den des Seraphs Hymne preist,
 Dieses Glas dem guten Geist
-Ueberm Sternenzelt dort oben!
+Überm Sternenzelt dort oben!
 
-Festen Muth in schwerem Leiden,
-Hülfe, wo die Unschuld weint,
+Festen Mut in schwerem Leiden,
+Hilfe, wo die Unschuld weint,
 Ewigkeit geschwor'nen Eiden,
 Wahrheit gegen Freund und Feind,
 Männerstolz vor Königsthronen, -
@@ -129,5 +129,5 @@ Untergang der Lügenbrut.
 Chor.
 Schließt den heil'gen Zirkel dichter,
 Schwört bei diesem gold'nen Wein;
-Dem Gelübde treu zu seyn,
+Dem Gelübde treu zu sein,
 Schwört es bei dem Sternenrichter!

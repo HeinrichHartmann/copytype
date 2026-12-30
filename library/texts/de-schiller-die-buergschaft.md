@@ -5,41 +5,41 @@ language: de
 author: Friedrich Schiller
 collection: poetry
 source: https://de.wikisource.org/wiki/Die_Bürgschaft
-credits: Friedrich Schiller (1759–1805), 1798. Schreibweise der Wikisource-Vorlage. Gemeinfrei.
+credits: Friedrich Schiller (1759–1805), 1798. Rechtschreibung modernisiert. Gemeinfrei.
 cover: de-goethe-gedichte
 order: 2
 ---
 
 # Die Bürgschaft
 
-Zu Dionys dem Tirannen schlich
+Zu Dionys dem Tyrannen schlich
 Möros, den Dolch im Gewande,
 Ihn schlugen die Häscher in Bande.
 Was wolltest du mit dem Dolche, sprich!
-Entgegnet ihm finster der Wütherich.
+Entgegnet ihm finster der Wüterich.
 "Die Stadt vom Tyrannen befreien!"
-Das sollst du am Kreutze bereuen.
+Das sollst du am Kreuze bereuen.
 
 Ich bin, spricht jener, zu sterben bereit,
 Und bitte nicht um mein Leben,
 Doch willst du Gnade mir geben,
-Ich flehe dich um drey Tage Zeit,
+Ich flehe dich um drei Tage Zeit,
 Bis ich die Schwester dem Gatten gefreit,
 Ich lasse den Freund dir als Bürgen,
 Ihn magst du, entrinn ich, erwürgen.
 
 Da lächelt der König mit arger List,
 Und spricht nach kurzem Bedenken:
-Drey Tage will ich dir schenken.
+Drei Tage will ich dir schenken.
 Doch wisse! Wenn sie verstrichen die Frist,
 Eh du zurück mir gegeben bist,
-So muß er statt deiner erblassen,
+So muss er statt deiner erblassen,
 Doch dir ist die Strafe erlassen.
 
 Und er kommt zum Freunde: "der König gebeut,
-Daß ich am Kreutz mit dem Leben
+Dass ich am Kreuz mit dem Leben
 Bezahle das frevelnde Streben,
-Doch will er mir gönnen drey Tage Zeit,
+Doch will er mir gönnen drei Tage Zeit,
 Bis ich die Schwester dem Gatten gefreit,
 So bleib du dem König zum Pfande,
 Bis ich komme, zu lösen die Bande.
@@ -47,7 +47,7 @@ Bis ich komme, zu lösen die Bande.
 Und schweigend umarmt ihn der treue Freund,
 Und liefert sich aus dem Tyrannen,
 Der andere ziehet von dannen.
-Und ehe das dritte Morgenroth scheint,
+Und ehe das dritte Morgenrot scheint,
 Hat er schnell mit dem Gatten die Schwester vereint,
 Eilt heim mit sorgender Seele,
 Damit er die Frist nicht verfehle.
@@ -55,8 +55,8 @@ Damit er die Frist nicht verfehle.
 Da gießt unendlicher Regen herab,
 Von den Bergen stürzen die Quellen,
 Und die Bäche, die Ströme schwellen.
-Und er kommt an's Ufer mit wanderndem Stab,
-Da reisset die Brücke der Strudel hinab,
+Und er kommt ans Ufer mit wanderndem Stab,
+Da reißet die Brücke der Strudel hinab,
 Und donnernd sprengen die Wogen
 Des Gewölbes krachenden Bogen.
 
@@ -74,14 +74,14 @@ O hemme des Stromes Toben!
 Es eilen die Stunden, im Mittag steht
 Die Sonne und wenn sie niedergeht,
 Und ich kann die Stadt nicht erreichen,
-So muß der Freund mir erbleichen.
+So muss der Freund mir erbleichen.
 
-Doch wachsend erneut sich des Stromes Wuth,
+Doch wachsend erneut sich des Stromes Wut,
 Und Welle auf Welle zerrinnet,
 Und Stunde an Stunde entrinnet,
-Da treibet die Angst ihn, da faßt er sich Muth
+Da treibet die Angst ihn, da fasst er sich Mut
 Und wirft sich hinein in die brausende Flut,
-Und theilt mit gewaltigen Armen
+Und teilt mit gewaltigen Armen
 Den Strom, und ein Gott hat Erbarmen.
 
 Und gewinnt das Ufer und eilet fort,
@@ -94,10 +94,10 @@ Mit drohend geschwungener Keule.
 
 Was wollt ihr? ruft er für Schrecken bleich,
 Ich habe nichts als mein Leben,
-Das muß ich dem Könige geben!
+Das muss ich dem Könige geben!
 Und entreißt die Keule dem nächsten gleich:
-Um des Freundes Willen erbarmet euch!
-Und drey, mit gewaltigen Streichen,
+Um des Freundes willen erbarmet euch!
+Und drei, mit gewaltigen Streichen,
 Erlegt er, die andern entweichen.
 
 Und die Sonne versendet glühenden Brand
@@ -117,16 +117,16 @@ Und freudig bückt er sich nieder,
 Und erfrischet die brennenden Glieder.
 
 Und die Sonne blickt durch der Zweige Grün,
-Und mahlt auf den glänzenden Matten
+Und malt auf den glänzenden Matten
 Der Bäume gigantische Schatten,
-Und zwey Wanderer sieht er die Straße ziehn,
+Und zwei Wanderer sieht er die Straße ziehn,
 Will eilenden Laufes vorüber fliehn,
 Da hört er die Worte sie sagen:
-Jetzt wird er ans Kreutz geschlagen.
+Jetzt wird er ans Kreuz geschlagen.
 
 Und die Angst beflügelt den eilenden Fuß,
 Ihn jagen der Sorge Qualen,
-Da schimmern in Abendroths Strahlen
+Da schimmern in Abendrots Strahlen
 Von ferne die Zinnen von Syrakus,
 Und entgegen kommt ihm Philostratus,
 Des Hauses redlicher Hüter,
@@ -137,19 +137,19 @@ So rette das eigene Leben!
 Den Tod erleidet er eben.
 Von Stunde zu Stunde gewartet' er
 Mit hoffender Seele der Wiederkehr,
-Ihm konnte den muthigen Glauben
-Der Hohn des Tirannen nicht rauben.
+Ihm konnte den mutigen Glauben
+Der Hohn des Tyrannen nicht rauben.
 
 Und ist es zu spät, und kann ich ihm nicht
 Ein Retter willkommen erscheinen,
 So soll mich der Tod ihm vereinen.
-Deß rühme der blutge Tirann sich nicht,
-Daß der Freund dem Freunde gebrochen die Pflicht,
-Er schlachte der Opfer zweye,
+Des rühme der blutge Tyrann sich nicht,
+Dass der Freund dem Freunde gebrochen die Pflicht,
+Er schlachte der Opfer zweie,
 Und glaube an Liebe und Treue.
 
-Und die Sonne geht unter, da steht er am Thor
-Und sieht das Kreutz schon erhöhet,
+Und die Sonne geht unter, da steht er am Tor
+Und sieht das Kreuz schon erhöhet,
 Das die Menge gaffend umstehet,
 An dem Seile schon zieht man den Freund empor,
 Da zertrennt er gewaltig den dichten Chor:
@@ -159,15 +159,15 @@ Da bin ich, für den er gebürget!"
 Und Erstaunen ergreifet das Volk umher,
 In den Armen liegen sich beide,
 Und weinen für Schmerzen und Freude.
-Da sieht man kein Auge thränenleer,
-Und zum Könige bringt man die Wundermähr,
+Da sieht man kein Auge tränenleer,
+Und zum Könige bringt man die Wundermär,
 Der fühlt ein menschliches Rühren,
-Läßt schnell vor den Thron sie führen.
+Lässt schnell vor den Thron sie führen.
 
 Und blicket sie lange verwundert an,
 Drauf spricht er: Es ist euch gelungen,
 Ihr habt das Herz mir bezwungen,
 Und die Treue, sie ist doch kein leerer Wahn,
 So nehmet auch mich zum Genossen an,
-Ich sey, gewährt mir die Bitte,
+Ich sei, gewährt mir die Bitte,
 In eurem Bunde der dritte.

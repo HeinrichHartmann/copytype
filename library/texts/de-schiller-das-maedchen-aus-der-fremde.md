@@ -18,7 +18,7 @@ Sobald die ersten Lerchen schwirrten,
 Ein Mädchen, schön und wunderbar.
 
 Sie war nicht in dem Tal geboren,
-Man wußte nicht, woher sie kam,
+Man wusste nicht, woher sie kam,
 Und schnell war ihre Spur verloren,
 Sobald das Mädchen Abschied nahm.
 

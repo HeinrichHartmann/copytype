@@ -48,11 +48,11 @@ Und Morgenblumen
 Den Himmels Duft,
 
 Wie ich dich liebe
-Mit warmen Blut,
+Mit warmem Blut,
 Die du mir Jugend
 Und Freud und Mut
 
-Zu neuen Ljedern,
+Zu neuen Liedern,
 Und Tänzen gibst!
 Sei ewig glücklich
 Wie du mich liebst!

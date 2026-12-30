@@ -13,7 +13,7 @@ order: 1
 # Die Lorelei
 
 Ich weiß nicht, was soll es bedeuten,
-Daß ich so traurig bin;
+Dass ich so traurig bin;
 Ein Märchen aus alten Zeiten,
 Das kommt mir nicht aus dem Sinn.
 

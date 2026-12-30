@@ -5,7 +5,7 @@ language: de
 author: Friedrich Schiller
 collection: poetry
 source: https://de.wikisource.org/wiki/Des_Mädchens_Klage_(Schiller)
-credits: Friedrich Schiller (1759–1805), 1798. Schreibweise der Wikisource-Vorlage. Gemeinfrei.
+credits: Friedrich Schiller (1759–1805), 1798. Rechtschreibung modernisiert. Gemeinfrei.
 cover: de-goethe-gedichte
 order: 15
 ---
@@ -22,24 +22,24 @@ Das Auge vom Weinen getrübet.
 
 "Das Herz ist gestorben,
 Die Welt ist leer,
-Und weiter giebt sie
+Und weiter gibt sie
 Dem Wunsche nichts mehr.
 Du Heilige rufe dein Kind zurück,
 Ich habe genossen das irdische Glück,
 Ich habe gelebt und geliebet!"
 
-Es rinnet der Thränen
+Es rinnet der Tränen
 Vergeblicher Lauf,
 Die Klage sie wecket
-Die Todten nicht auf,
+Die Toten nicht auf,
 Doch nenne, was tröstet und heilet die Brust
 Nach der süßen Liebe verschwundener Lust,
 Ich, die himmlische, wills nicht versagen.
 
-"Laß rinnen der Thränen
+"Lass rinnen der Tränen
 Vergeblichen Lauf,
 Es wecke die Klage
-Den Todten nicht auf,
+Den Toten nicht auf,
 Das süßeste Glück für die traurende Brust,
 Nach der schönen Liebe verschwundener Lust,
 Sind der Liebe Schmerzen und Klagen.

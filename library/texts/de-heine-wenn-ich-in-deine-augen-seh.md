@@ -20,4 +20,4 @@ So werd ich ganz und gar gesund.
 Wenn ich mich lehn an deine Brust.
 Kommts über mich wie Himmelslust;
 Doch wenn du sprichst: Ich liebe dich!
-So muß ich weinen bitterlich.
+So muss ich weinen bitterlich.

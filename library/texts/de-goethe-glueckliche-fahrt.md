@@ -12,13 +12,13 @@ order: 10
 
 # Glückliche Fahrt
 
-Die Nebel zerreissen,
+Die Nebel zerreißen,
 Auf einmal wirds helle,
-Und Aeolus löset
+Und Äolus löset
 Das ängstliche Band.
 Es säuseln die Winde,
 Es rührt sich der Schiffer,
 Geschwinde! Geschwinde!
-Es theilt sich die Welle,
+Es teilt sich die Welle,
 Es naht sich die Ferne,
 Schon seh' ich das Land.

@@ -13,7 +13,7 @@ order: 4
 # Liebeslied
 
 <!-- lint: long -->
-Wie soll ich meine Seele halten, daß
+Wie soll ich meine Seele halten, dass
 sie nicht an deine rührt? Wie soll ich sie
 hinheben über dich zu andern Dingen?
 Ach gerne möcht ich sie bei irgendwas

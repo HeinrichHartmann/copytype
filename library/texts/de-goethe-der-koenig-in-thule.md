@@ -20,7 +20,7 @@ einen goldnen Becher gab.
 Es ging ihm nichts darüber,
 er leert ihn jeden Schmaus,
 die Augen gingen ihm über,
-so oft er trank daraus.
+sooft er trank daraus.
 
 Und als er kam zu sterben,
 zählt er seine Städt im Reich,
@@ -30,7 +30,7 @@ den Becher nicht zugleich.
 Er saß beim Königsmahle,
 die Ritter um ihn her,
 auf hohem Vätersaale
-dort auf dem Schloß am Meer.
+dort auf dem Schloss am Meer.
 
 Dort stand der alte Zecher,
 trank letzte Lebensglut
@@ -39,5 +39,5 @@ hinunter in die Flut.
 
 Er sah ihn stürzen, trinken
 und sinken tief ins Meer.
-Die Augen thäten ihm sinken,
+Die Augen täten ihm sinken,
 trank nie einen Tropfen mehr.

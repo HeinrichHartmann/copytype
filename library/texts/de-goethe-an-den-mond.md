@@ -12,7 +12,7 @@ order: 21
 
 # An den Mond
 
-Füllest wieder Busch und Thal
+Füllest wieder Busch und Tal
 Still mit Nebelglanz,
 Lösest endlich auch einmal
 Meine Seele ganz;
@@ -20,39 +20,39 @@ Meine Seele ganz;
 Breitest über mein Gefild
 Lindernd deinen Blick,
 Wie des Freundes Auge mild
-Ueber mein Geschick.
+Über mein Geschick.
 
 Jeden Nachklang fühlt mein Herz
 Froh und trüber Zeit,
 Wandle zwischen Freud' und Schmerz
 In der Einsamkeit.
 
-Fließe, fließe, lieber Fluß!
+Fließe, fließe, lieber Fluss!
 Nimmer werd' ich froh;
-So verrauschte Scherz und Kuß
+So verrauschte Scherz und Kuss
 Und die Treue so.
 
 Ich besaß es doch einmal,
 Was so köstlich ist!
-Daß man doch zu seiner Qual
-Nimmer es vergißt!
+Dass man doch zu seiner Qual
+Nimmer es vergisst!
 
-Rausche, Fluß, das Tal entlang,
+Rausche, Fluss, das Tal entlang,
 Ohne Rast und Ruh,
 Rausche, flüstre meinem Sang
 Melodien zu!
 
 Wenn du in der Winternacht
-Wüthend überschwillst
+Wütend überschwillst
 Oder um die Frühlingspracht
 Junger Knospen quillst.
 
 Selig, wer sich vor der Welt
-Ohne Haß verschließt,
+Ohne Hass verschließt,
 Einen Freund am Busen hält
 Und mit dem genießt,
 
-Was, von Menschen nicht gewußt
+Was, von Menschen nicht gewusst
 Oder nicht bedacht,
 Durch das Labyrinth der Brust
 Wandelt in der Nacht.

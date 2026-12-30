@@ -34,4 +34,4 @@ In Höhlen wohnt der Drachen alte Brut,
 Es stürzt der Fels und über ihn die Flut:
 Kennst du ihn wohl?
 Dahin! Dahin
-Geht unser Weg; o Vater, laß uns ziehn!
+Geht unser Weg; o Vater, lass uns ziehn!

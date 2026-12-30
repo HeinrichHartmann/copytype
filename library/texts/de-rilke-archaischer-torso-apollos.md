@@ -28,4 +28,4 @@ und flimmerte nicht so wie Raubtierfelle;
 
 und bräche nicht aus allen seinen Rändern
 aus wie ein Stern: denn da ist keine Stelle,
-die dich nicht sieht. Du mußt dein Leben ändern.
+die dich nicht sieht. Du musst dein Leben ändern.

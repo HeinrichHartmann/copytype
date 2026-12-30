@@ -20,4 +20,4 @@ Und wollten vor Liebe vergehn.
 Sie trennten sich endlich und sahn sich
 Nur noch zuweilen im Traum;
 Sie waren längst gestorben,
-Und wußten es selber kaum.
+Und wussten es selber kaum.

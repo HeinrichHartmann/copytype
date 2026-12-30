@@ -15,7 +15,7 @@ order: 4
 Das Wasser rauscht', das Wasser schwoll,
 Ein Fischer saß daran,
 Sah nach dem Angel ruhevoll,
-Kühl bis an's Herz hinan:
+Kühl bis ans Herz hinan:
 Und wie er sitzt und wie er lauscht,
 Teilt sich die Flut empor,
 Aus dem bewegten Wasser rauscht

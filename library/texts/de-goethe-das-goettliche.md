@@ -12,8 +12,8 @@ order: 3
 
 # Das Göttliche
 
-Edel sey der Mensch,
-Hülfreich und gut!
+Edel sei der Mensch,
+Hilfreich und gut!
 Denn das allein
 Unterscheidet ihn,
 Von allen Wesen,
@@ -22,7 +22,7 @@ Die wir kennen.
 Heil den unbekannten
 Höhern Wesen,
 Die wir ahnden!
-Sein Beyspiel lehr' uns
+Sein Beispiel lehr' uns
 Jene glauben.
 
 Denn unfühlend
@@ -42,7 +42,7 @@ Einen um den andern.
 
 Auch so das Glück
 Tappt unter die Menge,
-Faßt bald des Knaben
+Fasst bald des Knaben
 Lockige Unschuld,
 Bald auch den kahlen
 Schuldigen Scheitel.
@@ -50,7 +50,7 @@ Schuldigen Scheitel.
 Nach ewigen, ehrnen,
 Großen Gesetzen,
 Müssen wir alle
-Unseres Daseyns
+Unseres Daseins
 Kreise vollenden.
 
 Nur allein der Mensch
@@ -70,13 +70,13 @@ Nützlich verbinden.
 Und wir verehren
 Die Unsterblichen,
 Als wären sie Menschen,
-Thäten im Großen,
+Täten im Großen,
 Was der Beste im Kleinen
-Thut oder möchte.
+Tut oder möchte.
 
 Der edle Mensch
-Sey hülfreich und gut!
+Sei hilfreich und gut!
 Unermüdlich schaff' er
 Das Nützliche, Rechte,
-Sey uns ein Vorbild
+Sei uns ein Vorbild
 Jener geahndeten Wesen!
