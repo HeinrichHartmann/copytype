@@ -1059,8 +1059,13 @@ body {
   .nx-ghost p {
     font-size: 20px !important;
     line-height: 1.45 !important;
-    text-align: center;
+    text-align: start;
     text-indent: 0 !important;
+  }
+
+  // Short lines start at the left edge too: upstream centers the text block.
+  .nx-reader[data-swipe] [data-poem-page] > * {
+    inline-size: 100%;
   }
 
   .nx-ghost {
