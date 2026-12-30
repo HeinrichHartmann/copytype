@@ -3,7 +3,7 @@ id: de-goethe-ein-gleiches
 title: Ein Gleiches (Über allen Gipfeln)
 language: de
 author: Johann Wolfgang von Goethe
-collection: poetry
+collection: poetry/goethe/late
 source: https://de.wikisource.org/wiki/Ein_Gleiches
 credits: Johann Wolfgang von Goethe (1749–1832), 1780
 cover: de-goethe-gedichte

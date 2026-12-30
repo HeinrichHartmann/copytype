@@ -349,17 +349,22 @@ test("sidebar modes, book selection and language-specific resume", async () => {
   r.unmount();
 });
 
-test("the old Goethe folder opens Poetry and search uses the typing language", async () => {
+test("the Goethe folder has four groups and search uses the typing language", async () => {
   window.location.hash = "#/books/pick/poetry/goethe";
   const r = render(
     <App pages={pages} buildInfo={buildInfo} initial={() => "de"} />,
   );
-  await r.findByRole("heading", { name: "Gedichte", level: 1 });
+  await r.findByRole("heading", {
+    name: "Johann Wolfgang von Goethe",
+    level: 1,
+  });
   const main = within(r.getByRole("main"));
   // The typing language is applied on the first visit, shortly after the
   // first render.
-  await main.findByRole("button", { name: /^Meeresstille/ });
-  equal(window.location.hash, "#/books/pick/poetry");
+  for (const name of [/Hymnen/, /Liebe & Lieder/, /Balladen/, /Spätes/]) {
+    await main.findByRole("link", { name });
+  }
+  equal(window.location.hash, "#/books/pick/poetry/goethe");
   const search = main.getByRole("searchbox");
   await userEvent.type(search, "erlkonig");
   await main.findByRole("heading", { name: "Suchergebnisse" });
@@ -373,7 +378,7 @@ test("the old Goethe folder opens Poetry and search uses the typing language", a
   await main.findByText(/Keine passenden Texte/);
   equal(main.queryAllByRole("listitem").length, 0);
   await userEvent.clear(search);
-  isNotNull(main.queryByRole("button", { name: /^Meeresstille/ }));
+  isNotNull(main.queryByRole("link", { name: /Balladen/ }));
 });
 
 test("chapter jumps reach late chapters and restart previously read chapters", async () => {

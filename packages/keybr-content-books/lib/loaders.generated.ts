@@ -11,11 +11,43 @@ export const bookLoaders: Readonly<Record<string, () => Promise<Content>>> = {
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
+  "de-goethe-an-den-mond": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-an-den-mond" */
+        "./data/de-goethe-an-den-mond.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-das-goettliche": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-das-goettliche" */
+        "./data/de-goethe-das-goettliche.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
   "de-goethe-der-fischer": async () =>
     (
       await import(
         /* webpackChunkName: "book-de-goethe-der-fischer" */
         "./data/de-goethe-der-fischer.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-der-getreue-eckart": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-der-getreue-eckart" */
+        "./data/de-goethe-der-getreue-eckart.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-der-gott-und-die-bajadere": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-der-gott-und-die-bajadere" */
+        "./data/de-goethe-der-gott-und-die-bajadere.json",
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
@@ -27,11 +59,27 @@ export const bookLoaders: Readonly<Record<string, () => Promise<Content>>> = {
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
+  "de-goethe-der-schatzgraeber": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-der-schatzgraeber" */
+        "./data/de-goethe-der-schatzgraeber.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
   "de-goethe-der-zauberlehrling": async () =>
     (
       await import(
         /* webpackChunkName: "book-de-goethe-der-zauberlehrling" */
         "./data/de-goethe-der-zauberlehrling.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-die-braut-von-korinth": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-die-braut-von-korinth" */
+        "./data/de-goethe-die-braut-von-korinth.json",
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
@@ -48,6 +96,14 @@ export const bookLoaders: Readonly<Record<string, () => Promise<Content>>> = {
       await import(
         /* webpackChunkName: "book-de-goethe-erlkoenig" */
         "./data/de-goethe-erlkoenig.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-ganymed": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-ganymed" */
+        "./data/de-goethe-ganymed.json",
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
@@ -73,11 +129,35 @@ export const bookLoaders: Readonly<Record<string, () => Promise<Content>>> = {
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
+  "de-goethe-gesang-der-geister-ueber-den-wassern": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-gesang-der-geister-ueber-den-wassern" */
+        "./data/de-goethe-gesang-der-geister-ueber-den-wassern.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-gingo-biloba": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-gingo-biloba" */
+        "./data/de-goethe-gingo-biloba.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
   "de-goethe-glueckliche-fahrt": async () =>
     (
       await import(
         /* webpackChunkName: "book-de-goethe-glueckliche-fahrt" */
         "./data/de-goethe-glueckliche-fahrt.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-grenzen-der-menschheit": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-grenzen-der-menschheit" */
+        "./data/de-goethe-grenzen-der-menschheit.json",
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
@@ -105,11 +185,251 @@ export const bookLoaders: Readonly<Record<string, () => Promise<Content>>> = {
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
+  "de-goethe-mignon": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-mignon" */
+        "./data/de-goethe-mignon.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-naehe-des-geliebten": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-naehe-des-geliebten" */
+        "./data/de-goethe-naehe-des-geliebten.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-neue-liebe-neues-leben": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-neue-liebe-neues-leben" */
+        "./data/de-goethe-neue-liebe-neues-leben.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-prometheus": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-prometheus" */
+        "./data/de-goethe-prometheus.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-rastlose-liebe": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-rastlose-liebe" */
+        "./data/de-goethe-rastlose-liebe.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-selige-sehnsucht": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-selige-sehnsucht" */
+        "./data/de-goethe-selige-sehnsucht.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
   "de-goethe-wandrers-nachtlied": async () =>
     (
       await import(
         /* webpackChunkName: "book-de-goethe-wandrers-nachtlied" */
         "./data/de-goethe-wandrers-nachtlied.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-goethe-willkommen-und-abschied": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-goethe-willkommen-und-abschied" */
+        "./data/de-goethe-willkommen-und-abschied.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-grimm-maerchen": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-grimm-maerchen" */
+        "./data/de-grimm-maerchen.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-auf-fluegeln-des-gesanges": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-auf-fluegeln-des-gesanges" */
+        "./data/de-heine-auf-fluegeln-des-gesanges.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-belsazar": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-belsazar" */
+        "./data/de-heine-belsazar.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-das-meer-erglaenzte": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-das-meer-erglaenzte" */
+        "./data/de-heine-das-meer-erglaenzte.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-der-asra": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-der-asra" */
+        "./data/de-heine-der-asra.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-der-tod-das-ist-die-kuehle-nacht": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-der-tod-das-ist-die-kuehle-nacht" */
+        "./data/de-heine-der-tod-das-ist-die-kuehle-nacht.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-die-grenadiere": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-die-grenadiere" */
+        "./data/de-heine-die-grenadiere.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-die-lotosblume": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-die-lotosblume" */
+        "./data/de-heine-die-lotosblume.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-die-schlesischen-weber": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-die-schlesischen-weber" */
+        "./data/de-heine-die-schlesischen-weber.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-du-bist-wie-eine-blume": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-du-bist-wie-eine-blume" */
+        "./data/de-heine-du-bist-wie-eine-blume.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-du-schoenes-fischermaedchen": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-du-schoenes-fischermaedchen" */
+        "./data/de-heine-du-schoenes-fischermaedchen.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-ein-fichtenbaum": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-ein-fichtenbaum" */
+        "./data/de-heine-ein-fichtenbaum.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-ein-juengling-liebt-ein-maedchen": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-ein-juengling-liebt-ein-maedchen" */
+        "./data/de-heine-ein-juengling-liebt-ein-maedchen.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-ich-grolle-nicht": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-ich-grolle-nicht" */
+        "./data/de-heine-ich-grolle-nicht.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-ich-hab-im-traum-geweinet": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-ich-hab-im-traum-geweinet" */
+        "./data/de-heine-ich-hab-im-traum-geweinet.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-im-wunderschoenen-monat-mai": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-im-wunderschoenen-monat-mai" */
+        "./data/de-heine-im-wunderschoenen-monat-mai.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-leise-zieht-durch-mein-gemuet": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-leise-zieht-durch-mein-gemuet" */
+        "./data/de-heine-leise-zieht-durch-mein-gemuet.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-lorelei": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-lorelei" */
+        "./data/de-heine-lorelei.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-mein-herz-ist-traurig": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-mein-herz-ist-traurig" */
+        "./data/de-heine-mein-herz-ist-traurig.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-nachtgedanken": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-nachtgedanken" */
+        "./data/de-heine-nachtgedanken.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-sie-liebten-sich-beide": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-sie-liebten-sich-beide" */
+        "./data/de-heine-sie-liebten-sich-beide.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-sie-sassen-und-tranken-am-teetisch": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-sie-sassen-und-tranken-am-teetisch" */
+        "./data/de-heine-sie-sassen-und-tranken-am-teetisch.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-heine-wenn-ich-in-deine-augen-seh": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-heine-wenn-ich-in-deine-augen-seh" */
+        "./data/de-heine-wenn-ich-in-deine-augen-seh.json",
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
@@ -150,6 +470,334 @@ export const bookLoaders: Readonly<Record<string, () => Promise<Content>>> = {
       await import(
         /* webpackChunkName: "book-de-psalms" */
         "./data/de-psalms.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-abschied": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-abschied" */
+        "./data/de-rilke-abschied.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-archaischer-torso-apollos": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-archaischer-torso-apollos" */
+        "./data/de-rilke-archaischer-torso-apollos.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-blaue-hortensie": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-blaue-hortensie" */
+        "./data/de-rilke-blaue-hortensie.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-das-karussell": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-das-karussell" */
+        "./data/de-rilke-das-karussell.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-der-panther": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-der-panther" */
+        "./data/de-rilke-der-panther.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-der-schwan": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-der-schwan" */
+        "./data/de-rilke-der-schwan.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-die-flamingos": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-die-flamingos" */
+        "./data/de-rilke-die-flamingos.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-du-nachbar-gott": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-du-nachbar-gott" */
+        "./data/de-rilke-du-nachbar-gott.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-eingang": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-eingang" */
+        "./data/de-rilke-eingang.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-einsamkeit": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-einsamkeit" */
+        "./data/de-rilke-einsamkeit.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-ernste-stunde": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-ernste-stunde" */
+        "./data/de-rilke-ernste-stunde.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-herbst": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-herbst" */
+        "./data/de-rilke-herbst.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-herbsttag": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-herbsttag" */
+        "./data/de-rilke-herbsttag.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-ich-bin-auf-der-welt-zu-allein": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-ich-bin-auf-der-welt-zu-allein" */
+        "./data/de-rilke-ich-bin-auf-der-welt-zu-allein.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-ich-lebe-mein-leben": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-ich-lebe-mein-leben" */
+        "./data/de-rilke-ich-lebe-mein-leben.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-liebes-lied": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-liebes-lied" */
+        "./data/de-rilke-liebes-lied.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-loesch-mir-die-augen-aus": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-loesch-mir-die-augen-aus" */
+        "./data/de-rilke-loesch-mir-die-augen-aus.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-o-herr-gib-jedem-seinen-eignen-tod": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-o-herr-gib-jedem-seinen-eignen-tod" */
+        "./data/de-rilke-o-herr-gib-jedem-seinen-eignen-tod.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-roemische-fontaene": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-roemische-fontaene" */
+        "./data/de-rilke-roemische-fontaene.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-spanische-taenzerin": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-spanische-taenzerin" */
+        "./data/de-rilke-spanische-taenzerin.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-rilke-was-wirst-du-tun-gott": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-rilke-was-wirst-du-tun-gott" */
+        "./data/de-rilke-was-wirst-du-tun-gott.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-an-die-freude": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-an-die-freude" */
+        "./data/de-schiller-an-die-freude.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-das-lied-von-der-glocke": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-das-lied-von-der-glocke" */
+        "./data/de-schiller-das-lied-von-der-glocke.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-das-maedchen-aus-der-fremde": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-das-maedchen-aus-der-fremde" */
+        "./data/de-schiller-das-maedchen-aus-der-fremde.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-das-verschleierte-bild-zu-sais": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-das-verschleierte-bild-zu-sais" */
+        "./data/de-schiller-das-verschleierte-bild-zu-sais.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-der-gang-nach-dem-eisenhammer": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-der-gang-nach-dem-eisenhammer" */
+        "./data/de-schiller-der-gang-nach-dem-eisenhammer.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-der-handschuh": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-der-handschuh" */
+        "./data/de-schiller-der-handschuh.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-der-kampf-mit-dem-drachen": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-der-kampf-mit-dem-drachen" */
+        "./data/de-schiller-der-kampf-mit-dem-drachen.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-der-ring-des-polykrates": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-der-ring-des-polykrates" */
+        "./data/de-schiller-der-ring-des-polykrates.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-der-taucher": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-der-taucher" */
+        "./data/de-schiller-der-taucher.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-des-maedchens-klage": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-des-maedchens-klage" */
+        "./data/de-schiller-des-maedchens-klage.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-die-buergschaft": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-die-buergschaft" */
+        "./data/de-schiller-die-buergschaft.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-die-ideale": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-die-ideale" */
+        "./data/de-schiller-die-ideale.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-die-kraniche-des-ibykus": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-die-kraniche-des-ibykus" */
+        "./data/de-schiller-die-kraniche-des-ibykus.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-die-macht-des-gesanges": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-die-macht-des-gesanges" */
+        "./data/de-schiller-die-macht-des-gesanges.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-die-teilung-der-erde": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-die-teilung-der-erde" */
+        "./data/de-schiller-die-teilung-der-erde.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-die-worte-des-glaubens": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-die-worte-des-glaubens" */
+        "./data/de-schiller-die-worte-des-glaubens.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-reiterlied": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-reiterlied" */
+        "./data/de-schiller-reiterlied.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-ritter-toggenburg": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-ritter-toggenburg" */
+        "./data/de-schiller-ritter-toggenburg.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-sehnsucht": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-sehnsucht" */
+        "./data/de-schiller-sehnsucht.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "de-schiller-wuerde-der-frauen": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-de-schiller-wuerde-der-frauen" */
+        "./data/de-schiller-wuerde-der-frauen.json",
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
@@ -345,11 +993,59 @@ export const bookLoaders: Readonly<Record<string, () => Promise<Content>>> = {
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
+  "en-shakespeare-sonnet-1": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-1" */
+        "./data/en-shakespeare-sonnet-1.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-2": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-2" */
+        "./data/en-shakespeare-sonnet-2.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-12": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-12" */
+        "./data/en-shakespeare-sonnet-12.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-17": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-17" */
+        "./data/en-shakespeare-sonnet-17.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
   "en-shakespeare-sonnet-18": async () =>
     (
       await import(
         /* webpackChunkName: "book-en-shakespeare-sonnet-18" */
         "./data/en-shakespeare-sonnet-18.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-27": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-27" */
+        "./data/en-shakespeare-sonnet-27.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-29": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-29" */
+        "./data/en-shakespeare-sonnet-29.json",
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
@@ -361,11 +1057,99 @@ export const bookLoaders: Readonly<Record<string, () => Promise<Content>>> = {
         { with: { type: "json" } }
       )
     ).default as unknown as Content,
+  "en-shakespeare-sonnet-33": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-33" */
+        "./data/en-shakespeare-sonnet-33.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-55": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-55" */
+        "./data/en-shakespeare-sonnet-55.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-60": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-60" */
+        "./data/en-shakespeare-sonnet-60.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-64": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-64" */
+        "./data/en-shakespeare-sonnet-64.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-65": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-65" */
+        "./data/en-shakespeare-sonnet-65.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-71": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-71" */
+        "./data/en-shakespeare-sonnet-71.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
   "en-shakespeare-sonnet-73": async () =>
     (
       await import(
         /* webpackChunkName: "book-en-shakespeare-sonnet-73" */
         "./data/en-shakespeare-sonnet-73.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-94": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-94" */
+        "./data/en-shakespeare-sonnet-94.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-104": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-104" */
+        "./data/en-shakespeare-sonnet-104.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-106": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-106" */
+        "./data/en-shakespeare-sonnet-106.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-116": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-116" */
+        "./data/en-shakespeare-sonnet-116.json",
+        { with: { type: "json" } }
+      )
+    ).default as unknown as Content,
+  "en-shakespeare-sonnet-130": async () =>
+    (
+      await import(
+        /* webpackChunkName: "book-en-shakespeare-sonnet-130" */
+        "./data/en-shakespeare-sonnet-130.json",
         { with: { type: "json" } }
       )
     ).default as unknown as Content,

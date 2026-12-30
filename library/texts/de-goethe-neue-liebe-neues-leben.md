@@ -1,0 +1,40 @@
+---
+id: de-goethe-neue-liebe-neues-leben
+title: Neue Liebe neues Leben
+language: de
+author: Johann Wolfgang von Goethe
+collection: poetry/goethe/songs
+source: https://de.wikisource.org/wiki/Neue_Liebe_neues_Leben_(1827)
+credits: Goethe's Werke. Vollständige Ausgabe letzter Hand, Band 1, 1827, S. 70. Gemeinfrei.
+cover: de-goethe-gedichte
+order: 24
+---
+
+# Neue Liebe neues Leben
+
+Herz, mein Herz, was soll das geben?
+Was bedränget dich so sehr?
+Welch ein fremdes neues Leben!
+Ich erkenne dich nicht mehr.
+Weg ist Alles, was du liebtest
+Weg warum du dich betrübtest,
+Weg dein Fleiß und deine Ruh' -
+Ach wie kamst du nur dazu!
+
+Fesselt dich die Jugendblüthe,
+Diese liebliche Gestalt,
+Dieser Blick voll Treu' und Güte
+Mit unendlicher Gewalt?
+Will ich rasch mich ihr entziehen,
+Mich ermannen, ihr entfliehen,
+Führet mich im Augenblick
+Ach mein Weg zu ihr zurück.
+
+Und an diesem Zauberfädchen,
+Das sich nicht zerreißen läßt,
+Hält das liebe lose Mädchen,
+Mich so wider Willen fest;
+Muß in ihrem Zauberkreise
+Leben nun auf ihre Weise.
+Die Verändrung ach wie groß!
+Liebe! Liebe! laß mich los!

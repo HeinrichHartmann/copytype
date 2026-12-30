@@ -1,0 +1,58 @@
+---
+id: de-goethe-der-schatzgraeber
+title: Der Schatzgräber
+language: de
+author: Johann Wolfgang von Goethe
+collection: poetry/goethe/ballads
+source: https://de.wikisource.org/wiki/Der_Schatzgräber
+credits: Musen-Almanach für das Jahr 1798, S. 46-48. Gemeinfrei.
+cover: de-goethe-gedichte
+order: 22
+---
+
+# Der Schatzgräber
+
+Arm an Beutel, krank am Herzen
+Schleppt ich meine langen Tage,
+Armuth ist die größte Plage
+Reichthum ist das höchste Gut.
+Und zu enden meine Schmerzen
+Ging ich einen Schatz zu graben,
+Meine Seele sollst du haben
+Schrieb ich hin mit eignem Blut.
+
+Und so zog ich Kreis um Kreise,
+Stellte wunderbare Flammen
+Kraut und Knochenwerk zusammen,
+Die Beschwörung war vollbracht,
+Und auf die gelernte Weise
+Grub ich nach dem alten Schatze
+Auf dem angezeigten Platze,
+Schwarz und stürmisch war die Nacht.
+
+Und ich sah ein Licht von weiten,
+Und es kam gleich einem Sterne
+Hinten aus der fernsten Ferne
+Eben als es zwölfe schlug,
+Und da galt kein Vorbereiten,
+Heller wards mit einem male
+Von dem Glanz der vollen Schaale
+Die ein schöner Knabe trug.
+
+Holde Augen sah ich blinken
+Unter einem Blumenkranze,
+In des Trankes Himmelglanze
+Trat er in den Kreis herein
+Und er hieß mich freundlich trinken,
+Und ich dacht, es kann der Knabe
+Mit der schönen lichten Gabe
+Warlich nicht der Böse seyn.
+
+Trinke Muth des reinen Lebens
+Dann verstehst du die Belehrung
+Kommst mit ängstlicher Beschwörung
+Nicht zurück an diesen Ort.
+Grabe hier nicht mehr vergebens
+Tages Arbeit, Abendgäste,
+Saure Wochen, frohe Feste
+Sey dein künftig Zauberwort.

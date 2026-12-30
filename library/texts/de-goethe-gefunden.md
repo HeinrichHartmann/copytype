@@ -3,7 +3,7 @@ id: de-goethe-gefunden
 title: Gefunden
 language: de
 author: Johann Wolfgang von Goethe
-collection: poetry
+collection: poetry/goethe/songs
 source: https://de.wikisource.org/wiki/Gefunden
 credits: Johann Wolfgang von Goethe (1749–1832), 1813
 cover: de-goethe-gedichte

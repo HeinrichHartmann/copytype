@@ -4,6 +4,21 @@ import { type Language } from "@keybr/keyboard";
 const collections = [
   ["fiction", "Stories & novels", "Geschichten & Romane", "Fabulae"],
   ["poetry", "Poetry", "Gedichte", "Carmina"],
+  [
+    "poetry/goethe",
+    "Johann Wolfgang von Goethe",
+    "Johann Wolfgang von Goethe",
+    "Ioannes Wolfgang Goethe",
+  ],
+  ["poetry/goethe/hymns", "Hymns", "Hymnen", "Hymni"],
+  ["poetry/goethe/songs", "Love & songs", "Liebe & Lieder", "Amor et carmina"],
+  ["poetry/goethe/ballads", "Ballads", "Balladen", "Fabulae cantatae"],
+  [
+    "poetry/goethe/late",
+    "Late & reflective",
+    "Spätes & Nachdenkliches",
+    "Sera et meditata",
+  ],
   ["songs", "Songs", "Lieder", "Cantica"],
   [
     "songs/christmas",

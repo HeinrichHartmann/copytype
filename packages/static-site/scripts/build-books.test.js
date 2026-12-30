@@ -405,13 +405,13 @@ test("the standalone songs and poems are the legacy anthologies", () => {
   const { entries, contents, aggregates } = buildLibrary(loadTexts());
   for (const [id, count, collection] of [
     ["de-weihnachtslieder", 5, "songs/christmas"],
-    ["de-goethe-gedichte", 11, "poetry"],
+    ["de-goethe-gedichte", 11, "poetry/goethe"],
   ]) {
     const members = aggregates.get(id);
     assert.equal(members.length, count);
     for (const member of members) {
       const entry = entries.find((entry) => entry.id === member);
-      assert.equal(entry.collection, collection);
+      assert.ok(`${entry.collection}/`.startsWith(`${collection}/`), member);
       assert.equal(entry.chapters.length, 1);
       assert.equal(entry.hidden, undefined);
     }

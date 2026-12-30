@@ -7,6 +7,7 @@ collection: poetry
 source: https://www.gutenberg.org/ebooks/1041
 credits: Shakespeare's Sonnets (1609)
 cover: de-goethe-gedichte
+order: 73
 ---
 
 # Sonnet 73

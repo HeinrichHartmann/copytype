@@ -3,7 +3,7 @@ id: de-goethe-der-koenig-in-thule
 title: Der König in Thule
 language: de
 author: Johann Wolfgang von Goethe
-collection: poetry
+collection: poetry/goethe/ballads
 source: https://de.wikisource.org/wiki/Allgemeines_Deutsches_Kommersbuch:217
 credits: Allgemeines Deutsches Kommersbuch, Nr. 478, S. 432–433. Gemeinfrei.
 cover: de-goethe-gedichte

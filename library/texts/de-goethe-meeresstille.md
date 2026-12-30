@@ -3,7 +3,7 @@ id: de-goethe-meeresstille
 title: Meeresstille
 language: de
 author: Johann Wolfgang von Goethe
-collection: poetry
+collection: poetry/goethe/late
 source: https://de.wikisource.org/wiki/Meeresstille_–_Glückliche_Fahrt
 credits: Musen-Almanach für das Jahr 1796, S. 83. Gemeinfrei.
 cover: de-goethe-gedichte

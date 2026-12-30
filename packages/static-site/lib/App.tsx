@@ -255,10 +255,6 @@ function PageRoutes({
             }
           />
           <Route
-            path="/books/pick/poetry/goethe"
-            element={<Navigate to="/books/pick/poetry" replace={true} />}
-          />
-          <Route
             path="/books/pick/*"
             element={route(Pages.practice, <LibraryBrowser />)}
           />
