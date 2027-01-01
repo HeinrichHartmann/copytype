@@ -5,6 +5,7 @@ import * as styles from "./PoemPage.module.less";
 import * as lines from "./TextLines.module.less";
 import { type TextLineSize } from "./TextLines.tsx";
 import { fitVersePage } from "./verse-fit.ts";
+import { VerseWrapMarks } from "./VerseWrapMarks.tsx";
 
 export function PoemPage({
   stanzas,
@@ -120,6 +121,7 @@ export function PoemPage({
         <div ref={page} className={styles.page} data-poem-page="">
           {children}
         </div>
+        <VerseWrapMarks page={page} />
       </div>
     </div>
   );

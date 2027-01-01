@@ -875,11 +875,6 @@ body {
       block-size: auto !important;
       margin-inline: 0 !important;
     }
-
-    // A verse longer than the line carries on indented below itself.
-    [data-poem-page]:has(br) {
-      text-indent: 2ch hanging each-line;
-    }
   }
 }
 
@@ -938,7 +933,6 @@ body {
       block-size: auto !important;
       margin-inline: 0 !important;
     }
-
     [data-poem-page] {
       inline-size: 100% !important;
       min-block-size: 0 !important;
@@ -1060,7 +1054,8 @@ body {
     font-size: 20px !important;
     line-height: 1.45 !important;
     text-align: start;
-    text-indent: 0 !important;
+    // A verse longer than the line carries on indented (see PoemPage).
+    text-indent: 2ch hanging each-line !important;
   }
 
   // Short lines start at the left edge too: upstream centers the text block.
