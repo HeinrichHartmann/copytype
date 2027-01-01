@@ -7,7 +7,7 @@ parent = ""             # advisory: who this project reports to
 
 [agent]
 provider = "claude"          # claude | opencode
-args = []  # its own flags, e.g. ["--model", "sonnet"]
+args = ["--dangerously-skip-permissions"]  # its own flags, e.g. ["--model", "sonnet"]
 
 [screen]
 manager = "herdr"         # herdr | tmux | none
