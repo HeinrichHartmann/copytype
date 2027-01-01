@@ -34,22 +34,8 @@
   inline-size: 100%;
 }
 
-// A verse longer than the line carries on indented below itself, with a mark
-// in the indent (VerseWrapMarks), so it never reads as two verses.
+// A verse longer than the line carries on indented below itself, so it never
+// reads as two verses.
 .page:has(br) {
   text-indent: 2ch hanging each-line;
-}
-
-.wrapMarks {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-
-  > span {
-    position: absolute;
-    color: var(--textinput--special__color, currentcolor);
-    opacity: 0.7;
-    font-family: system-ui, sans-serif;
-    font-size: 0.6em;
-  }
 }

@@ -86,8 +86,8 @@ upstream files.
   custom texts keep the line breaks of verse-like paragraphs (`isVerse` in
   `custom-text.ts`: two or more lines, 80% of them at most 60 characters),
   like library texts with `lineBreaks: "preserve"`. A verse too long for the line
-  carries on with a hanging indent and a ↪ mark in it (`VerseWrapMarks.tsx`
-  in `keybr-textinput-ui`), on every screen, so a wrapped verse never reads
+  carries on with a hanging indent (`PoemPage.module.less` in
+  `keybr-textinput-ui`), on every screen, so a wrapped verse never reads
   as two. A new profile (no theme cookie
   and no settings when the app starts) gets the Typewriter design once,
   without the Google font prompt (`select(..., { askFont: false })` in
